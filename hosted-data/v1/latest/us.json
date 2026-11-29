@@ -152,92 +152,6 @@
       },
       "title": "Circana BookScan Children's Frontlist Fiction"
     },
-    "movies": {
-      "id": "the-numbers-us-2026-11-20",
-      "items": [
-        {
-          "rank": 1,
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "totalGross": "$119,318,775",
-          "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
-          "weekendGross": "$119,318,775"
-        },
-        {
-          "rank": 2,
-          "title": "I Play Rocky",
-          "totalGross": "$10,416,365",
-          "url": "https://www.the-numbers.com/movie/I-Play-Rocky-(2026)",
-          "weekendGross": "$9,321,567"
-        },
-        {
-          "rank": 3,
-          "title": "Ebenezer",
-          "totalGross": "$32,634,348",
-          "url": "https://www.the-numbers.com/movie/Ebenezer-(2026)",
-          "weekendGross": "$7,787,528"
-        },
-        {
-          "rank": 4,
-          "title": "The Cat in the Hat",
-          "totalGross": "$46,970,744",
-          "url": "https://www.the-numbers.com/movie/Cat-in-the-Hat-The-(2026)",
-          "weekendGross": "$6,701,691"
-        },
-        {
-          "rank": 5,
-          "title": "Godzilla Minus Zero",
-          "totalGross": "$54,701,681",
-          "url": "https://www.the-numbers.com/movie/Godzilla-Minus-Zero-(2026-Japan)",
-          "weekendGross": "$2,837,041"
-        },
-        {
-          "rank": 6,
-          "title": "You Can See Everything",
-          "totalGross": "$93,470,381",
-          "url": "https://www.the-numbers.com/movie/You-Can-See-Everything-(2026)",
-          "weekendGross": "$2,524,733"
-        },
-        {
-          "rank": 7,
-          "title": "Wild Horse Nine",
-          "totalGross": "$17,926,101",
-          "url": "https://www.the-numbers.com/movie/Wild-Horse-Nine-(2026-United-Kingdom)",
-          "weekendGross": "$2,461,635"
-        },
-        {
-          "rank": 8,
-          "title": "Ghost Soldier",
-          "totalGross": "$12,492,391",
-          "url": "https://www.the-numbers.com/movie/Ghost-Soldier-(2026)",
-          "weekendGross": "$2,351,420"
-        },
-        {
-          "rank": 9,
-          "title": "Ramayana: Rise of a Legend",
-          "totalGross": "$28,505,031",
-          "url": "https://www.the-numbers.com/movie/Ramayana-Part-1-(2026-India)",
-          "weekendGross": "$2,161,159"
-        },
-        {
-          "rank": 10,
-          "title": "Wildwood",
-          "totalGross": "$52,223,618",
-          "url": "https://www.the-numbers.com/movie/Wildwood-(2026)",
-          "weekendGross": "$2,127,329"
-        }
-      ],
-      "reportPeriod": "2026-11-20/2026-11-22",
-      "reportURL": "https://www.the-numbers.com/box-office-chart/weekend/2026/11/20",
-      "source": {
-        "kind": "theatricalBoxOffice",
-        "metric": "US theatrical weekend gross",
-        "observedAt": "2026-11-22",
-        "provider": "The Numbers",
-        "territory": "US",
-        "url": "https://www.the-numbers.com/box-office"
-      },
-      "title": "US weekend theatrical box office"
-    },
     "music": {
       "id": "apple-music-most-played",
       "items": [
@@ -251,13 +165,13 @@
           "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
           "rank": 2,
-          "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
           "artist": "Kelly Clarkson",
@@ -269,13 +183,13 @@
           "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445"
         },
         {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
           "rank": 4,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
         },
         {
           "artist": "The Ronettes",
@@ -287,10 +201,19 @@
           "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
         },
         {
+          "artist": "Nat \"King\" Cole",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/100x100bb.jpg",
+          "id": "1435551062",
+          "rank": 6,
+          "releaseDate": "1955-11-15",
+          "title": "The Christmas Song (Merry Christmas to You)",
+          "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
+        },
+        {
           "artist": "Morgan Wallen",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
           "id": "6812477290",
-          "rank": 6,
+          "rank": 7,
           "releaseDate": "2026-09-17",
           "title": "Last Thing You Need",
           "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
@@ -299,43 +222,34 @@
           "artist": "KAROL G, Judeline & rusowsky",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
           "id": "6796864754",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2026-08-05",
           "title": "BbY WOW",
           "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "Nat \"King\" Cole",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/100x100bb.jpg",
-          "id": "1435551062",
-          "rank": 8,
-          "releaseDate": "1955-11-15",
-          "title": "The Christmas Song (Merry Christmas to You)",
-          "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
+          "artist": "Dean Martin",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg",
+          "id": "1440830243",
+          "rank": 9,
+          "releaseDate": "1959-11-16",
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
         },
         {
           "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
           "id": "6819802968",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2026-10-15",
           "title": "Flower In A Hurricane [From GTAVI: Original Score]",
           "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
-        },
-        {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
-          "id": "6792676860",
-          "rank": 10,
-          "releaseDate": "2026-07-24",
-          "title": "Been By Now",
-          "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 28 Nov 2026 11:41:13 +0000",
+        "observedAt": "Sun, 29 Nov 2026 11:51:47 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -469,7 +383,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-11-28T11:39:55Z",
+        "observedAt": "2026-11-29T11:51:22Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -478,9 +392,9 @@
       "year": 2025
     }
   },
-  "contentHash": "c93dec54f7193935c7389cae062ceac5c08ac841ea94b15c8835afb57ee3a561",
+  "contentHash": "c5029527fdf8809800665143b1da6b4996c763321d6f4105fb6625ba5d97535b",
   "country": "US",
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T11:39:55Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T11:51:22Z",
   "schemaVersion": 1
 }

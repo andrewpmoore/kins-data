@@ -17,7 +17,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -204,7 +204,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "2b873eb688e50f42a3dee23de36b264ab16da7e16e19b9a3fe63ed5b2f474d3f",
+  "contentHash": "344f8ca544eed6851486ca99fdc73bea9d646c1a0977fb3d132c70ba45bfa09e",
   "country": "us",
   "schemaVersion": 1,
   "year": 1999

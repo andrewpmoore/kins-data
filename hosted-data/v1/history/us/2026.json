@@ -322,12 +322,22 @@
             }
           ],
           "startDate": "2026-11-22"
+        },
+        {
+          "endDate": "2026-12-05",
+          "items": [
+            {
+              "rank": 1,
+              "title": "I Play Rocky"
+            }
+          ],
+          "startDate": "2026-11-29"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -569,7 +579,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "e90fc550b3b2d49512758f578f08d6cb3151ff0dd14867e40563720542449056",
+  "contentHash": "b8356f5050c9ce0937644938dab07c145bd55821c555c364e1fb022f4ce42144",
   "country": "us",
   "schemaVersion": 1,
   "year": 2026
