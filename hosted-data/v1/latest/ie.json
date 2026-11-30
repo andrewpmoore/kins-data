@@ -58,46 +58,46 @@
           "url": "https://music.apple.com/ie/album/step-into-christmas/1484997755?i=1484999360"
         },
         {
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
-          "id": "6819802968",
+          "artist": "Ariana Grande",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
+          "id": "1444319982",
           "rank": 7,
-          "releaseDate": "2026-10-15",
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "url": "https://music.apple.com/ie/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
-        },
-        {
-          "artist": "Ashe",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
-          "id": "6795697687",
-          "rank": 8,
-          "releaseDate": "2026-08-07",
-          "title": "Stop The Wedding!",
-          "url": "https://music.apple.com/ie/album/stop-the-wedding/6795697684?i=6795697687"
+          "releaseDate": "2013-12-13",
+          "title": "Santa Tell Me",
+          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
           "artist": "Michael Bublé",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
           "id": "669854831",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2011-10-14",
           "title": "It's Beginning To Look a Lot Like Christmas",
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
-          "artist": "Ariana Grande",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
-          "id": "1444319982",
+          "artist": "Ashe",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+          "id": "6795697687",
+          "rank": 9,
+          "releaseDate": "2026-08-07",
+          "title": "Stop The Wedding!",
+          "url": "https://music.apple.com/ie/album/stop-the-wedding/6795697684?i=6795697687"
+        },
+        {
+          "artist": "Band Aid",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/4f/55/994f5500-c7be-26c5-deff-4e33d9df7ae2/06UMGIM39644.rgb.jpg/100x100bb.jpg",
+          "id": "1445001424",
           "rank": 10,
-          "releaseDate": "2013-12-13",
-          "title": "Santa Tell Me",
-          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
+          "releaseDate": "1984-12-03",
+          "title": "Do They Know It's Christmas? (Original 1984 Version)",
+          "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 29 Nov 2026 11:52:44 +0000",
+        "observedAt": "Mon, 30 Nov 2026 13:29:53 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-11-29T11:51:22Z",
+        "observedAt": "2026-11-30T13:29:50Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "aa613ebb67dfe0481cd968eeccc1032b324b6863116e8e26f578759f49bea6f0",
+  "contentHash": "651e7a5c6c2b396db1eaa7ef95f0bbb740bae769e8b37e52b198b105788218ca",
   "country": "IE",
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T11:51:22Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T13:29:50Z",
   "schemaVersion": 1
 }

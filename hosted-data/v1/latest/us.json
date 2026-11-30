@@ -152,6 +152,92 @@
       },
       "title": "Circana BookScan Children's Frontlist Fiction"
     },
+    "movies": {
+      "id": "the-numbers-us-2026-11-27",
+      "items": [
+        {
+          "rank": 1,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "totalGross": "$231,681,000",
+          "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
+          "weekendGross": "$56,750,000"
+        },
+        {
+          "rank": 2,
+          "title": "Focker-in-Law",
+          "totalGross": "$39,500,000",
+          "url": "https://www.the-numbers.com/movie/Focker-in-Law-(2026)",
+          "weekendGross": "$26,440,000"
+        },
+        {
+          "rank": 3,
+          "title": "Hexed",
+          "totalGross": "$32,000,000",
+          "url": "https://www.the-numbers.com/movie/Hexed-(2026)",
+          "weekendGross": "$20,000,000"
+        },
+        {
+          "rank": 4,
+          "title": "Ebenezer",
+          "totalGross": "$47,582,000",
+          "url": "https://www.the-numbers.com/movie/Ebenezer-(2026)",
+          "weekendGross": "$8,425,000"
+        },
+        {
+          "rank": 5,
+          "title": "I Play Rocky",
+          "totalGross": "$22,735,000",
+          "url": "https://www.the-numbers.com/movie/I-Play-Rocky-(2026)",
+          "weekendGross": "$6,879,000"
+        },
+        {
+          "rank": 6,
+          "title": "The Cat in the Hat",
+          "totalGross": "$55,957,000",
+          "url": "https://www.the-numbers.com/movie/Cat-in-the-Hat-The-(2026)",
+          "weekendGross": "$4,449,577"
+        },
+        {
+          "rank": 7,
+          "title": "Hershey",
+          "totalGross": "$7,001,055",
+          "url": "https://www.the-numbers.com/movie/Hershey-(2026)",
+          "weekendGross": "$4,055,859"
+        },
+        {
+          "rank": 8,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "totalGross": "$4,160,000",
+          "url": "https://www.the-numbers.com/movie/Further-Mis-Adventures-of-Cliff-Booth-The-(2026)",
+          "weekendGross": "$2,650,000"
+        },
+        {
+          "rank": 9,
+          "title": "Paper Tiger",
+          "totalGross": "$3,990,103",
+          "url": "https://www.the-numbers.com/movie/Paper-Tiger-(2026)",
+          "weekendGross": "$2,000,207"
+        },
+        {
+          "rank": 10,
+          "title": "Club Kid",
+          "totalGross": "$6,203,163",
+          "url": "https://www.the-numbers.com/movie/Club-Kid-(2026)",
+          "weekendGross": "$1,633,482"
+        }
+      ],
+      "reportPeriod": "2026-11-27/2026-11-29",
+      "reportURL": "https://www.the-numbers.com/box-office-chart/weekend/2026/11/27",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "US theatrical weekend gross",
+        "observedAt": "2026-11-29",
+        "provider": "The Numbers",
+        "territory": "US",
+        "url": "https://www.the-numbers.com/box-office"
+      },
+      "title": "US weekend theatrical box office"
+    },
     "music": {
       "id": "apple-music-most-played",
       "items": [
@@ -165,22 +251,22 @@
           "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
-          "rank": 2,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
-        },
-        {
           "artist": "Kelly Clarkson",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg",
           "id": "720861445",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2013-10-25",
           "title": "Underneath the Tree",
           "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445"
+        },
+        {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 3,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
           "artist": "Ella Langley",
@@ -210,46 +296,46 @@
           "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
         },
         {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477290",
-          "rank": 7,
-          "releaseDate": "2026-09-17",
-          "title": "Last Thing You Need",
-          "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
-        },
-        {
-          "artist": "KAROL G, Judeline & rusowsky",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
-          "id": "6796864754",
-          "rank": 8,
-          "releaseDate": "2026-08-05",
-          "title": "BbY WOW",
-          "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
-        },
-        {
           "artist": "Dean Martin",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg",
           "id": "1440830243",
-          "rank": 9,
+          "rank": 7,
           "releaseDate": "1959-11-16",
           "title": "Let It Snow! Let It Snow! Let It Snow!",
           "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
         },
         {
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
-          "id": "6819802968",
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477290",
+          "rank": 8,
+          "releaseDate": "2026-09-17",
+          "title": "Last Thing You Need",
+          "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+        },
+        {
+          "artist": "Andy Williams",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
+          "id": "171434594",
+          "rank": 9,
+          "releaseDate": "1963-10-14",
+          "title": "It's the Most Wonderful Time of the Year",
+          "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+        },
+        {
+          "artist": "KAROL G, Judeline & rusowsky",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+          "id": "6796864754",
           "rank": 10,
-          "releaseDate": "2026-10-15",
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+          "releaseDate": "2026-08-05",
+          "title": "BbY WOW",
+          "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 29 Nov 2026 11:51:47 +0000",
+        "observedAt": "Mon, 30 Nov 2026 13:29:51 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -383,7 +469,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-11-29T11:51:22Z",
+        "observedAt": "2026-11-30T13:29:50Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -392,9 +478,9 @@
       "year": 2025
     }
   },
-  "contentHash": "c5029527fdf8809800665143b1da6b4996c763321d6f4105fb6625ba5d97535b",
+  "contentHash": "74362e5a77b03a8b0a2a1582910091b34b40b0d887daad379b6e1f05eac97d92",
   "country": "US",
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T11:51:22Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T13:29:50Z",
   "schemaVersion": 1
 }

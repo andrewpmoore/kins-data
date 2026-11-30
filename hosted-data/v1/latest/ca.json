@@ -22,10 +22,19 @@
           "url": "https://music.apple.com/ca/album/louie-v-feat-gurlez-akhtar/6838298907?i=6838299173"
         },
         {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 3,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+        },
+        {
           "artist": "Cheema Y & Gur Sidhu",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
           "id": "6838298915",
-          "rank": 3,
+          "rank": 4,
           "releaseDate": "2026-11-27",
           "title": "Baba Marley",
           "url": "https://music.apple.com/ca/album/baba-marley/6838298907?i=6838298915"
@@ -34,19 +43,10 @@
           "artist": "Cheema Y & Gur Sidhu",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
           "id": "6838298911",
-          "rank": 4,
+          "rank": 5,
           "releaseDate": "2026-11-27",
           "title": "Brownie",
           "url": "https://music.apple.com/ca/album/brownie/6838298907?i=6838298911"
-        },
-        {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 5,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Cheema Y & Gur Sidhu",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/ca/album/g-star/6838298907?i=6838299185"
         },
         {
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
-          "id": "6819802968",
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
           "rank": 10,
-          "releaseDate": "2026-10-15",
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "url": "https://music.apple.com/ca/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/ca/album/last-christmas-single-version/202117886?i=202117984"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 29 Nov 2026 11:51:47 +0000",
+        "observedAt": "Mon, 30 Nov 2026 13:29:52 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-11-29T11:51:22Z",
+        "observedAt": "2026-11-30T13:29:50Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "081901ad2170a4dd5b78f3680e63095394126a0c379c9ff39c08047c11f413a3",
+  "contentHash": "606b2bc83b65ba284ec93bb29c9d6400ebdf41f939b495ca3b1bea01a1e81d74",
   "country": "CA",
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T11:51:22Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T13:29:50Z",
   "schemaVersion": 1
 }
