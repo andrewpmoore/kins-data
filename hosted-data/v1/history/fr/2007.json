@@ -317,7 +317,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "FR",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=FR"
@@ -584,7 +584,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-20",
+        "observedAt": "2026-11-27",
         "provider": "Wikipedia contributors",
         "territory": "FR",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_in_France"
@@ -592,7 +592,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "4b8554dbccd4ea3865d0bd9105c7c27b52359ab338c632c6fd594c0ab257e715",
+  "contentHash": "aa98145160e663df0795aed66bf83967f6296ee298fcaa32be826f89598cb51a",
   "country": "fr",
   "schemaVersion": 1,
   "year": 2007

@@ -227,7 +227,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -612,7 +612,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "345f915809be1c2b04b60a9ea90918c298d58bb68c8d95a54ada66d49e50967c",
+  "contentHash": "02d81d9ba54c2644780a1431ab60eaa78c8d966c9c10761ee550a8b953f08e5b",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1956

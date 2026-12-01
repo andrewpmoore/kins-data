@@ -327,7 +327,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "FR",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=FR"
@@ -473,7 +473,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-20",
+        "observedAt": "2026-11-27",
         "provider": "Wikipedia contributors",
         "territory": "FR",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_in_France"
@@ -481,7 +481,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "cb918f3abac6ebf4bc1a3a0e5d8aff98f000e0452380735d25e1eb11659a4358",
+  "contentHash": "dfb7480a70c61795876c5656d70a261d8408f8f8d822f060aa3cffb8914259b8",
   "country": "fr",
   "schemaVersion": 1,
   "year": 2000

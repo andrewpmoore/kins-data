@@ -40,22 +40,22 @@
           "url": "https://music.apple.com/ie/album/merry-christmas-everyone/347010666?i=347010852"
         },
         {
-          "artist": "Kelly Clarkson",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
-          "id": "1537216368",
-          "rank": 5,
-          "releaseDate": "2013-10-25",
-          "title": "Underneath the Tree",
-          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
-        },
-        {
           "artist": "Elton John",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/100x100bb.jpg",
           "id": "1484999360",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "1973-10-05",
           "title": "Step into Christmas",
           "url": "https://music.apple.com/ie/album/step-into-christmas/1484997755?i=1484999360"
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 6,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
           "artist": "Ariana Grande",
@@ -67,22 +67,22 @@
           "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
+          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
+          "id": "6819802968",
+          "rank": 8,
+          "releaseDate": "2026-10-15",
+          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+          "url": "https://music.apple.com/ie/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+        },
+        {
           "artist": "Michael Bublé",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
           "id": "669854831",
-          "rank": 8,
+          "rank": 9,
           "releaseDate": "2011-10-14",
           "title": "It's Beginning To Look a Lot Like Christmas",
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
-        },
-        {
-          "artist": "Ashe",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
-          "id": "6795697687",
-          "rank": 9,
-          "releaseDate": "2026-08-07",
-          "title": "Stop The Wedding!",
-          "url": "https://music.apple.com/ie/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
           "artist": "Band Aid",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 30 Nov 2026 13:29:53 +0000",
+        "observedAt": "Tue, 1 Dec 2026 20:56:59 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-11-30T13:29:50Z",
+        "observedAt": "2026-12-01T20:56:55Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "651e7a5c6c2b396db1eaa7ef95f0bbb740bae769e8b37e52b198b105788218ca",
+  "contentHash": "b38036a47a460ff6cd85a69f545c43acf29da75ec057a07cdebfcea77c794a8b",
   "country": "IE",
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T13:29:50Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T20:56:55Z",
   "schemaVersion": 1
 }

@@ -367,7 +367,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "ES",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=ES"
@@ -711,7 +711,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-13",
+        "observedAt": "2026-11-20",
         "provider": "Wikipedia contributors",
         "territory": "ES",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Spain)"
@@ -719,7 +719,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "02f34ff0d38125994e68156c398c7981ae970cd016f7dd28a541c125a570088c",
+  "contentHash": "30bca5807dd99b8b015a44651920c346e9daa763e5c795b405e2f5e3ff1baa54",
   "country": "es",
   "schemaVersion": 1,
   "year": 2004

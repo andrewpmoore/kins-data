@@ -287,7 +287,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "ES",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=ES"
@@ -609,7 +609,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-13",
+        "observedAt": "2026-11-20",
         "provider": "Wikipedia contributors",
         "territory": "ES",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Spain)"
@@ -617,7 +617,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "d3a7430600634dcab4e3f01665bc9d47a68f3a39a04b24473aae1b516ef3ebe2",
+  "contentHash": "591d1cdb92deb6f1ed2561196507fcab43539fc4c411df2cdf203123e6aa28a4",
   "country": "es",
   "schemaVersion": 1,
   "year": 2002

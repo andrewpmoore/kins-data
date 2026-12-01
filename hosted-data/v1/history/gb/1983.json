@@ -277,7 +277,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -552,7 +552,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "37f9eff119efd160b2706460aa1f3c06b3ce6cd8ddceeeeb86839b1e175a7213",
+  "contentHash": "e5b6da2f39b0aa8ad9ab2c55653ef9e0a54be50296ada838b188e2e23309d75e",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1983

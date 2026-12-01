@@ -287,7 +287,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "DE",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=DE"
@@ -496,7 +496,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "dd547e913b59210bc711a69a5281bc186166278cb2a60652986971d07e8ad207",
+  "contentHash": "14bb8f619a435f76449911237db360585e343db3525e631c26b30cc45b908a39",
   "country": "de",
   "schemaVersion": 1,
   "year": 2005

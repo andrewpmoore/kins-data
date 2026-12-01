@@ -337,7 +337,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -645,7 +645,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "a947a30e259cf06e8d8391908da7edfbd2d4b70e17ea71d8409881a6ecda3599",
+  "contentHash": "f380a51d1479d2b07cb88558430533c0c0cb94d6b94fc441acb308fae876f4e4",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2006

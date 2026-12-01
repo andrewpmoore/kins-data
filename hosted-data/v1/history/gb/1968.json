@@ -127,7 +127,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -776,7 +776,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "c81ae20b55d86ff74b0190a481878f26e6e23647897e7aca2ddab7f00b60dcfb",
+  "contentHash": "6308bef1bc8ebdd6fed18e19635bec7a072cddd54d2ea525afa0f16ec695dc38",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1968

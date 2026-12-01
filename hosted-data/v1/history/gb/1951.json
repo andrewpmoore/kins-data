@@ -177,7 +177,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -185,7 +185,7 @@
       "title": "Historical number-one box office film"
     }
   },
-  "contentHash": "b0b4221536ea455c54f75d366b15e1d912dc3206056705ec6547c4cb46dc028e",
+  "contentHash": "853e401bc7d1cb3c2a8a5f8f1f5e807b54de1c469c30a7451a74c63e856c80e8",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1951

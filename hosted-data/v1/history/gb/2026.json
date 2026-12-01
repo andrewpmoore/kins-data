@@ -312,12 +312,22 @@
             }
           ],
           "startDate": "2026-11-22"
+        },
+        {
+          "endDate": "2026-12-05",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Hexed"
+            }
+          ],
+          "startDate": "2026-11-29"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -548,7 +558,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "78ca7ccd957503e121b233f95050fde04251610eac6f6f332385a83701b43e09",
+  "contentHash": "d701bcd76aa6941b53ec9784f034715aa8fe46893135a1490ed9fd0149267aac",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2026

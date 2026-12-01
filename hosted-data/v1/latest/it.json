@@ -4,94 +4,94 @@
       "id": "cinetel-national-week-2026-11-29",
       "items": [
         {
-          "admissions": 299605,
+          "admissions": 299772,
           "countryOfOrigin": "USA",
           "distributor": "NOTORIOUS PICTURES",
           "rank": 1,
           "releaseDate": "2026-11-19",
           "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-          "weekendGrossEUR": 2462683.12
+          "weekendGrossEUR": 2463783.62
         },
         {
-          "admissions": 290214,
+          "admissions": 290704,
           "countryOfOrigin": "ITA",
           "distributor": "NOTORIOUS PICTURES",
           "rank": 2,
           "releaseDate": "2026-11-05",
           "title": "SE DOMANI NON TORNO",
-          "weekendGrossEUR": 1665747.22
+          "weekendGrossEUR": 1668668.72
         },
         {
-          "admissions": 205547,
+          "admissions": 207156,
           "countryOfOrigin": "ITA",
           "distributor": "MEDUSA FILM",
           "rank": 3,
           "releaseDate": "2026-11-26",
           "title": "LA NOTTE DELLE FRAGOLE",
-          "weekendGrossEUR": 1540126.79
+          "weekendGrossEUR": 1551362.79
         },
         {
-          "admissions": 171146,
+          "admissions": 171499,
           "countryOfOrigin": "USA",
           "distributor": "EAGLE PICTURES",
           "rank": 4,
           "releaseDate": "2026-11-12",
           "title": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
-          "weekendGrossEUR": 1307496.09
+          "weekendGrossEUR": 1309856.09
         },
         {
-          "admissions": 151660,
+          "admissions": 152048,
           "countryOfOrigin": "USA",
           "distributor": "WALT DISNEY S.M.P. ITALIA",
           "rank": 5,
           "releaseDate": "2026-11-26",
           "title": "HEXE: IL REGNO DELLE STREGHE",
-          "weekendGrossEUR": 1173690.86
+          "weekendGrossEUR": 1176081.36
         },
         {
-          "admissions": 114686,
+          "admissions": 114824,
           "countryOfOrigin": "USA",
           "distributor": "EAGLE PICTURES",
           "rank": 6,
           "releaseDate": "2026-11-26",
           "title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-          "weekendGrossEUR": 917944.31
+          "weekendGrossEUR": 918858.81
         },
         {
-          "admissions": 45696,
+          "admissions": 45734,
           "countryOfOrigin": "ITA",
           "distributor": "PLAION PICTURES",
           "rank": 7,
           "releaseDate": "2026-11-26",
           "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-          "weekendGrossEUR": 439083.93
+          "weekendGrossEUR": 439455.93
         },
         {
-          "admissions": 55494,
+          "admissions": 55471,
           "countryOfOrigin": "ITA",
           "distributor": "FANDANGO",
           "rank": 8,
           "releaseDate": "2026-11-23",
           "title": "MUSTANG",
-          "weekendGrossEUR": 428191.56
+          "weekendGrossEUR": 428025.56
         },
         {
-          "admissions": 46831,
+          "admissions": 46914,
           "countryOfOrigin": "DNK",
           "distributor": "BIM DISTRIBUZIONE",
           "rank": 9,
           "releaseDate": "2026-11-19",
           "title": "FJORD",
-          "weekendGrossEUR": 319118.55
+          "weekendGrossEUR": 319706.05
         },
         {
-          "admissions": 43947,
+          "admissions": 44044,
           "countryOfOrigin": "ITA",
           "distributor": "01 DISTRIBUTION",
           "rank": 10,
           "releaseDate": "2026-11-12",
           "title": "IL RUMORE DELLE COSE NUOVE",
-          "weekendGrossEUR": 311567.74
+          "weekendGrossEUR": 312189.24
         }
       ],
       "reportPeriod": "2026-11-23/2026-11-29",
@@ -202,7 +202,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 30 Nov 2026 13:30:21 +0000",
+        "observedAt": "Tue, 1 Dec 2026 20:57:31 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-11-30T13:29:50Z",
+        "observedAt": "2026-12-01T20:56:55Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "654dd9bf021dbf2bcba20d6820c673b0cd6f60d2e9f9d86f5c11f5f0a61cd88d",
+  "contentHash": "139c1db4d2faf1aa59d04eccd5525c870bbe0397f006290ba28b7ff8e02e6bfe",
   "country": "IT",
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T13:29:50Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T20:56:55Z",
   "schemaVersion": 1
 }

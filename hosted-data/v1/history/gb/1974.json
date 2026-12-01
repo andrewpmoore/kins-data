@@ -267,7 +267,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -652,7 +652,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "4dab6785372cc32a3ade83c295cf5871b5f7e743972d5908051fc2ff5edc9d50",
+  "contentHash": "815a4dda60d7af092a4ec7a7789c95849b03ac6fb00eada5002b3becadb816db",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1974

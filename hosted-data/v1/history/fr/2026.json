@@ -262,12 +262,22 @@
             }
           ],
           "startDate": "2026-11-22"
+        },
+        {
+          "endDate": "2026-12-05",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Hexed"
+            }
+          ],
+          "startDate": "2026-11-29"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "FR",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=FR"
@@ -386,12 +396,23 @@
             }
           ],
           "startDate": "2026-11-20"
+        },
+        {
+          "endDate": "2026-12-03",
+          "items": [
+            {
+              "artist": "Justice featuring Tame Impala, SZA, and King Gizzard & the Lizard Wizard",
+              "rank": 1,
+              "title": "Flower in a Hurricane"
+            }
+          ],
+          "startDate": "2026-11-27"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-20",
+        "observedAt": "2026-11-27",
         "provider": "Wikipedia contributors",
         "territory": "FR",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_in_France"
@@ -399,7 +420,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "ea965895e0e70e1a214632eb004b68a66337c81f4f227176a44416e41542d989",
+  "contentHash": "df6eeed61c8ee88f70684ce3faadfca62edb4b3225cb85a0199e6a79b44399a9",
   "country": "fr",
   "schemaVersion": 1,
   "year": 2026

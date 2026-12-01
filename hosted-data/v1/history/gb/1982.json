@@ -277,7 +277,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -585,7 +585,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "b90a47b71e7043baa5620bc6f5911496f1d2c01b4c7a37741a7d88612da7b301",
+  "contentHash": "b316dc5d42b7393d02d35bb6d3295754a1d273c00c82029d3b9051c94440988d",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1982

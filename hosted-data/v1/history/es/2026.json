@@ -242,12 +242,22 @@
             }
           ],
           "startDate": "2026-11-15"
+        },
+        {
+          "endDate": "2026-12-05",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Hexed"
+            }
+          ],
+          "startDate": "2026-11-29"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "ES",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=ES"
@@ -412,7 +422,7 @@
           "startDate": "2026-10-23"
         },
         {
-          "endDate": "2026-11-19",
+          "endDate": "2026-11-26",
           "items": [
             {
               "artist": "Lucho RK",
@@ -426,7 +436,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-13",
+        "observedAt": "2026-11-20",
         "provider": "Wikipedia contributors",
         "territory": "ES",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Spain)"
@@ -434,7 +444,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "88291238bde2ad48a74120e432407dca404a7d786ca710c6beba449c3664f488",
+  "contentHash": "872dc959ed45f1b1268a9130d5ccdfc68a005a869b881d8b988ac8bcc7ce99eb",
   "country": "es",
   "schemaVersion": 1,
   "year": 2026

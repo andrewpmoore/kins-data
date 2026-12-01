@@ -277,7 +277,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -530,7 +530,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "6c20970552d5bbe593c9d4b323ff3706e5604a584a6bfb4da45f9dc3d32bb7d1",
+  "contentHash": "ed78c55a91c7ada1a20d2398dcdc695cbd196068d1c2e11ef1333df40d603185",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1984

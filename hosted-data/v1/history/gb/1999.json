@@ -47,7 +47,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -707,7 +707,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "f006e3bdb646bb4be284f4b59d24b7db12e744d819cbb3d0c2d20346c4d7c0eb",
+  "contentHash": "c0e31326867738b88d860925dfa815b3e7a9d0339046351117c4e6fedb45a08c",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1999

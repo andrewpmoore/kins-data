@@ -947,7 +947,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -1211,7 +1211,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "38929875954cc2ff4803d8472bef704faadce2025351492906d1345c6db74b52",
+  "contentHash": "11c716610e98fc0e269dff3a92191c97908ed2ae2f7cd6762987aa059994835d",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1985

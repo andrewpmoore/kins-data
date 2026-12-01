@@ -327,7 +327,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -1042,7 +1042,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "87ef2b87df30ef4d8ab1b12b48fe95815e480650200d1807fdb7c1644ce8eaba",
+  "contentHash": "1feac33f04aee2f71055a49c112eaab8391acb3c722d5f960055950ce1fe3737",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1973

@@ -47,7 +47,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-22",
+        "observedAt": "2026-11-29",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -597,7 +597,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "9727cd20e5a08f293b2d1e6c28fb9189520d49a0d42624cb4c992acfc321381e",
+  "contentHash": "658c1debe2dd01e994d9188b4fcb220e7966a5c506e45b4e2c6d847fccbb97cd",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1998
