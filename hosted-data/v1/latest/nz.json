@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-01",
+      "id": "bookhub-nielsen-indie-2026-12-03",
       "items": [
         {
           "category": "Fiction",
@@ -68,57 +68,12 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-01",
+        "observedAt": "2026-12-03",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
       },
       "title": "Official Nielsen Indie Top 10"
-    },
-    "childrensBooks": {
-      "audience": "children",
-      "id": "booksellers-nz-children-2026-11-26",
-      "items": [
-        {
-          "creator": "Deano Yipadee & Bruce Potter",
-          "isbn13": "9781775439295",
-          "rank": 1,
-          "title": "Nee Naw's Cracker Christmas"
-        },
-        {
-          "creator": "Blair Cooper & Cheryl Smith",
-          "isbn13": "9781067027100",
-          "rank": 2,
-          "title": "Pee Wee the Kiwi's Christmas Adventure"
-        },
-        {
-          "creator": "Lynley Dodd",
-          "isbn13": "9780143504450",
-          "rank": 3,
-          "title": "Hairy Maclary from Donaldson's Dairy"
-        },
-        {
-          "creator": "Lynley Dodd",
-          "isbn13": "9781776957477",
-          "rank": 4,
-          "title": "Hairy Maclary and Friends Christmas Fun"
-        },
-        {
-          "creator": "Kat Quin",
-          "isbn13": "9781067079307",
-          "rank": 5,
-          "title": "Who, Who? Ruru? (Kuwi & Friends)"
-        }
-      ],
-      "source": {
-        "kind": "publicBookChart",
-        "metric": "NZ Children and Teens",
-        "observedAt": "2026-11-26",
-        "provider": "Booksellers Aotearoa / Nielsen BookScan",
-        "territory": "NZ",
-        "url": "https://www.booksellers.co.nz/news/nielsen-bookscan"
-      },
-      "title": "NZ Children and Teens"
     },
     "movies": {
       "id": "box-office-mojo-nz-2026-11-29",
@@ -164,22 +119,22 @@
       "id": "apple-music-most-played",
       "items": [
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 1,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/nz/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "Ella Langley",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
           "id": "1844932150",
-          "rank": 2,
+          "rank": 1,
           "releaseDate": "2025-10-17",
           "title": "Choosin' Texas",
           "url": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 2,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/nz/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Olivia Dean",
@@ -218,22 +173,22 @@
           "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
         },
         {
-          "artist": "Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
-          "id": "1817609507",
-          "rank": 7,
-          "releaseDate": "2026-09-26",
-          "title": "So Easy (To Fall In Love)",
-          "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
-        },
-        {
           "artist": "Sam Fender & Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
           "id": "1820918468",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2025-10-17",
           "title": "Rein Me In",
           "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
+          "artist": "Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+          "id": "1817609507",
+          "rank": 8,
+          "releaseDate": "2026-09-26",
+          "title": "So Easy (To Fall In Love)",
+          "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
           "artist": "Jamie Miller",
@@ -245,19 +200,19 @@
           "url": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373"
         },
         {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992115",
           "rank": 10,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
+          "releaseDate": "2026-06-12",
+          "title": "stupid song",
+          "url": "https://music.apple.com/nz/album/stupid-song/1889992111?i=1889992115"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 1 Dec 2026 20:57:01 +0000",
+        "observedAt": "Thu, 3 Dec 2026 02:07:17 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -420,9 +375,9 @@
       "year": 2025
     }
   },
-  "contentHash": "972996e3fd5fb8eeee1c9ceb5655b93b1b6c2d2ffca3dccdf171a23034589491",
+  "contentHash": "b0f0426b85a762e2fd24cda4565c3d50a4adb2f79d25a835a68a52004edcb0c5",
   "country": "NZ",
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T20:56:55Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T02:05:53Z",
   "schemaVersion": 1
 }

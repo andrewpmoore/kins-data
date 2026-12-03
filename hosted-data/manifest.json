@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-01T20:56:55Z",
-  "latestDate": "2026-12-01",
+  "generatedAt": "2026-12-03T02:05:53Z",
+  "latestDate": "2026-12-03",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -110,8 +110,9 @@
       "status": "ok"
     },
     {
+      "detail": "Booksellers NZ section contains no ranked books",
       "source": "publicBooks/childrensBooks/NZ",
-      "status": "ok"
+      "status": "error"
     },
     {
       "detail": "SSA-derived mirror · latest available birth year 2025; ranks only, no counts",
@@ -144,8 +145,9 @@
       "status": "ok"
     },
     {
+      "detail": "Unable to fetch https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados']' returned non-zero exit status 60.",
       "source": "governmentNames/ES",
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "governmentNames/IT",
@@ -154,6 +156,11 @@
     {
       "detail": "latest published annual chart retained until its official replacement",
       "source": "namesFallback/NZ",
+      "status": "carried"
+    },
+    {
+      "detail": "latest published annual chart retained until its official replacement",
+      "source": "namesFallback/ES",
       "status": "carried"
     },
     {

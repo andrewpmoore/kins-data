@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 1 Dec 2026 20:57:28 +0000",
+        "observedAt": "Thu, 3 Dec 2026 02:07:17 +0000",
         "provider": "Apple Music",
         "territory": "DE",
         "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
-        "observedAt": "2026-12-01T20:56:55Z",
+        "observedAt": "2026-12-03T02:05:53Z",
         "provider": "Gesellschaft für deutsche Sprache",
         "territory": "DE",
         "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "7f2c463898701035858507ab43b438998194209c66684aef95b1c0330b85f5dc",
+  "contentHash": "b80d47ac1ebb1e8d9868eb0c5dc3c6948b876d4aac82f9bcac647b468ac31622",
   "country": "DE",
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T20:56:55Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T02:05:53Z",
   "schemaVersion": 1
 }

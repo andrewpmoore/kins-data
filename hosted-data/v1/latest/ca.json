@@ -4,10 +4,19 @@
       "id": "apple-music-most-played",
       "items": [
         {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 1,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+        },
+        {
           "artist": "Cheema Y & Gur Sidhu",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
           "id": "6838298913",
-          "rank": 1,
+          "rank": 2,
           "releaseDate": "2026-11-27",
           "title": "Luxury",
           "url": "https://music.apple.com/ca/album/luxury/6838298907?i=6838298913"
@@ -16,19 +25,10 @@
           "artist": "Cheema Y & Gur Sidhu",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
           "id": "6838299173",
-          "rank": 2,
+          "rank": 3,
           "releaseDate": "2026-11-27",
           "title": "Louie V (feat. Gurlez Akhtar)",
           "url": "https://music.apple.com/ca/album/louie-v-feat-gurlez-akhtar/6838298907?i=6838299173"
-        },
-        {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 3,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Cheema Y & Gur Sidhu",
@@ -49,37 +49,10 @@
           "url": "https://music.apple.com/ca/album/brownie/6838298907?i=6838298911"
         },
         {
-          "artist": "Cheema Y & Gur Sidhu",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
-          "id": "6838299163",
-          "rank": 6,
-          "releaseDate": "2026-11-27",
-          "title": "Ghost",
-          "url": "https://music.apple.com/ca/album/ghost/6838298907?i=6838299163"
-        },
-        {
-          "artist": "Cheema Y & Gur Sidhu",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
-          "id": "6838299180",
-          "rank": 7,
-          "releaseDate": "2026-11-27",
-          "title": "Pull Up",
-          "url": "https://music.apple.com/ca/album/pull-up/6838298907?i=6838299180"
-        },
-        {
-          "artist": "Cheema Y & Gur Sidhu",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
-          "id": "6838299283",
-          "rank": 8,
-          "releaseDate": "2026-11-27",
-          "title": "LOA",
-          "url": "https://music.apple.com/ca/album/loa/6838298907?i=6838299283"
-        },
-        {
           "artist": "Ella Langley",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
           "id": "1844932150",
-          "rank": 9,
+          "rank": 6,
           "releaseDate": "2025-10-17",
           "title": "Choosin' Texas",
           "url": "https://music.apple.com/ca/album/choosin-texas/1844932149?i=1844932150"
@@ -87,17 +60,44 @@
         {
           "artist": "Cheema Y & Gur Sidhu",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
-          "id": "6838299185",
-          "rank": 10,
+          "id": "6838299163",
+          "rank": 7,
           "releaseDate": "2026-11-27",
-          "title": "G-Star",
-          "url": "https://music.apple.com/ca/album/g-star/6838298907?i=6838299185"
+          "title": "Ghost",
+          "url": "https://music.apple.com/ca/album/ghost/6838298907?i=6838299163"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 8,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/ca/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "Cheema Y & Gur Sidhu",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
+          "id": "6838299180",
+          "rank": 9,
+          "releaseDate": "2026-11-27",
+          "title": "Pull Up",
+          "url": "https://music.apple.com/ca/album/pull-up/6838298907?i=6838299180"
+        },
+        {
+          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
+          "id": "6819802968",
+          "rank": 10,
+          "releaseDate": "2026-10-15",
+          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+          "url": "https://music.apple.com/ca/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 1 Dec 2026 20:56:59 +0000",
+        "observedAt": "Thu, 3 Dec 2026 02:06:23 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-01T20:56:55Z",
+        "observedAt": "2026-12-03T02:05:53Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "2cdb9b43e5bf9c415e5919974b30137896ffb367d371f8bbc962f9fc3043dfdf",
+  "contentHash": "c4c36a65eca08522729c6fe1e67f58d687689da8947f63500cf70450df48ff6f",
   "country": "CA",
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T20:56:55Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T02:05:53Z",
   "schemaVersion": 1
 }
