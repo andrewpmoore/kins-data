@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-03T02:05:53Z",
+        "observedAt": "2026-12-04T04:10:10Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -185,22 +185,22 @@
           "url": "https://music.apple.com/gb/album/step-into-christmas/1484997755?i=1484999360"
         },
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 6,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "Kelly Clarkson",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
           "id": "1537216368",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2013-10-25",
           "title": "Underneath the Tree",
           "url": "https://music.apple.com/gb/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 7,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Leona Lewis",
@@ -233,7 +233,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 3 Dec 2026 02:05:54 +0000",
+        "observedAt": "Fri, 4 Dec 2026 04:10:12 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-03T02:05:53Z",
+        "observedAt": "2026-12-04T04:10:10Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "a0a28ad0522ee2718adcbf3cab9ae7ead855eb14dd23f3074424e005a37eedcf",
+  "contentHash": "9ecd606e65a9ca8848015beda065de892c92808f37eec11e7bd8a5cfdf2d47b9",
   "country": "GB",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T02:05:53Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T04:10:10Z",
   "schemaVersion": 1
 }

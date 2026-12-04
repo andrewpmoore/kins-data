@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/ie/album/last-christmas-single-version/202117886?i=202117984"
         },
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 2,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "The Pogues",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/100x100bb.jpg",
           "id": "52576042",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "1987-11-23",
           "title": "Fairytale of New York (feat. Kirsty MacColl)",
           "url": "https://music.apple.com/ie/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 3,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Shakin' Stevens",
@@ -76,28 +76,28 @@
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
-          "artist": "Ashe",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
-          "id": "6795697687",
+          "artist": "Band Aid",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/4f/55/994f5500-c7be-26c5-deff-4e33d9df7ae2/06UMGIM39644.rgb.jpg/100x100bb.jpg",
+          "id": "1445001424",
           "rank": 9,
-          "releaseDate": "2026-08-07",
-          "title": "Stop The Wedding!",
-          "url": "https://music.apple.com/ie/album/stop-the-wedding/6795697684?i=6795697687"
+          "releaseDate": "1984-12-03",
+          "title": "Do They Know It's Christmas? (Original 1984 Version)",
+          "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
         },
         {
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
-          "id": "6819802968",
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
           "rank": 10,
-          "releaseDate": "2026-10-15",
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "url": "https://music.apple.com/ie/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 3 Dec 2026 02:07:16 +0000",
+        "observedAt": "Fri, 4 Dec 2026 04:10:43 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-03T02:05:53Z",
+        "observedAt": "2026-12-04T04:10:10Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "0656437682467b877c26fb8483f2d779e9d17b76d56c1bf7addc505377c1f780",
+  "contentHash": "f3e6e7185e0c6306ba47fef4fe276702c8cb5da525b9e60d5663c194c68de547",
   "country": "IE",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T02:05:53Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T04:10:10Z",
   "schemaVersion": 1
 }

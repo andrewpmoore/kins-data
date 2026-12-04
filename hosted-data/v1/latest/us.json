@@ -263,40 +263,40 @@
           "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
         },
         {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 3,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
           "artist": "Bobby Helms",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
           "id": "1358462132",
-          "rank": 3,
+          "rank": 4,
           "releaseDate": "1957-12-02",
           "title": "Jingle Bell Rock",
           "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
-          "artist": "Kelly Clarkson",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg",
-          "id": "720861445",
-          "rank": 4,
-          "releaseDate": "2013-10-25",
-          "title": "Underneath the Tree",
-          "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445"
+          "artist": "Drake",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/100x100bb.jpg",
+          "id": "6769568596",
+          "rank": 5,
+          "releaseDate": "2026-05-15",
+          "title": "Janice STFU",
+          "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
         },
         {
           "artist": "The Ronettes",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
           "id": "336037282",
-          "rank": 5,
+          "rank": 6,
           "releaseDate": "1963-11-22",
           "title": "Sleigh Ride",
           "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
-        },
-        {
-          "artist": "Drake",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/100x100bb.jpg",
-          "id": "6769568596",
-          "rank": 6,
-          "releaseDate": "2026-05-15",
-          "title": "Janice STFU",
-          "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
         },
         {
           "artist": "Morgan Wallen",
@@ -308,10 +308,19 @@
           "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
         },
         {
+          "artist": "Brenda Lee",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+          "id": "1444032015",
+          "rank": 8,
+          "releaseDate": "1958-01-01",
+          "title": "Rockin' Around the Christmas Tree (Single)",
+          "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
+        },
+        {
           "artist": "Morgan Wallen",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
           "id": "6792676860",
-          "rank": 8,
+          "rank": 9,
           "releaseDate": "2026-07-24",
           "title": "Been By Now",
           "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
@@ -320,25 +329,16 @@
           "artist": "KAROL G, Judeline & rusowsky",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
           "id": "6796864754",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2026-08-05",
           "title": "BbY WOW",
           "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
-        },
-        {
-          "artist": "Wham!",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
-          "id": "202117984",
-          "rank": 10,
-          "releaseDate": "1984-12-01",
-          "title": "Last Christmas (Single Version)",
-          "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 3 Dec 2026 02:06:21 +0000",
+        "observedAt": "Fri, 4 Dec 2026 04:10:12 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -472,7 +472,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-03T02:05:53Z",
+        "observedAt": "2026-12-04T04:10:10Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -481,9 +481,9 @@
       "year": 2025
     }
   },
-  "contentHash": "9b4c761f874b729cd758d5e8aa6871457e06eb5666c3b6f5bce4cf3d2e5c7db6",
+  "contentHash": "76cca00908c0a369220d045d669935c76046b9107c0dde0d1535e2e5db172d56",
   "country": "US",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T02:05:53Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T04:10:10Z",
   "schemaVersion": 1
 }

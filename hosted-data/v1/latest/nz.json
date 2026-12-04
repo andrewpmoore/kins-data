@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-03",
+      "id": "bookhub-nielsen-indie-2026-12-04",
       "items": [
         {
           "category": "Fiction",
@@ -68,7 +68,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-03",
+        "observedAt": "2026-12-04",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
@@ -79,28 +79,84 @@
       "id": "box-office-mojo-nz-2026-11-29",
       "items": [
         {
-          "distributor": "Walt Disney Pictures",
+          "distributor": "STX International",
           "rank": 1,
-          "title": "Hexed",
-          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_1",
-          "weekendGross": "$77,996",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_1",
+          "weekendGross": "$457,384",
+          "weeksOnRelease": "2"
+        },
+        {
+          "distributor": "Paramount Pictures International",
+          "rank": 2,
+          "title": "Focker In-Law",
+          "url": "https://www.boxofficemojo.com/release/rl1993375745/?ref_=bo_we_table_2",
+          "weekendGross": "$106,762",
           "weeksOnRelease": "1"
         },
         {
           "distributor": "Walt Disney Pictures",
-          "rank": 2,
+          "rank": 3,
+          "title": "Hexed",
+          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_3",
+          "weekendGross": "$77,996",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "A24",
+          "rank": 4,
+          "title": "You Can See Everything",
+          "url": "https://www.boxofficemojo.com/release/rl2254733569/?ref_=bo_we_table_4",
+          "weekendGross": "$53,281",
+          "weeksOnRelease": "3"
+        },
+        {
+          "distributor": "STX International",
+          "rank": 5,
+          "title": "Wicker",
+          "url": "https://www.boxofficemojo.com/release/rl3882189057/?ref_=bo_we_table_5",
+          "weekendGross": "$34,844",
+          "weeksOnRelease": "4"
+        },
+        {
+          "distributor": "-",
+          "rank": 6,
+          "title": "Yeh Prem Mol Liya",
+          "url": "https://www.boxofficemojo.com/release/rl3563618561/?ref_=bo_we_table_6",
+          "weekendGross": "$29,059",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Sony Pictures Releasing",
+          "rank": 7,
+          "title": "Ramayana",
+          "url": "https://www.boxofficemojo.com/release/rl3865411841/?ref_=bo_we_table_7",
+          "weekendGross": "$20,305",
+          "weeksOnRelease": "4"
+        },
+        {
+          "distributor": "Paramount Pictures International",
+          "rank": 8,
+          "title": "Ebenezer",
+          "url": "https://www.boxofficemojo.com/release/rl418545665/?ref_=bo_we_table_8",
+          "weekendGross": "$17,260",
+          "weeksOnRelease": "3"
+        },
+        {
+          "distributor": "Walt Disney Pictures",
+          "rank": 9,
           "title": "Wild Horse Nine",
-          "url": "https://www.boxofficemojo.com/release/rl2724364545/?ref_=bo_we_table_2",
+          "url": "https://www.boxofficemojo.com/release/rl2724364545/?ref_=bo_we_table_9",
           "weekendGross": "$11,224",
           "weeksOnRelease": "4"
         },
         {
-          "distributor": "Walt Disney Pictures",
-          "rank": 3,
-          "title": "Everest: The Other Side",
-          "url": "https://www.boxofficemojo.com/release/rl1080131841/?ref_=bo_we_table_3",
-          "weekendGross": "$129",
-          "weeksOnRelease": "5"
+          "distributor": "Madman Entertainment",
+          "rank": 10,
+          "title": "The Fox",
+          "url": "https://www.boxofficemojo.com/release/rl3580395777/?ref_=bo_we_table_10",
+          "weekendGross": "$11,004",
+          "weeksOnRelease": "1"
         }
       ],
       "reportPeriod": "November 26-29, 2026",
@@ -128,10 +184,19 @@
           "url": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150"
         },
         {
+          "artist": "Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+          "id": "1817609509",
+          "rank": 2,
+          "releaseDate": "2025-09-26",
+          "title": "Man I Need",
+          "url": "https://music.apple.com/nz/album/man-i-need/1817609404?i=1817609509"
+        },
+        {
           "artist": "Mariah Carey",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
           "id": "585972803",
-          "rank": 2,
+          "rank": 3,
           "releaseDate": "1994-10-28",
           "title": "All I Want for Christmas Is You",
           "url": "https://music.apple.com/nz/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
@@ -139,20 +204,11 @@
         {
           "artist": "Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
-          "id": "1817609509",
-          "rank": 3,
-          "releaseDate": "2025-09-26",
-          "title": "Man I Need",
-          "url": "https://music.apple.com/nz/album/man-i-need/1817609404?i=1817609509"
-        },
-        {
-          "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/100x100bb.jpg",
-          "id": "6819802968",
+          "id": "1817609507",
           "rank": 4,
-          "releaseDate": "2026-10-15",
-          "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-          "url": "https://music.apple.com/nz/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+          "releaseDate": "2026-09-26",
+          "title": "So Easy (To Fall In Love)",
+          "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
           "artist": "Ashe",
@@ -164,13 +220,13 @@
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Tate McRae",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
-          "id": "6822497774",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
           "rank": 6,
-          "releaseDate": "2026-10-15",
-          "title": "Housewife",
-          "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/nz/album/flower-in-a-hurricane/6812476961?i=6812477273"
         },
         {
           "artist": "Sam Fender & Olivia Dean",
@@ -182,13 +238,13 @@
           "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
         },
         {
-          "artist": "Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
-          "id": "1817609507",
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+          "id": "6822497774",
           "rank": 8,
-          "releaseDate": "2026-09-26",
-          "title": "So Easy (To Fall In Love)",
-          "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
+          "releaseDate": "2026-10-15",
+          "title": "Housewife",
+          "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
         },
         {
           "artist": "Jamie Miller",
@@ -212,7 +268,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 3 Dec 2026 02:07:17 +0000",
+        "observedAt": "Fri, 4 Dec 2026 04:11:36 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -375,9 +431,9 @@
       "year": 2025
     }
   },
-  "contentHash": "b0f0426b85a762e2fd24cda4565c3d50a4adb2f79d25a835a68a52004edcb0c5",
+  "contentHash": "f68de2fb4cec427e174e8edfbd49e08ccf5003dab5782671e45b2339a5118c42",
   "country": "NZ",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T02:05:53Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T04:10:10Z",
   "schemaVersion": 1
 }
