@@ -1,0 +1,288 @@
+{
+  "charts": {
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 1,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/ie/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "The Pogues",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/100x100bb.jpg",
+          "id": "52576042",
+          "rank": 2,
+          "releaseDate": "1987-11-23",
+          "title": "Fairytale of New York (feat. Kirsty MacColl)",
+          "url": "https://music.apple.com/ie/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 3,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+        },
+        {
+          "artist": "Shakin' Stevens",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
+          "id": "347010852",
+          "rank": 4,
+          "releaseDate": "1985-01-01",
+          "title": "Merry Christmas Everyone",
+          "url": "https://music.apple.com/ie/album/merry-christmas-everyone/347010666?i=347010852"
+        },
+        {
+          "artist": "Elton John",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/100x100bb.jpg",
+          "id": "1484999360",
+          "rank": 5,
+          "releaseDate": "1973-10-05",
+          "title": "Step into Christmas",
+          "url": "https://music.apple.com/ie/album/step-into-christmas/1484997755?i=1484999360"
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 6,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
+          "artist": "Ariana Grande",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
+          "id": "1444319982",
+          "rank": 7,
+          "releaseDate": "2013-12-13",
+          "title": "Santa Tell Me",
+          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
+        },
+        {
+          "artist": "Michael Bublé",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854831",
+          "rank": 8,
+          "releaseDate": "2011-10-14",
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+        },
+        {
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
+          "rank": 9,
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
+        },
+        {
+          "artist": "Band Aid",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/4f/55/994f5500-c7be-26c5-deff-4e33d9df7ae2/06UMGIM39644.rgb.jpg/100x100bb.jpg",
+          "id": "1445001424",
+          "rank": 10,
+          "releaseDate": "1984-12-03",
+          "title": "Do They Know It's Christmas? (Original 1984 Version)",
+          "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Sat, 5 Dec 2026 11:51:23 +0000",
+        "provider": "Apple Music",
+        "territory": "IE",
+        "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
+      },
+      "title": "Top Songs"
+    },
+    "names": {
+      "id": "cso-ireland-baby-names",
+      "items": [
+        {
+          "category": "boy",
+          "count": 490,
+          "name": "Rían",
+          "rank": 1,
+          "rankGroup": "boy",
+          "sourceRank": 1
+        },
+        {
+          "category": "boy",
+          "count": 475,
+          "name": "Jack",
+          "rank": 2,
+          "rankGroup": "boy",
+          "sourceRank": 2
+        },
+        {
+          "category": "boy",
+          "count": 436,
+          "name": "Noah",
+          "rank": 3,
+          "rankGroup": "boy",
+          "sourceRank": 3
+        },
+        {
+          "category": "boy",
+          "count": 359,
+          "name": "James",
+          "rank": 4,
+          "rankGroup": "boy",
+          "sourceRank": 4
+        },
+        {
+          "category": "boy",
+          "count": 331,
+          "name": "Oisín",
+          "rank": 5,
+          "rankGroup": "boy",
+          "sourceRank": 5
+        },
+        {
+          "category": "boy",
+          "count": 321,
+          "name": "Fionn",
+          "rank": 6,
+          "rankGroup": "boy",
+          "sourceRank": 6
+        },
+        {
+          "category": "boy",
+          "count": 313,
+          "name": "Liam",
+          "rank": 7,
+          "rankGroup": "boy",
+          "sourceRank": 7
+        },
+        {
+          "category": "boy",
+          "count": 286,
+          "name": "Tadhg",
+          "rank": 8,
+          "rankGroup": "boy",
+          "sourceRank": 8
+        },
+        {
+          "category": "boy",
+          "count": 271,
+          "name": "Cillian",
+          "rank": 9,
+          "rankGroup": "boy",
+          "sourceRank": 9
+        },
+        {
+          "category": "boy",
+          "count": 261,
+          "name": "Leo",
+          "rank": 10,
+          "rankGroup": "boy",
+          "sourceRank": 10
+        },
+        {
+          "category": "girl",
+          "count": 302,
+          "name": "Lily",
+          "rank": 1,
+          "rankGroup": "girl",
+          "sourceRank": 1
+        },
+        {
+          "category": "girl",
+          "count": 294,
+          "name": "Éabha",
+          "rank": 2,
+          "rankGroup": "girl",
+          "sourceRank": 2
+        },
+        {
+          "category": "girl",
+          "count": 273,
+          "name": "Fiadh",
+          "rank": 3,
+          "rankGroup": "girl",
+          "sourceRank": 3
+        },
+        {
+          "category": "girl",
+          "count": 265,
+          "name": "Grace",
+          "rank": 4,
+          "rankGroup": "girl",
+          "sourceRank": 4
+        },
+        {
+          "category": "girl",
+          "count": 258,
+          "name": "Sadie",
+          "rank": 5,
+          "rankGroup": "girl",
+          "sourceRank": 5
+        },
+        {
+          "category": "girl",
+          "count": 246,
+          "name": "Emily",
+          "rank": 6,
+          "rankGroup": "girl",
+          "sourceRank": 6
+        },
+        {
+          "category": "girl",
+          "count": 246,
+          "name": "Sophie",
+          "rank": 7,
+          "rankGroup": "girl",
+          "sourceRank": 6
+        },
+        {
+          "category": "girl",
+          "count": 224,
+          "name": "Olivia",
+          "rank": 8,
+          "rankGroup": "girl",
+          "sourceRank": 8
+        },
+        {
+          "category": "girl",
+          "count": 211,
+          "name": "Croía",
+          "rank": 9,
+          "rankGroup": "girl",
+          "sourceRank": 9
+        },
+        {
+          "category": "girl",
+          "count": 209,
+          "name": "Éala",
+          "rank": 10,
+          "rankGroup": "girl",
+          "sourceRank": 10
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
+        "observedAt": "2026-12-05T11:50:53Z",
+        "provider": "Central Statistics Office Ireland",
+        "territory": "IE",
+        "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "b423e7261fc021f1d49293f3ca8c3e9158c6fa1f56ff6946b9573598aa09b411",
+  "country": "IE",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T11:50:53Z",
+  "schemaVersion": 1
+}

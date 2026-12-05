@@ -1,0 +1,268 @@
+{
+  "charts": {
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 1,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+        },
+        {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 2,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/ca/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
+          "artist": "Michael Bublé",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854831",
+          "rank": 3,
+          "releaseDate": "2011-10-14",
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 4,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/ca/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
+          "rank": 5,
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/ca/album/flower-in-a-hurricane/6812476961?i=6812477273"
+        },
+        {
+          "artist": "Cheema Y & Gur Sidhu",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
+          "id": "6838298913",
+          "rank": 6,
+          "releaseDate": "2026-11-27",
+          "title": "Luxury",
+          "url": "https://music.apple.com/ca/album/luxury/6838298907?i=6838298913"
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 7,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/ca/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+          "id": "6822497774",
+          "rank": 8,
+          "releaseDate": "2026-10-15",
+          "title": "Housewife",
+          "url": "https://music.apple.com/ca/album/housewife/6822497770?i=6822497774"
+        },
+        {
+          "artist": "Sia",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/100x100bb.jpg",
+          "id": "1440098017",
+          "rank": 9,
+          "releaseDate": "2017-11-09",
+          "title": "Snowman",
+          "url": "https://music.apple.com/ca/album/snowman/1440098012?i=1440098017"
+        },
+        {
+          "artist": "Don Toliver",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+          "id": "6842594052",
+          "rank": 10,
+          "releaseDate": "2026-12-04",
+          "title": "VOGUE (feat. FKA twigs & Tame Impala)",
+          "url": "https://music.apple.com/ca/album/vogue-feat-fka-twigs-tame-impala/6842594048?i=6842594052"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Sat, 5 Dec 2026 11:51:21 +0000",
+        "provider": "Apple Music",
+        "territory": "CA",
+        "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
+      },
+      "title": "Top Songs"
+    },
+    "names": {
+      "id": "statcan-17100147",
+      "items": [
+        {
+          "category": "boy",
+          "count": 2190,
+          "name": "Noah",
+          "rank": 1,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1629,
+          "name": "Theodore",
+          "rank": 2,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1568,
+          "name": "Liam",
+          "rank": 3,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1404,
+          "name": "Leo",
+          "rank": 4,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1285,
+          "name": "William",
+          "rank": 5,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1269,
+          "name": "Oliver",
+          "rank": 6,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1100,
+          "name": "Jack",
+          "rank": 7,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1091,
+          "name": "Benjamin",
+          "rank": 8,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1087,
+          "name": "Thomas",
+          "rank": 9,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1074,
+          "name": "Lucas",
+          "rank": 10,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "girl",
+          "count": 1502,
+          "name": "Charlotte",
+          "rank": 1,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1445,
+          "name": "Olivia",
+          "rank": 2,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1372,
+          "name": "Emma",
+          "rank": 3,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1134,
+          "name": "Sophia",
+          "rank": 4,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1064,
+          "name": "Amelia",
+          "rank": 5,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 997,
+          "name": "Sofia",
+          "rank": 6,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 861,
+          "name": "Chloe",
+          "rank": 7,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 856,
+          "name": "Mia",
+          "rank": 8,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 823,
+          "name": "Lily",
+          "rank": 9,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 793,
+          "name": "Nora",
+          "rank": 10,
+          "rankGroup": "girl"
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
+        "observedAt": "2026-12-05T11:50:53Z",
+        "provider": "Statistics Canada",
+        "territory": "CA",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "1c5a22e8a3eb2db1b36464d0de1b8f337bc1fa1f81a3efee995ed29931d60cc2",
+  "country": "CA",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T11:50:53Z",
+  "schemaVersion": 1
+}

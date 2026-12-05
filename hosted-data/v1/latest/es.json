@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/es/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154"
         },
         {
-          "artist": "Lucho RK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
-          "id": "6817338561",
-          "rank": 2,
-          "releaseDate": "2026-10-09",
-          "title": "RETRICA",
-          "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
-        },
-        {
           "artist": "KAROL G, Judeline & rusowsky",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
           "id": "6796864754",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2026-08-05",
           "title": "BbY WOW",
           "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
+        },
+        {
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338561",
+          "rank": 3,
+          "releaseDate": "2026-10-09",
+          "title": "RETRICA",
+          "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
         },
         {
           "artist": "Anuel AA",
@@ -67,37 +67,37 @@
           "url": "https://music.apple.com/es/album/los-diablos/6839341139?i=6839341144"
         },
         {
-          "artist": "Lucho RK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
-          "id": "6817338657",
-          "rank": 8,
-          "releaseDate": "2026-10-09",
-          "title": "RIGHT NOW",
-          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
-        },
-        {
           "artist": "Myke Towers",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
           "id": "6823686094",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-10-21",
           "title": "Te Imagino",
           "url": "https://music.apple.com/es/album/te-imagino/6823686091?i=6823686094"
         },
         {
-          "artist": "Anuel AA",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/27/5b/fe275bab-32ec-164e-2cb6-82b32c74ffac/711641173960.jpg/100x100bb.jpg",
-          "id": "6831254316",
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338657",
+          "rank": 9,
+          "releaseDate": "2026-10-09",
+          "title": "RIGHT NOW",
+          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
+        },
+        {
+          "artist": "Kristina, Quevedo & Came Beats",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/f6/ff/e0f6ff90-b0f0-7ac4-731b-a6dead6c8fa8/823375587026_Cover.jpg/100x100bb.jpg",
+          "id": "6832586470",
           "rank": 10,
           "releaseDate": "2026-11-19",
-          "title": "Se Toco El T#tito Con Mi Gl*ck",
-          "url": "https://music.apple.com/es/album/se-toco-el-t-tito-con-mi-gl-ck/6831254309?i=6831254316"
+          "title": "SOY MEJOR 2.0",
+          "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 4 Dec 2026 04:12:31 +0000",
+        "observedAt": "Sat, 5 Dec 2026 11:51:53 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "8a7f0fe92a30511abc93798c61305c4195ba755f86232b8efa7bf5ef5e730d9f",
+  "contentHash": "70bcbcf33129dfe5128279ed1030d879de407a8595291424b8c858cdd8ddae1d",
   "country": "ES",
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T04:10:10Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T11:50:53Z",
   "schemaVersion": 1
 }
