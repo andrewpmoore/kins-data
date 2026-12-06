@@ -13,13 +13,13 @@
           "weekendGrossEUR": 2464637.02
         },
         {
-          "admissions": 290968,
+          "admissions": 290980,
           "countryOfOrigin": "ITA",
           "distributor": "NOTORIOUS PICTURES",
           "rank": 2,
           "releaseDate": "2026-11-05",
           "title": "SE DOMANI NON TORNO",
-          "weekendGrossEUR": 1670063.22
+          "weekendGrossEUR": 1670155.22
         },
         {
           "admissions": 207519,
@@ -55,7 +55,7 @@
           "rank": 6,
           "releaseDate": "2026-11-26",
           "title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-          "weekendGrossEUR": 919463.31
+          "weekendGrossEUR": 919482.91
         },
         {
           "admissions": 45768,
@@ -113,7 +113,7 @@
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/09/74/920974b9-f5ad-fe6a-60c3-b7c98df695fd/196875054818.jpg/100x100bb.jpg",
           "id": "6841934829",
           "rank": 1,
-          "releaseDate": "2026-12-04",
+          "releaseDate": "2026-12-03",
           "title": "Acqua Santa",
           "url": "https://music.apple.com/it/album/acqua-santa/6841934820?i=6841934829"
         },
@@ -146,21 +146,21 @@
         },
         {
           "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545002",
-          "rank": 5,
-          "releaseDate": "2026-11-20",
-          "title": "Purosangue",
-          "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
-        },
-        {
-          "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
           "id": "6813811430",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-09-20",
           "title": "Lontano",
           "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545002",
+          "rank": 6,
+          "releaseDate": "2026-11-20",
+          "title": "Purosangue",
+          "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
         },
         {
           "artist": "Sfera Ebbasta",
@@ -181,28 +181,28 @@
           "url": "https://music.apple.com/it/album/moonlight/6835544984?i=6835545174"
         },
         {
-          "artist": "Sfera Ebbasta & Ghali",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545180",
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
           "rank": 9,
-          "releaseDate": "2026-11-20",
-          "title": "Ti ricordi",
-          "url": "https://music.apple.com/it/album/ti-ricordi/6835544984?i=6835545180"
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/it/album/last-christmas-single-version/202117886?i=202117984"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545173",
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
           "rank": 10,
-          "releaseDate": "2026-11-20",
-          "title": "Ti soffro",
-          "url": "https://music.apple.com/it/album/ti-soffro/6835544984?i=6835545173"
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 5 Dec 2026 11:51:54 +0000",
+        "observedAt": "Sun, 6 Dec 2026 11:48:22 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-05T11:50:53Z",
+        "observedAt": "2026-12-06T11:47:24Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "40d9d34e27eb53d05ae03c216abc6ea7d11611918f54eada6b86718db70dd3a9",
+  "contentHash": "aae9808be05881442c2c869adf069f9e479094c61750c272285d52888a00f9de",
   "country": "IT",
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T11:50:53Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T11:47:24Z",
   "schemaVersion": 1
 }

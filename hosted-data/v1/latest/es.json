@@ -31,10 +31,19 @@
           "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
         },
         {
+          "artist": "Quevedo & Elvis Crespo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/e5/bf/56e5bfea-2071-1224-1c62-f6119195a949/8718521173821.jpg/100x100bb.jpg",
+          "id": "1894272112",
+          "rank": 4,
+          "releaseDate": "2026-04-23",
+          "title": "LA GRACIOSA",
+          "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
+        },
+        {
           "artist": "Anuel AA",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
           "id": "6839341146",
-          "rank": 4,
+          "rank": 5,
           "releaseDate": "2026-11-26",
           "title": "Neblina (feat. Ovy On the Drums)",
           "url": "https://music.apple.com/es/album/neblina-feat-ovy-on-the-drums/6839341139?i=6839341146"
@@ -43,28 +52,19 @@
           "artist": "Anuel AA",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
           "id": "6839341512",
-          "rank": 5,
+          "rank": 6,
           "releaseDate": "2026-11-26",
           "title": "Instagram (feat. Blessd & Wisin)",
           "url": "https://music.apple.com/es/album/instagram-feat-blessd-wisin/6839341139?i=6839341512"
         },
         {
-          "artist": "Quevedo & Elvis Crespo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/e5/bf/56e5bfea-2071-1224-1c62-f6119195a949/8718521173821.jpg/100x100bb.jpg",
-          "id": "1894272112",
-          "rank": 6,
-          "releaseDate": "2026-04-23",
-          "title": "LA GRACIOSA",
-          "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
-        },
-        {
-          "artist": "Anuel AA, Cosculluela & Chris Jedi",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-          "id": "6839341144",
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338657",
           "rank": 7,
-          "releaseDate": "2026-11-26",
-          "title": "Los Diablos",
-          "url": "https://music.apple.com/es/album/los-diablos/6839341139?i=6839341144"
+          "releaseDate": "2026-10-09",
+          "title": "RIGHT NOW",
+          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
         },
         {
           "artist": "Myke Towers",
@@ -76,13 +76,13 @@
           "url": "https://music.apple.com/es/album/te-imagino/6823686091?i=6823686094"
         },
         {
-          "artist": "Lucho RK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
-          "id": "6817338657",
+          "artist": "Anuel AA, Cosculluela & Chris Jedi",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+          "id": "6839341144",
           "rank": 9,
-          "releaseDate": "2026-10-09",
-          "title": "RIGHT NOW",
-          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
+          "releaseDate": "2026-11-26",
+          "title": "Los Diablos",
+          "url": "https://music.apple.com/es/album/los-diablos/6839341139?i=6839341144"
         },
         {
           "artist": "Kristina, Quevedo & Came Beats",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 5 Dec 2026 11:51:53 +0000",
+        "observedAt": "Sun, 6 Dec 2026 11:48:21 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "70bcbcf33129dfe5128279ed1030d879de407a8595291424b8c858cdd8ddae1d",
+  "contentHash": "33df0fcbedb86825119d02288896f2bdc72c11be99c41d248db549fd70ee4633",
   "country": "ES",
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T11:50:53Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T11:47:24Z",
   "schemaVersion": 1
 }
