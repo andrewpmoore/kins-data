@@ -17,27 +17,27 @@
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
           "id": "347010852",
           "rank": 2,
-          "releaseDate": "1985-01-01",
+          "releaseDate": "1985-11-25",
           "title": "Merry Christmas Everyone",
           "url": "https://music.apple.com/de/album/merry-christmas-everyone/347010666?i=347010852"
-        },
-        {
-          "artist": "Wham!",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/100x100bb.jpg",
-          "id": "282658482",
-          "rank": 3,
-          "releaseDate": "1984-01-01",
-          "title": "Last Christmas",
-          "url": "https://music.apple.com/de/album/last-christmas/282658449?i=282658482"
         },
         {
           "artist": "Ariana Grande",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
           "id": "1444319982",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2013-12-13",
           "title": "Santa Tell Me",
           "url": "https://music.apple.com/de/album/santa-tell-me/1444319981?i=1444319982"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/100x100bb.jpg",
+          "id": "282658482",
+          "rank": 4,
+          "releaseDate": "1984-01-01",
+          "title": "Last Christmas",
+          "url": "https://music.apple.com/de/album/last-christmas/282658449?i=282658482"
         },
         {
           "artist": "Michael Bublé",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/de/album/santa-cant-you-hear-me/1586039341?i=1586039529"
         },
         {
-          "artist": "Sampagne",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/6c/d9/726cd997-3d85-e3cc-cb0e-977047dead29/26UM1IM42605.rgb.jpg/100x100bb.jpg",
-          "id": "6831647702",
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
           "rank": 10,
-          "releaseDate": "2026-11-12",
-          "title": "365",
-          "url": "https://music.apple.com/de/album/365/6831647401?i=6831647702"
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/de/album/underneath-the-tree/1537216364?i=1537216368"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 6 Dec 2026 11:47:54 +0000",
+        "observedAt": "Mon, 7 Dec 2026 13:14:40 +0000",
         "provider": "Apple Music",
         "territory": "DE",
         "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
-        "observedAt": "2026-12-06T11:47:24Z",
+        "observedAt": "2026-12-07T13:13:19Z",
         "provider": "Gesellschaft für deutsche Sprache",
         "territory": "DE",
         "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "5bf0c12ddd7c0b77dbe9ae67842c29d7c00d5197fe2fb2b7c5a2f4264dbf1fc2",
+  "contentHash": "1e1643ed212a365311b1d61f543913b4b5972d15badad6192979d6ea040528bd",
   "country": "DE",
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:47:24Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T13:13:19Z",
   "schemaVersion": 1
 }

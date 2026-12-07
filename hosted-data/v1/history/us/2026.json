@@ -332,12 +332,22 @@
             }
           ],
           "startDate": "2026-11-29"
+        },
+        {
+          "endDate": "2026-12-12",
+          "items": [
+            {
+              "rank": 1,
+              "title": "The Hunger Games: Sunrise on the Reaping"
+            }
+          ],
+          "startDate": "2026-12-06"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-06",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -579,7 +589,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "1498c1be17ebb90943bddaadafd3b9c8a6be90d4ebe75edc34e561e4c7579b7e",
+  "contentHash": "630ed1fc771ae4b99a47c930cc54e4be4c55ca7486c509596e04f00056b8a123",
   "country": "us",
   "schemaVersion": 1,
   "year": 2026

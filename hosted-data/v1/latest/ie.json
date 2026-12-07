@@ -35,7 +35,7 @@
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
           "id": "347010852",
           "rank": 4,
-          "releaseDate": "1985-01-01",
+          "releaseDate": "1985-11-25",
           "title": "Merry Christmas Everyone",
           "url": "https://music.apple.com/ie/album/merry-christmas-everyone/347010666?i=347010852"
         },
@@ -58,22 +58,22 @@
           "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "Ariana Grande",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
-          "id": "1444319982",
-          "rank": 7,
-          "releaseDate": "2013-12-13",
-          "title": "Santa Tell Me",
-          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
-        },
-        {
           "artist": "Michael Bublé",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
           "id": "669854831",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2011-10-14",
           "title": "It's Beginning To Look a Lot Like Christmas",
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+        },
+        {
+          "artist": "Ariana Grande",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
+          "id": "1444319982",
+          "rank": 8,
+          "releaseDate": "2013-12-13",
+          "title": "Santa Tell Me",
+          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
           "artist": "Chris Rea",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 6 Dec 2026 11:47:53 +0000",
+        "observedAt": "Mon, 7 Dec 2026 13:14:14 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-06T11:47:24Z",
+        "observedAt": "2026-12-07T13:13:19Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "1f78ff351042a84bd9e2f7330f22bb60156e882971ddb0c4c10c4dcfcde016e5",
+  "contentHash": "1d476ef11b5c844b750ff1db09c1652351c94fe0d4d30968d60927cf8e3ce7d8",
   "country": "IE",
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:47:24Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T13:13:19Z",
   "schemaVersion": 1
 }

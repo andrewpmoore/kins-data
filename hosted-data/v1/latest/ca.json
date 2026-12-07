@@ -58,13 +58,13 @@
           "url": "https://music.apple.com/ca/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
+          "artist": "Andy Williams",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
+          "id": "171434594",
           "rank": 7,
-          "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/ca/album/choosin-texas/1844932149?i=1844932150"
+          "releaseDate": "1963-10-14",
+          "title": "It's the Most Wonderful Time of the Year",
+          "url": "https://music.apple.com/ca/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         },
         {
           "artist": "The Ronettes",
@@ -76,28 +76,28 @@
           "url": "https://music.apple.com/ca/album/sleigh-ride/336036941?i=336037282"
         },
         {
-          "artist": "Andy Williams",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
-          "id": "171434594",
-          "rank": 9,
-          "releaseDate": "1963-10-14",
-          "title": "It's the Most Wonderful Time of the Year",
-          "url": "https://music.apple.com/ca/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
-        },
-        {
           "artist": "Brenda Lee",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
           "id": "1444032015",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "1958-01-01",
           "title": "Rockin' Around the Christmas Tree (Single)",
           "url": "https://music.apple.com/ca/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
+        },
+        {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 10,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/ca/album/choosin-texas/1844932149?i=1844932150"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 6 Dec 2026 11:47:52 +0000",
+        "observedAt": "Mon, 7 Dec 2026 13:13:21 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-06T11:47:24Z",
+        "observedAt": "2026-12-07T13:13:19Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "e6db42702f2f079c6bf11aa7d3b2c4ba1bb03824addf0c405daed3bb3097cc4a",
+  "contentHash": "a09be68f5892716f3e3dccaef82600fbed713ca3d726ae5fdb651aff6a2e5bd0",
   "country": "CA",
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:47:24Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T13:13:19Z",
   "schemaVersion": 1
 }
