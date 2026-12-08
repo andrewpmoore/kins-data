@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-07T13:13:19Z",
+        "observedAt": "2026-12-08T14:18:35Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -176,13 +176,13 @@
           "url": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042"
         },
         {
-          "artist": "Kelly Clarkson",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
-          "id": "1537216368",
+          "artist": "Jamie Miller",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+          "id": "6794168373",
           "rank": 5,
-          "releaseDate": "2013-10-25",
-          "title": "Underneath the Tree",
-          "url": "https://music.apple.com/gb/album/underneath-the-tree/1537216364?i=1537216368"
+          "releaseDate": "2026-08-07",
+          "title": "Babydoll",
+          "url": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373"
         },
         {
           "artist": "Mariah Carey",
@@ -194,10 +194,19 @@
           "url": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 7,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/gb/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
           "artist": "Leona Lewis",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/db/50/59/db5059dd-0c32-3894-de46-50b2707217ba/dj.arsktdnn.jpg/100x100bb.jpg",
           "id": "731437256",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2013-11-29",
           "title": "One More Sleep",
           "url": "https://music.apple.com/gb/album/one-more-sleep/731437243?i=731437256"
@@ -206,7 +215,7 @@
           "artist": "Ariana Grande",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
           "id": "1444319982",
-          "rank": 8,
+          "rank": 9,
           "releaseDate": "2013-12-13",
           "title": "Santa Tell Me",
           "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
@@ -215,25 +224,16 @@
           "artist": "Michael Bublé",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
           "id": "669854831",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2011-10-14",
           "title": "It's Beginning To Look a Lot Like Christmas",
           "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
-        },
-        {
-          "artist": "Andy Williams",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
-          "id": "171434594",
-          "rank": 10,
-          "releaseDate": "1963-10-14",
-          "title": "It's the Most Wonderful Time of the Year",
-          "url": "https://music.apple.com/gb/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 7 Dec 2026 13:13:20 +0000",
+        "observedAt": "Tue, 8 Dec 2026 14:18:37 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-07T13:13:19Z",
+        "observedAt": "2026-12-08T14:18:35Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "91d286b5ba4b155b22ea43685cb3d4624c07bfd49fa25a4587b7a79a64e154f4",
+  "contentHash": "ed0384c793445e32246a0ff104b9a8bbe71fd17b92711aad41c5e533fcb12482",
   "country": "GB",
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T13:13:19Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T14:18:35Z",
   "schemaVersion": 1
 }

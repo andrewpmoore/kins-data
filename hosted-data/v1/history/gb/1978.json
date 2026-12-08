@@ -237,7 +237,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-06",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -776,7 +776,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "03a71cc94d1cc292142ec0f2dd2673972ae000002c031f2fd99527b61f979dac",
+  "contentHash": "94fcf331d703f808a4304962dc28fa77df16f581d98a69ce8170d3f00aaf7d0d",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1978

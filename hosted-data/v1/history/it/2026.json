@@ -292,12 +292,22 @@
             }
           ],
           "startDate": "2026-11-29"
+        },
+        {
+          "endDate": "2026-12-12",
+          "items": [
+            {
+              "rank": 1,
+              "title": "La notte delle fragole"
+            }
+          ],
+          "startDate": "2026-12-06"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-06",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "IT",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=IT"
@@ -528,7 +538,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "280a584a462b3c8c8ecac7bdc599cc7f31b4e6d69a60057b56631b7527a8c1c8",
+  "contentHash": "2afefc9f24fdc49dca528b92dad70f2e86515bc2bf16c84901450f4dcbed9256",
   "country": "it",
   "schemaVersion": 1,
   "year": 2026

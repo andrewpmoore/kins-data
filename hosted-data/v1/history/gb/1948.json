@@ -327,7 +327,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-06",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -335,7 +335,7 @@
       "title": "Historical number-one box office film"
     }
   },
-  "contentHash": "f8b2ab76b2c58b47ba0860c92a848f460abe1267fb70346478c11010957fc819",
+  "contentHash": "ac6197df810cb38fd730a934d3bf352e6b6efcd92889b7b8a9545f26a7513112",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1948

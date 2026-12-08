@@ -244,7 +244,7 @@
           "startDate": "2026-11-15"
         },
         {
-          "endDate": "2026-12-05",
+          "endDate": "2026-12-12",
           "items": [
             {
               "rank": 1,
@@ -257,7 +257,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-06",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "ES",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=ES"
@@ -444,7 +444,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "872dc959ed45f1b1268a9130d5ccdfc68a005a869b881d8b988ac8bcc7ce99eb",
+  "contentHash": "fc01ed7d5b67a71f442cd24345c7e2b7c9375cedc03f210b8a70886d3923cf9f",
   "country": "es",
   "schemaVersion": 1,
   "year": 2026

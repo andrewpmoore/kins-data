@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-07",
+      "id": "bookhub-nielsen-indie-2026-12-08",
       "items": [
         {
           "category": "Fiction",
@@ -68,7 +68,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-07",
+        "observedAt": "2026-12-08",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
@@ -76,95 +76,47 @@
       "title": "Official Nielsen Indie Top 10"
     },
     "movies": {
-      "id": "box-office-mojo-nz-2026-11-29",
+      "id": "box-office-mojo-nz-2026-12-06",
       "items": [
         {
-          "distributor": "STX International",
+          "distributor": "Walt Disney Pictures",
           "rank": 1,
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_1",
-          "weekendGross": "$457,384",
+          "title": "Hexed",
+          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_1",
+          "weekendGross": "$56,803",
           "weeksOnRelease": "2"
         },
         {
-          "distributor": "Paramount Pictures International",
+          "distributor": "Walt Disney Pictures",
           "rank": 2,
-          "title": "Focker In-Law",
-          "url": "https://www.boxofficemojo.com/release/rl1993375745/?ref_=bo_we_table_2",
-          "weekendGross": "$106,762",
+          "title": "Behemoth!",
+          "url": "https://www.boxofficemojo.com/release/rl4184506625/?ref_=bo_we_table_2",
+          "weekendGross": "$17,804",
           "weeksOnRelease": "1"
         },
         {
           "distributor": "Walt Disney Pictures",
           "rank": 3,
-          "title": "Hexed",
-          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_3",
-          "weekendGross": "$77,996",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "A24",
-          "rank": 4,
-          "title": "You Can See Everything",
-          "url": "https://www.boxofficemojo.com/release/rl2254733569/?ref_=bo_we_table_4",
-          "weekendGross": "$53,281",
-          "weeksOnRelease": "3"
-        },
-        {
-          "distributor": "STX International",
-          "rank": 5,
-          "title": "Wicker",
-          "url": "https://www.boxofficemojo.com/release/rl3882189057/?ref_=bo_we_table_5",
-          "weekendGross": "$34,844",
-          "weeksOnRelease": "4"
-        },
-        {
-          "distributor": "-",
-          "rank": 6,
-          "title": "Yeh Prem Mol Liya",
-          "url": "https://www.boxofficemojo.com/release/rl3563618561/?ref_=bo_we_table_6",
-          "weekendGross": "$29,059",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "Sony Pictures Releasing",
-          "rank": 7,
-          "title": "Ramayana",
-          "url": "https://www.boxofficemojo.com/release/rl3865411841/?ref_=bo_we_table_7",
-          "weekendGross": "$20,305",
-          "weeksOnRelease": "4"
-        },
-        {
-          "distributor": "Paramount Pictures International",
-          "rank": 8,
-          "title": "Ebenezer",
-          "url": "https://www.boxofficemojo.com/release/rl418545665/?ref_=bo_we_table_8",
-          "weekendGross": "$17,260",
-          "weeksOnRelease": "3"
+          "title": "Wild Horse Nine",
+          "url": "https://www.boxofficemojo.com/release/rl2724364545/?ref_=bo_we_table_3",
+          "weekendGross": "$10,720",
+          "weeksOnRelease": "5"
         },
         {
           "distributor": "Walt Disney Pictures",
-          "rank": 9,
-          "title": "Wild Horse Nine",
-          "url": "https://www.boxofficemojo.com/release/rl2724364545/?ref_=bo_we_table_9",
-          "weekendGross": "$11,224",
-          "weeksOnRelease": "4"
-        },
-        {
-          "distributor": "Madman Entertainment",
-          "rank": 10,
-          "title": "The Fox",
-          "url": "https://www.boxofficemojo.com/release/rl3580395777/?ref_=bo_we_table_10",
-          "weekendGross": "$11,004",
-          "weeksOnRelease": "1"
+          "rank": 4,
+          "title": "Everest: The Other Side",
+          "url": "https://www.boxofficemojo.com/release/rl1080131841/?ref_=bo_we_table_4",
+          "weekendGross": "$81",
+          "weeksOnRelease": "6"
         }
       ],
-      "reportPeriod": "November 26-29, 2026",
-      "reportURL": "https://www.boxofficemojo.com/weekend/2026W48/?area=NZ&ref_=bo_wey_table_1",
+      "reportPeriod": "December 3-6, 2026",
+      "reportURL": "https://www.boxofficemojo.com/weekend/2026W49/?area=NZ&ref_=bo_wey_table_1",
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "country weekend theatrical gross in local currency",
-        "observedAt": "2026-11-29",
+        "observedAt": "2026-12-06",
         "provider": "Box Office Mojo",
         "territory": "NZ",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=NZ"
@@ -211,19 +163,10 @@
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
-          "rank": 5,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
-        },
-        {
           "artist": "Sam Fender & Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
           "id": "1820918468",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2025-10-17",
           "title": "Rein Me In",
           "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
@@ -232,7 +175,7 @@
           "artist": "Tate McRae",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
           "id": "6822497774",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2026-10-15",
           "title": "Housewife",
           "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
@@ -241,7 +184,7 @@
           "artist": "Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
           "id": "1817609507",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2026-09-26",
           "title": "So Easy (To Fall In Love)",
           "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
@@ -250,7 +193,7 @@
           "artist": "Jamie Miller",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
           "id": "6794168373",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-08-07",
           "title": "Babydoll",
           "url": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373"
@@ -259,16 +202,25 @@
           "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
           "id": "6812477273",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2026-11-20",
           "title": "Flower In A Hurricane",
           "url": "https://music.apple.com/nz/album/flower-in-a-hurricane/6812476961?i=6812477273"
+        },
+        {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 10,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 7 Dec 2026 13:14:40 +0000",
+        "observedAt": "Tue, 8 Dec 2026 14:20:24 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -431,9 +383,9 @@
       "year": 2025
     }
   },
-  "contentHash": "c71d77af64a8fd3564fd450cd7998924a307ab354558ad400efc416606d06609",
+  "contentHash": "a44eca821e28dcb2f5370cdcd8d8a200b51cd98b5ec90ba763a5e785f2f309f0",
   "country": "NZ",
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T13:13:19Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T14:18:35Z",
   "schemaVersion": 1
 }

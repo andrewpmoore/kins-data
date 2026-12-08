@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "Anuel AA",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-          "id": "6839341154",
-          "rank": 2,
-          "releaseDate": "2026-11-26",
-          "title": "Sexo Nama (feat. De La Rose)",
-          "url": "https://music.apple.com/es/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154"
-        },
-        {
           "artist": "Lucho RK",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
           "id": "6817338561",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2026-10-09",
           "title": "RETRICA",
           "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
+        },
+        {
+          "artist": "Anuel AA",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+          "id": "6839341154",
+          "rank": 3,
+          "releaseDate": "2026-11-26",
+          "title": "Sexo Nama (feat. De La Rose)",
+          "url": "https://music.apple.com/es/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154"
         },
         {
           "artist": "Quevedo & Elvis Crespo",
@@ -76,28 +76,28 @@
           "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
         },
         {
+          "artist": "Kristina, Quevedo & Came Beats",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/f6/ff/e0f6ff90-b0f0-7ac4-731b-a6dead6c8fa8/823375587026_Cover.jpg/100x100bb.jpg",
+          "id": "6832586470",
+          "rank": 9,
+          "releaseDate": "2026-11-19",
+          "title": "SOY MEJOR 2.0",
+          "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
+        },
+        {
           "artist": "Bad Bunny & ROSALÍA",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/70/1c/64701cff-71ed-912f-ce62-71d409f5e6ad/195497640560.jpg/100x100bb.jpg",
           "id": "1542103215",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2020-11-27",
           "title": "LA NOCHE DE ANOCHE",
           "url": "https://music.apple.com/es/album/la-noche-de-anoche/1542102907?i=1542103215"
-        },
-        {
-          "artist": "Bad Bunny",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b6/12/da/b612daba-6c68-c2ab-7492-fb2e079074d5/196006829308.jpg/100x100bb.jpg",
-          "id": "1570323056",
-          "rank": 10,
-          "releaseDate": "2021-06-04",
-          "title": "Yonaguni",
-          "url": "https://music.apple.com/es/album/yonaguni/1570323047?i=1570323056"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 7 Dec 2026 13:15:07 +0000",
+        "observedAt": "Tue, 8 Dec 2026 14:22:36 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "40f8b51e7d2f403fd23dcdcfe12d86d661ed199c2e798f90d4d1e5881d3bc271",
+  "contentHash": "81ef7e2f5b6d89673ef6ccf393991170ad62ccaafe6b1546266209f3306b5ced",
   "country": "ES",
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T13:13:19Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T14:18:35Z",
   "schemaVersion": 1
 }
