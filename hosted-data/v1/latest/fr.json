@@ -22,22 +22,22 @@
           "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
         },
         {
-          "artist": "Mous-K",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
-          "id": "6830219235",
-          "rank": 3,
-          "releaseDate": "2026-12-04",
-          "title": "Criminel (feat. SDM)",
-          "url": "https://music.apple.com/fr/album/criminel-feat-sdm/6830218956?i=6830219235"
-        },
-        {
           "artist": "SDM & Ninho",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/e4/93/ade493dc-b63b-61ec-cac2-b2fe4d9108a7/cover.jpg/100x100bb.jpg",
           "id": "6816216698",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2026-11-13",
           "title": "BANTU MENTALITÉ",
           "url": "https://music.apple.com/fr/album/bantu-mentalit%C3%A9/6816215989?i=6816216698"
+        },
+        {
+          "artist": "Mous-K",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
+          "id": "6830219235",
+          "rank": 4,
+          "releaseDate": "2026-12-04",
+          "title": "Criminel (feat. SDM)",
+          "url": "https://music.apple.com/fr/album/criminel-feat-sdm/6830218956?i=6830219235"
         },
         {
           "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
@@ -67,19 +67,10 @@
           "url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6803864930",
-          "rank": 8,
-          "releaseDate": "2026-09-04",
-          "title": "12",
-          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
-        },
-        {
           "artist": "Bouss",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
           "id": "6841193536",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-10-16",
           "title": "Maniac",
           "url": "https://music.apple.com/fr/album/maniac/6841193527?i=6841193536"
@@ -88,16 +79,25 @@
           "artist": "Tiakola",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/7b/bf/0c7bbfe2-0a42-02ce-e4b4-3e065023cf05/ticket.kplujxum.jpg/100x100bb.jpg",
           "id": "6775967738",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2026-06-12",
           "title": "Mélo Décalé",
           "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
+        },
+        {
+          "artist": "Mauvais Djo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
+          "id": "6803864930",
+          "rank": 10,
+          "releaseDate": "2026-09-04",
+          "title": "12",
+          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 8 Dec 2026 14:20:52 +0000",
+        "observedAt": "Wed, 9 Dec 2026 16:35:14 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-08T14:18:35Z",
+        "observedAt": "2026-12-09T16:31:13Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "86e589123a5abce93f3058d38cef7602ea7c02d4e838e505692857cb3c3e3614",
+  "contentHash": "007ecdc1b127da7c2513673ee23d5e5de3b2a642ee394841616f8be83bdab624",
   "country": "FR",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:18:35Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
   "schemaVersion": 1
 }

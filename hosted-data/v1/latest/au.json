@@ -185,12 +185,12 @@
         },
         {
           "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+          "id": "1439640318",
           "rank": 2,
-          "releaseDate": "1994-10-28",
+          "releaseDate": "1994-11-01",
           "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/au/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+          "url": "https://music.apple.com/au/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
         },
         {
           "artist": "Olivia Dean",
@@ -229,22 +229,22 @@
           "url": "https://music.apple.com/au/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "STELLA LEFTY",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
-          "id": "1884403093",
-          "rank": 7,
-          "releaseDate": "2026-03-27",
-          "title": "Boston",
-          "url": "https://music.apple.com/au/album/boston/1884403092?i=1884403093"
-        },
-        {
           "artist": "Olivia Rodrigo",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
           "id": "1889992115",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2026-06-12",
           "title": "stupid song",
           "url": "https://music.apple.com/au/album/stupid-song/1889992111?i=1889992115"
+        },
+        {
+          "artist": "STELLA LEFTY",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
+          "id": "1884403093",
+          "rank": 8,
+          "releaseDate": "2026-03-27",
+          "title": "Boston",
+          "url": "https://music.apple.com/au/album/boston/1884403092?i=1884403093"
         },
         {
           "artist": "Sam Fender & Olivia Dean",
@@ -268,7 +268,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 8 Dec 2026 14:19:31 +0000",
+        "observedAt": "Wed, 9 Dec 2026 16:32:35 +0000",
         "provider": "Apple Music",
         "territory": "AU",
         "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/10/songs.json"
@@ -276,9 +276,9 @@
       "title": "Top Songs"
     }
   },
-  "contentHash": "9373d73a7c7e9a35e6ab1e21cef1810e8b90e0a524eb55f45c6067aa74e6b07c",
+  "contentHash": "f0e5c0e1c9b369b3892d7999a112ace36c6b61c78a538b855f97b439653b727b",
   "country": "AU",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:18:35Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
   "schemaVersion": 1
 }

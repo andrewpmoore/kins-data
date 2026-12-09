@@ -1,0 +1,393 @@
+{
+  "charts": {
+    "movies": {
+      "id": "cinetel-national-week-2026-12-06",
+      "items": [
+        {
+          "admissions": 192542,
+          "countryOfOrigin": "ITA",
+          "distributor": "MEDUSA FILM",
+          "rank": 1,
+          "releaseDate": "2026-11-26",
+          "title": "LA NOTTE DELLE FRAGOLE",
+          "weekendGrossEUR": 1399436.73
+        },
+        {
+          "admissions": 145517,
+          "countryOfOrigin": "USA",
+          "distributor": "NOTORIOUS PICTURES",
+          "rank": 2,
+          "releaseDate": "2026-11-19",
+          "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+          "weekendGrossEUR": 1202754.37
+        },
+        {
+          "admissions": 144769,
+          "countryOfOrigin": "COP",
+          "distributor": "01 DISTRIBUTION",
+          "rank": 3,
+          "releaseDate": "2026-12-03",
+          "title": "SUCCEDERA' QUESTA NOTTE",
+          "weekendGrossEUR": 1067219.51
+        },
+        {
+          "admissions": 103872,
+          "countryOfOrigin": "USA",
+          "distributor": "EAGLE PICTURES",
+          "rank": 4,
+          "releaseDate": "2026-11-12",
+          "title": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+          "weekendGrossEUR": 801824.07
+        },
+        {
+          "admissions": 102507,
+          "countryOfOrigin": "USA",
+          "distributor": "WALT DISNEY S.M.P. ITALIA",
+          "rank": 5,
+          "releaseDate": "2026-11-26",
+          "title": "HEXED: IL REGNO DELLE STREGHE",
+          "weekendGrossEUR": 760444.32
+        },
+        {
+          "admissions": 115985,
+          "countryOfOrigin": "ITA",
+          "distributor": "NOTORIOUS PICTURES",
+          "rank": 6,
+          "releaseDate": "2026-11-05",
+          "title": "SE DOMANI NON TORNO",
+          "weekendGrossEUR": 658320.61
+        },
+        {
+          "admissions": 82593,
+          "countryOfOrigin": "USA",
+          "distributor": "EAGLE PICTURES",
+          "rank": 7,
+          "releaseDate": "2026-11-26",
+          "title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
+          "weekendGrossEUR": 639314.85
+        },
+        {
+          "admissions": 40182,
+          "countryOfOrigin": "USA",
+          "distributor": "EAGLE PICTURES",
+          "rank": 8,
+          "releaseDate": "2026-12-03",
+          "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+          "weekendGrossEUR": 358373.9
+        },
+        {
+          "admissions": 40229,
+          "countryOfOrigin": "USA",
+          "distributor": "UNIVERSAL",
+          "rank": 9,
+          "releaseDate": "2026-12-03",
+          "title": "SHREK – 25TH ANNIVERSARY",
+          "weekendGrossEUR": 320858.89
+        },
+        {
+          "admissions": 32535,
+          "countryOfOrigin": "USA",
+          "distributor": "BE WATER FILM",
+          "rank": 10,
+          "releaseDate": "2026-12-02",
+          "title": "BUDDY",
+          "weekendGrossEUR": 261541.91
+        }
+      ],
+      "reportPeriod": "2026-11-30/2026-12-06",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "national weekly theatrical gross in euros",
+        "observedAt": "2026-12-06",
+        "provider": "Cinetel",
+        "territory": "IT",
+        "url": "https://tamburino.cinetel.it/pages/boxoffice.php?edperiodo=c2NvcnNhc2V0dGltYW5hbGU%3D"
+      },
+      "title": "Italy national weekly theatrical box office"
+    },
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Sfera Ebbasta, Shiva & Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545188",
+          "rank": 1,
+          "releaseDate": "2026-11-20",
+          "title": "Victory Lap",
+          "url": "https://music.apple.com/it/album/victory-lap/6835544984?i=6835545188"
+        },
+        {
+          "artist": "Shiva",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/09/74/920974b9-f5ad-fe6a-60c3-b7c98df695fd/196875054818.jpg/100x100bb.jpg",
+          "id": "6841934829",
+          "rank": 2,
+          "releaseDate": "2026-12-03",
+          "title": "Acqua Santa",
+          "url": "https://music.apple.com/it/album/acqua-santa/6841934820?i=6841934829"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545164",
+          "rank": 3,
+          "releaseDate": "2026-11-20",
+          "title": "800 cv",
+          "url": "https://music.apple.com/it/album/800-cv/6835544984?i=6835545164"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545167",
+          "rank": 4,
+          "releaseDate": "2026-11-20",
+          "title": "Non guardarmi così",
+          "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+          "id": "1439640318",
+          "rank": 5,
+          "releaseDate": "1994-11-01",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 6,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/it/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
+          "id": "6813811430",
+          "rank": 7,
+          "releaseDate": "2026-09-20",
+          "title": "Lontano",
+          "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545002",
+          "rank": 8,
+          "releaseDate": "2026-11-20",
+          "title": "Purosangue",
+          "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545172",
+          "rank": 9,
+          "releaseDate": "2026-11-20",
+          "title": "Account",
+          "url": "https://music.apple.com/it/album/account/6835544984?i=6835545172"
+        },
+        {
+          "artist": "Sfera Ebbasta & Tony Boy",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545174",
+          "rank": 10,
+          "releaseDate": "2026-11-20",
+          "title": "Moonlight",
+          "url": "https://music.apple.com/it/album/moonlight/6835544984?i=6835545174"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Wed, 9 Dec 2026 16:35:15 +0000",
+        "provider": "Apple Music",
+        "territory": "IT",
+        "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
+      },
+      "title": "Top brani"
+    },
+    "names": {
+      "id": "istat-italy-baby-names",
+      "items": [
+        {
+          "category": "boy",
+          "count": 5895,
+          "name": "Leonardo",
+          "rank": 1,
+          "rankGroup": "boy",
+          "sharePercent": 3.231
+        },
+        {
+          "category": "boy",
+          "count": 5485,
+          "name": "Edoardo",
+          "rank": 2,
+          "rankGroup": "boy",
+          "sharePercent": 3.0063
+        },
+        {
+          "category": "boy",
+          "count": 4237,
+          "name": "Tommaso",
+          "rank": 3,
+          "rankGroup": "boy",
+          "sharePercent": 2.3223
+        },
+        {
+          "category": "boy",
+          "count": 4082,
+          "name": "Alessandro",
+          "rank": 4,
+          "rankGroup": "boy",
+          "sharePercent": 2.2373
+        },
+        {
+          "category": "boy",
+          "count": 4010,
+          "name": "Francesco",
+          "rank": 5,
+          "rankGroup": "boy",
+          "sharePercent": 2.1979
+        },
+        {
+          "category": "boy",
+          "count": 3798,
+          "name": "Lorenzo",
+          "rank": 6,
+          "rankGroup": "boy",
+          "sharePercent": 2.0817
+        },
+        {
+          "category": "boy",
+          "count": 3719,
+          "name": "Mattia",
+          "rank": 7,
+          "rankGroup": "boy",
+          "sharePercent": 2.0384
+        },
+        {
+          "category": "boy",
+          "count": 3671,
+          "name": "Gabriele",
+          "rank": 8,
+          "rankGroup": "boy",
+          "sharePercent": 2.012
+        },
+        {
+          "category": "boy",
+          "count": 3497,
+          "name": "Riccardo",
+          "rank": 9,
+          "rankGroup": "boy",
+          "sharePercent": 1.9167
+        },
+        {
+          "category": "boy",
+          "count": 2735,
+          "name": "Andrea",
+          "rank": 10,
+          "rankGroup": "boy",
+          "sharePercent": 1.499
+        },
+        {
+          "category": "girl",
+          "count": 4389,
+          "name": "Sofia",
+          "rank": 1,
+          "rankGroup": "girl",
+          "sharePercent": 2.541
+        },
+        {
+          "category": "girl",
+          "count": 3956,
+          "name": "Aurora",
+          "rank": 2,
+          "rankGroup": "girl",
+          "sharePercent": 2.2903
+        },
+        {
+          "category": "girl",
+          "count": 3686,
+          "name": "Ginevra",
+          "rank": 3,
+          "rankGroup": "girl",
+          "sharePercent": 2.134
+        },
+        {
+          "category": "girl",
+          "count": 3626,
+          "name": "Vittoria",
+          "rank": 4,
+          "rankGroup": "girl",
+          "sharePercent": 2.0993
+        },
+        {
+          "category": "girl",
+          "count": 3325,
+          "name": "Beatrice",
+          "rank": 5,
+          "rankGroup": "girl",
+          "sharePercent": 1.925
+        },
+        {
+          "category": "girl",
+          "count": 3074,
+          "name": "Giulia",
+          "rank": 6,
+          "rankGroup": "girl",
+          "sharePercent": 1.7797
+        },
+        {
+          "category": "girl",
+          "count": 3006,
+          "name": "Matilde",
+          "rank": 7,
+          "rankGroup": "girl",
+          "sharePercent": 1.7403
+        },
+        {
+          "category": "girl",
+          "count": 3001,
+          "name": "Ludovica",
+          "rank": 8,
+          "rankGroup": "girl",
+          "sharePercent": 1.7374
+        },
+        {
+          "category": "girl",
+          "count": 2745,
+          "name": "Alice",
+          "rank": 9,
+          "rankGroup": "girl",
+          "sharePercent": 1.5892
+        },
+        {
+          "category": "girl",
+          "count": 2407,
+          "name": "Camilla",
+          "rank": 10,
+          "rankGroup": "girl",
+          "sharePercent": 1.3935
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national registered baby-name rank, count and sex share",
+        "observedAt": "2026-12-09T16:31:13Z",
+        "provider": "Istat",
+        "territory": "IT",
+        "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "635f1670bc614218a6433481bc31c946d1b6873eaed510c7f4a5f199b59e4578",
+  "country": "IT",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
+  "schemaVersion": 1
+}

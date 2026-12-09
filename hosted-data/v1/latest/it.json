@@ -40,13 +40,13 @@
           "weekendGrossEUR": 801824.07
         },
         {
-          "admissions": 102474,
+          "admissions": 102507,
           "countryOfOrigin": "USA",
           "distributor": "WALT DISNEY S.M.P. ITALIA",
           "rank": 5,
           "releaseDate": "2026-11-26",
-          "title": "HEXE: IL REGNO DELLE STREGHE",
-          "weekendGrossEUR": 760224.32
+          "title": "HEXED: IL REGNO DELLE STREGHE",
+          "weekendGrossEUR": 760444.32
         },
         {
           "admissions": 115985,
@@ -145,10 +145,19 @@
           "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
         },
         {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+          "id": "1439640318",
+          "rank": 5,
+          "releaseDate": "1994-11-01",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+        },
+        {
           "artist": "Wham!",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
           "id": "202117984",
-          "rank": 5,
+          "rank": 6,
           "releaseDate": "1984-12-01",
           "title": "Last Christmas (Single Version)",
           "url": "https://music.apple.com/it/album/last-christmas-single-version/202117886?i=202117984"
@@ -157,19 +166,10 @@
           "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
           "id": "6813811430",
-          "rank": 6,
+          "rank": 7,
           "releaseDate": "2026-09-20",
           "title": "Lontano",
           "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
-        },
-        {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 7,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Sfera Ebbasta",
@@ -202,7 +202,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 8 Dec 2026 14:22:36 +0000",
+        "observedAt": "Wed, 9 Dec 2026 16:35:15 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-08T14:18:35Z",
+        "observedAt": "2026-12-09T16:31:13Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "569204b760b013b59c90548bd2b64a03d789bd995d2100eb4da050edc9db3b07",
+  "contentHash": "635f1670bc614218a6433481bc31c946d1b6873eaed510c7f4a5f199b59e4578",
   "country": "IT",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:18:35Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
   "schemaVersion": 1
 }

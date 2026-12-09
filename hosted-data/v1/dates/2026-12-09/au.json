@@ -1,0 +1,284 @@
+{
+  "charts": {
+    "adultBooks": {
+      "audience": "adult",
+      "id": "aba-buying-group-2026-11-28",
+      "items": [
+        {
+          "creator": "M. John Harrison",
+          "rank": 1,
+          "title": "The End of Everything: Winner of the 2026 Booker Prize",
+          "url": "https://loveyourbookshop.org.au/bestsellers/the-end-of-everything-winner-of-the-2026-booker-prize"
+        },
+        {
+          "creator": "Pip Williams",
+          "rank": 2,
+          "title": "The German Ward",
+          "url": "https://loveyourbookshop.org.au/bestsellers/the-german-ward"
+        },
+        {
+          "creator": "Niall Williams",
+          "rank": 3,
+          "title": "O Now!: From the award-winning, internationally bestselling author of FOUR LETTERS OF LOVE and THIS IS HAPPINESS",
+          "url": "https://loveyourbookshop.org.au/bestsellers/o-now-from-the-award-winning-internationally-bestselling-author-of-four-letters-of-love-and-this-is-happiness"
+        },
+        {
+          "creator": "Elizabeth Strout",
+          "rank": 4,
+          "title": "The Things We Never Say",
+          "url": "https://loveyourbookshop.org.au/bestsellers/the-things-we-never-say"
+        },
+        {
+          "creator": "Barbara Kingsolver",
+          "rank": 5,
+          "title": "Partita",
+          "url": "https://loveyourbookshop.org.au/bestsellers/partita"
+        },
+        {
+          "creator": "Dan Ojari",
+          "rank": 6,
+          "title": "Is This a Plum?",
+          "url": "https://loveyourbookshop.org.au/bestsellers/is-this-a-plum"
+        },
+        {
+          "creator": "Josh Silver",
+          "rank": 7,
+          "title": "Fruit Fly",
+          "url": "https://loveyourbookshop.org.au/bestsellers/fruit-fly"
+        },
+        {
+          "creator": "Bonnie Garmus",
+          "rank": 8,
+          "title": "Peck & Peck",
+          "url": "https://loveyourbookshop.org.au/bestsellers/peck-peck"
+        },
+        {
+          "creator": "Jeff Kinney",
+          "rank": 9,
+          "title": "Fight or Flight: Diary of a Wimpy Kid (21)",
+          "url": "https://loveyourbookshop.org.au/bestsellers/fight-or-flight-diary-of-a-wimpy-kid-21"
+        },
+        {
+          "creator": "Dame Judi Dench",
+          "rank": 10,
+          "title": "Is It Too Late to Make a Run for It?",
+          "url": "https://loveyourbookshop.org.au/bestsellers/is-it-too-late-to-make-a-run-for-it"
+        }
+      ],
+      "source": {
+        "kind": "publicBookChart",
+        "metric": "bestsellers in ABA Buying Group stores",
+        "observedAt": "2026-11-28",
+        "provider": "Australian Booksellers Association / NielsenIQ BookScan",
+        "territory": "AU",
+        "url": "https://loveyourbookshop.org.au/aba-top-10/"
+      },
+      "title": "ABA Buying Group Top 10"
+    },
+    "movies": {
+      "id": "box-office-mojo-au-2026-12-06",
+      "items": [
+        {
+          "distributor": "Roadshow Films",
+          "rank": 1,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "url": "https://www.boxofficemojo.com/release/rl4016472321/?ref_=bo_we_table_1",
+          "weekendGross": "$2,193,091",
+          "weeksOnRelease": "3"
+        },
+        {
+          "distributor": "Paramount Pictures International",
+          "rank": 2,
+          "title": "Focker In-Law",
+          "url": "https://www.boxofficemojo.com/release/rl1959821313/?ref_=bo_we_table_2",
+          "weekendGross": "$1,045,467",
+          "weeksOnRelease": "2"
+        },
+        {
+          "distributor": "Walt Disney Pictures",
+          "rank": 3,
+          "title": "Hexed",
+          "url": "https://www.boxofficemojo.com/release/rl1214808321/?ref_=bo_we_table_3",
+          "weekendGross": "$473,700",
+          "weeksOnRelease": "2"
+        },
+        {
+          "distributor": "Piece of Magic Entertainment",
+          "rank": 4,
+          "title": "Andre Rieu's 2026 Christmas Concert: Let it snow!",
+          "url": "https://www.boxofficemojo.com/release/rl2691334401/?ref_=bo_we_table_4",
+          "weekendGross": "$440,582",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Madman Entertainment",
+          "rank": 5,
+          "title": "Heated Rivalry",
+          "url": "https://www.boxofficemojo.com/release/rl2708111617/?ref_=bo_we_table_5",
+          "weekendGross": "$323,062",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "A24",
+          "rank": 6,
+          "title": "You Can See Everything",
+          "url": "https://www.boxofficemojo.com/release/rl3647242497/?ref_=bo_we_table_6",
+          "weekendGross": "$314,153",
+          "weeksOnRelease": "4"
+        },
+        {
+          "distributor": "Sony Pictures Releasing",
+          "rank": 7,
+          "title": "Spider-Man: Brand New Day",
+          "url": "https://www.boxofficemojo.com/release/rl1011187969/?ref_=bo_we_table_7",
+          "weekendGross": "$262,091",
+          "weeksOnRelease": "19"
+        },
+        {
+          "distributor": "Universal Pictures International (UPI)",
+          "rank": 8,
+          "title": "Violent Night 2",
+          "url": "https://www.boxofficemojo.com/release/rl2724888833/?ref_=bo_we_table_8",
+          "weekendGross": "$179,050",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "MUBI",
+          "rank": 9,
+          "title": "The Fox",
+          "url": "https://www.boxofficemojo.com/release/rl3133112321/?ref_=bo_we_table_9",
+          "weekendGross": "$132,162",
+          "weeksOnRelease": "6"
+        },
+        {
+          "distributor": "Walt Disney Pictures",
+          "rank": 10,
+          "title": "Behemoth!",
+          "url": "https://www.boxofficemojo.com/release/rl2741666049/?ref_=bo_we_table_10",
+          "weekendGross": "$116,543",
+          "weeksOnRelease": "1"
+        }
+      ],
+      "reportPeriod": "December 3-6, 2026",
+      "reportURL": "https://www.boxofficemojo.com/weekend/2026W49/?area=AU&ref_=bo_wey_table_1",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "country weekend theatrical gross in local currency",
+        "observedAt": "2026-12-06",
+        "provider": "Box Office Mojo",
+        "territory": "AU",
+        "url": "https://www.boxofficemojo.com/weekend/by-year/?area=AU"
+      },
+      "title": "AU weekend theatrical box office"
+    },
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 1,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/au/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+          "id": "1439640318",
+          "rank": 2,
+          "releaseDate": "1994-11-01",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/au/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+        },
+        {
+          "artist": "Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+          "id": "1817609509",
+          "rank": 3,
+          "releaseDate": "2025-09-26",
+          "title": "Man I Need",
+          "url": "https://music.apple.com/au/album/man-i-need/1817609404?i=1817609509"
+        },
+        {
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+          "id": "6822497774",
+          "rank": 4,
+          "releaseDate": "2026-10-15",
+          "title": "Housewife",
+          "url": "https://music.apple.com/au/album/housewife/6822497770?i=6822497774"
+        },
+        {
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
+          "rank": 5,
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/au/album/flower-in-a-hurricane/6812476961?i=6812477273"
+        },
+        {
+          "artist": "Ashe",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+          "id": "6795697687",
+          "rank": 6,
+          "releaseDate": "2026-08-07",
+          "title": "Stop The Wedding!",
+          "url": "https://music.apple.com/au/album/stop-the-wedding/6795697684?i=6795697687"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992115",
+          "rank": 7,
+          "releaseDate": "2026-06-12",
+          "title": "stupid song",
+          "url": "https://music.apple.com/au/album/stupid-song/1889992111?i=1889992115"
+        },
+        {
+          "artist": "STELLA LEFTY",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
+          "id": "1884403093",
+          "rank": 8,
+          "releaseDate": "2026-03-27",
+          "title": "Boston",
+          "url": "https://music.apple.com/au/album/boston/1884403092?i=1884403093"
+        },
+        {
+          "artist": "Sam Fender & Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
+          "id": "1820918468",
+          "rank": 9,
+          "releaseDate": "2025-10-17",
+          "title": "Rein Me In",
+          "url": "https://music.apple.com/au/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
+          "artist": "Jamie Miller",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+          "id": "6794168373",
+          "rank": 10,
+          "releaseDate": "2026-08-07",
+          "title": "Babydoll",
+          "url": "https://music.apple.com/au/album/babydoll/6794168372?i=6794168373"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Wed, 9 Dec 2026 16:32:35 +0000",
+        "provider": "Apple Music",
+        "territory": "AU",
+        "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/10/songs.json"
+      },
+      "title": "Top Songs"
+    }
+  },
+  "contentHash": "f0e5c0e1c9b369b3892d7999a112ace36c6b61c78a538b855f97b439653b727b",
+  "country": "AU",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
+  "schemaVersion": 1
+}

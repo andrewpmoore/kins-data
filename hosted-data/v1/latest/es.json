@@ -58,10 +58,19 @@
           "url": "https://music.apple.com/es/album/instagram-feat-blessd-wisin/6839341139?i=6839341512"
         },
         {
+          "artist": "Kristina, Quevedo & Came Beats",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/f6/ff/e0f6ff90-b0f0-7ac4-731b-a6dead6c8fa8/823375587026_Cover.jpg/100x100bb.jpg",
+          "id": "6832586470",
+          "rank": 7,
+          "releaseDate": "2026-11-19",
+          "title": "SOY MEJOR 2.0",
+          "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
+        },
+        {
           "artist": "Myke Towers",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
           "id": "6823686094",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2026-10-21",
           "title": "Te Imagino",
           "url": "https://music.apple.com/es/album/te-imagino/6823686091?i=6823686094"
@@ -70,34 +79,25 @@
           "artist": "Lucho RK",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
           "id": "6817338657",
-          "rank": 8,
+          "rank": 9,
           "releaseDate": "2026-10-09",
           "title": "RIGHT NOW",
           "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
         },
         {
-          "artist": "Kristina, Quevedo & Came Beats",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/f6/ff/e0f6ff90-b0f0-7ac4-731b-a6dead6c8fa8/823375587026_Cover.jpg/100x100bb.jpg",
-          "id": "6832586470",
-          "rank": 9,
-          "releaseDate": "2026-11-19",
-          "title": "SOY MEJOR 2.0",
-          "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
-        },
-        {
-          "artist": "Bad Bunny & ROSALÍA",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/70/1c/64701cff-71ed-912f-ce62-71d409f5e6ad/195497640560.jpg/100x100bb.jpg",
-          "id": "1542103215",
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338555",
           "rank": 10,
-          "releaseDate": "2020-11-27",
-          "title": "LA NOCHE DE ANOCHE",
-          "url": "https://music.apple.com/es/album/la-noche-de-anoche/1542102907?i=1542103215"
+          "releaseDate": "2026-10-09",
+          "title": "SUMISA",
+          "url": "https://music.apple.com/es/album/sumisa/6817338538?i=6817338555"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 8 Dec 2026 14:22:36 +0000",
+        "observedAt": "Wed, 9 Dec 2026 16:35:15 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "81ef7e2f5b6d89673ef6ccf393991170ad62ccaafe6b1546266209f3306b5ced",
+  "contentHash": "ac36c9dce53f8b2aab2a627cc11cf23ddc28b77b6e081144b5a83d282051066e",
   "country": "ES",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:18:35Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
   "schemaVersion": 1
 }

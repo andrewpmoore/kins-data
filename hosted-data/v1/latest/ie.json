@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/ie/album/last-christmas-single-version/202117886?i=202117984"
         },
         {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+          "id": "1439640318",
+          "rank": 2,
+          "releaseDate": "1994-11-01",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+        },
+        {
           "artist": "The Pogues",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/100x100bb.jpg",
           "id": "52576042",
-          "rank": 2,
+          "rank": 3,
           "releaseDate": "1987-11-23",
           "title": "Fairytale of New York (feat. Kirsty MacColl)",
           "url": "https://music.apple.com/ie/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042"
-        },
-        {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 3,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Shakin' Stevens",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
         },
         {
-          "artist": "Chris Rea",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
-          "id": "1309544023",
+          "artist": "Jamie Miller",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+          "id": "6794168373",
           "rank": 10,
-          "releaseDate": "1986-01-01",
-          "title": "Driving Home for Christmas",
-          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
+          "releaseDate": "2026-08-07",
+          "title": "Babydoll",
+          "url": "https://music.apple.com/ie/album/babydoll/6794168372?i=6794168373"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 8 Dec 2026 14:19:57 +0000",
+        "observedAt": "Wed, 9 Dec 2026 16:33:27 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-08T14:18:35Z",
+        "observedAt": "2026-12-09T16:31:13Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "8676d50a96a631f2607c6a5846684307b5a8d8fe8ae46b5a6bb1b64e642ca743",
+  "contentHash": "73ce7e4640e7bf18990cdbcd5c3a480e53692e29459b1a8d67dbabceeb0f60ef",
   "country": "IE",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:18:35Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T16:31:13Z",
   "schemaVersion": 1
 }
