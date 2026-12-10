@@ -1,0 +1,164 @@
+{
+  "charts": {
+    "names": {
+      "id": "ine-spain-newborn-names",
+      "items": [
+        {
+          "category": "boy",
+          "count": 3142,
+          "name": "Mateo",
+          "rank": 1,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2653,
+          "name": "Hugo",
+          "rank": 2,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2620,
+          "name": "Martin",
+          "rank": 3,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2318,
+          "name": "Leo",
+          "rank": 4,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2289,
+          "name": "Manuel",
+          "rank": 5,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2211,
+          "name": "Lucas",
+          "rank": 6,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2129,
+          "name": "Pablo",
+          "rank": 7,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2048,
+          "name": "Alejandro",
+          "rank": 8,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1909,
+          "name": "Enzo",
+          "rank": 9,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1901,
+          "name": "Alvaro",
+          "rank": 10,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "girl",
+          "count": 3569,
+          "name": "Sofia",
+          "rank": 1,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2771,
+          "name": "Lucia",
+          "rank": 2,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2287,
+          "name": "Julia",
+          "rank": 3,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2286,
+          "name": "Martina",
+          "rank": 4,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2208,
+          "name": "Maria",
+          "rank": 5,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2018,
+          "name": "Olivia",
+          "rank": 6,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2013,
+          "name": "Vega",
+          "rank": 7,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1643,
+          "name": "Carmen",
+          "rank": 8,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1636,
+          "name": "Emma",
+          "rank": 9,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1590,
+          "name": "Valeria",
+          "rank": 10,
+          "rankGroup": "girl"
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national newborn-name rank and count by sex",
+        "observedAt": "2026-12-01T20:56:55Z",
+        "provider": "Instituto Nacional de Estadística",
+        "territory": "ES",
+        "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "f05a27630aedf2d65f2a31be6065d86a136ff391f411797c8323b6d369e151f1",
+  "country": "ES",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T18:01:43Z",
+  "schemaVersion": 1
+}

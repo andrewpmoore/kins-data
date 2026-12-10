@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-09",
+      "id": "bookhub-nielsen-indie-2026-12-10",
       "items": [
         {
           "category": "Fiction",
@@ -68,47 +68,140 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-09",
+        "observedAt": "2026-12-10",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
       },
       "title": "Official Nielsen Indie Top 10"
     },
+    "childrensBooks": {
+      "audience": "children",
+      "id": "booksellers-nz-children-2026-12-10",
+      "items": [
+        {
+          "creator": "Blair Cooper & Cheryl Smith",
+          "isbn13": "9781067027100",
+          "rank": 1,
+          "title": "Pee Wee the Kiwi's Christmas Adventure"
+        },
+        {
+          "creator": "Lynley Dodd",
+          "isbn13": "9781776957477",
+          "rank": 2,
+          "title": "Hairy Maclary and Friends Christmas Fun"
+        },
+        {
+          "creator": "Deano Yipadee & Bruce Potter",
+          "isbn13": "9781775439295",
+          "rank": 3,
+          "title": "Nee Naw's Cracker Christmas"
+        },
+        {
+          "creator": "Deano Yipadee & Paul Beavis & Bruce Potter",
+          "isbn13": "9781759900063",
+          "rank": 4,
+          "title": "Race to the Rescue (Nee Naw & Friends)"
+        },
+        {
+          "creator": "Kat Quin",
+          "isbn13": "9781067079307",
+          "rank": 5,
+          "title": "Who, Who? Ruru? (Kuwi & Friends)"
+        }
+      ],
+      "source": {
+        "kind": "publicBookChart",
+        "metric": "NZ Children and Teens",
+        "observedAt": "2026-12-10",
+        "provider": "Booksellers Aotearoa / Nielsen BookScan",
+        "territory": "NZ",
+        "url": "https://www.booksellers.co.nz/news/nielsen-bookscan"
+      },
+      "title": "NZ Children and Teens"
+    },
     "movies": {
       "id": "box-office-mojo-nz-2026-12-06",
       "items": [
         {
-          "distributor": "Walt Disney Pictures",
+          "distributor": "STX International",
           "rank": 1,
-          "title": "Hexed",
-          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_1",
-          "weekendGross": "$56,803",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_1",
+          "weekendGross": "$259,544",
+          "weeksOnRelease": "3"
+        },
+        {
+          "distributor": "-",
+          "rank": 2,
+          "title": "Andre Rieu's 2026 Christmas Concert: Let it snow!",
+          "url": "https://www.boxofficemojo.com/release/rl1869447425/?ref_=bo_we_table_2",
+          "weekendGross": "$118,294",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Paramount Pictures International",
+          "rank": 3,
+          "title": "Focker In-Law",
+          "url": "https://www.boxofficemojo.com/release/rl1993375745/?ref_=bo_we_table_3",
+          "weekendGross": "$72,612",
           "weeksOnRelease": "2"
         },
         {
           "distributor": "Walt Disney Pictures",
-          "rank": 2,
-          "title": "Behemoth!",
-          "url": "https://www.boxofficemojo.com/release/rl4184506625/?ref_=bo_we_table_2",
-          "weekendGross": "$17,804",
+          "rank": 4,
+          "title": "Hexed",
+          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_4",
+          "weekendGross": "$56,803",
+          "weeksOnRelease": "2"
+        },
+        {
+          "distributor": "A24",
+          "rank": 5,
+          "title": "You Can See Everything",
+          "url": "https://www.boxofficemojo.com/release/rl2254733569/?ref_=bo_we_table_5",
+          "weekendGross": "$35,194",
+          "weeksOnRelease": "4"
+        },
+        {
+          "distributor": "Madman Entertainment",
+          "rank": 6,
+          "title": "Heated Rivalry",
+          "url": "https://www.boxofficemojo.com/release/rl1617789185/?ref_=bo_we_table_6",
+          "weekendGross": "$30,115",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Sony Pictures Releasing",
+          "rank": 7,
+          "title": "Spider-Man: Brand New Day",
+          "url": "https://www.boxofficemojo.com/release/rl3829760257/?ref_=bo_we_table_7",
+          "weekendGross": "$28,398",
+          "weeksOnRelease": "19"
+        },
+        {
+          "distributor": "STX International",
+          "rank": 8,
+          "title": "Wicker",
+          "url": "https://www.boxofficemojo.com/release/rl3882189057/?ref_=bo_we_table_8",
+          "weekendGross": "$21,076",
+          "weeksOnRelease": "5"
+        },
+        {
+          "distributor": "STX International",
+          "rank": 9,
+          "title": "The Uprising",
+          "url": "https://www.boxofficemojo.com/release/rl4115693825/?ref_=bo_we_table_9",
+          "weekendGross": "$17,989",
           "weeksOnRelease": "1"
         },
         {
           "distributor": "Walt Disney Pictures",
-          "rank": 3,
-          "title": "Wild Horse Nine",
-          "url": "https://www.boxofficemojo.com/release/rl2724364545/?ref_=bo_we_table_3",
-          "weekendGross": "$10,720",
-          "weeksOnRelease": "5"
-        },
-        {
-          "distributor": "Walt Disney Pictures",
-          "rank": 4,
-          "title": "Everest: The Other Side",
-          "url": "https://www.boxofficemojo.com/release/rl1080131841/?ref_=bo_we_table_4",
-          "weekendGross": "$81",
-          "weeksOnRelease": "6"
+          "rank": 10,
+          "title": "Behemoth!",
+          "url": "https://www.boxofficemojo.com/release/rl4184506625/?ref_=bo_we_table_10",
+          "weekendGross": "$17,804",
+          "weeksOnRelease": "1"
         }
       ],
       "reportPeriod": "December 3-6, 2026",
@@ -127,22 +220,22 @@
       "id": "apple-music-most-played",
       "items": [
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
-          "rank": 1,
-          "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150"
-        },
-        {
           "artist": "Mariah Carey",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
           "id": "1439640318",
-          "rank": 2,
+          "rank": 1,
           "releaseDate": "1994-11-01",
           "title": "All I Want for Christmas Is You",
           "url": "https://music.apple.com/nz/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+        },
+        {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 2,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150"
         },
         {
           "artist": "Olivia Dean",
@@ -154,40 +247,40 @@
           "url": "https://music.apple.com/nz/album/man-i-need/1817609404?i=1817609509"
         },
         {
-          "artist": "Sam Fender & Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
-          "id": "1820918468",
-          "rank": 4,
-          "releaseDate": "2025-10-17",
-          "title": "Rein Me In",
-          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
-        },
-        {
-          "artist": "Ashe",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
-          "id": "6795697687",
-          "rank": 5,
-          "releaseDate": "2026-08-07",
-          "title": "Stop The Wedding!",
-          "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
-        },
-        {
           "artist": "Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
           "id": "1817609507",
-          "rank": 6,
+          "rank": 4,
           "releaseDate": "2026-09-26",
           "title": "So Easy (To Fall In Love)",
           "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
+          "artist": "Sam Fender & Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
+          "id": "1820918468",
+          "rank": 5,
+          "releaseDate": "2025-10-17",
+          "title": "Rein Me In",
+          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
           "artist": "Jamie Miller",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
           "id": "6794168373",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2026-08-07",
           "title": "Babydoll",
           "url": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373"
+        },
+        {
+          "artist": "Ashe",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+          "id": "6795697687",
+          "rank": 7,
+          "releaseDate": "2026-08-07",
+          "title": "Stop The Wedding!",
+          "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
           "artist": "Tate McRae",
@@ -199,28 +292,28 @@
           "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
         },
         {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 9,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
+        },
+        {
           "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
           "id": "6812477273",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2026-11-20",
           "title": "Flower In A Hurricane",
           "url": "https://music.apple.com/nz/album/flower-in-a-hurricane/6812476961?i=6812477273"
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
-          "id": "1889992115",
-          "rank": 10,
-          "releaseDate": "2026-06-12",
-          "title": "stupid song",
-          "url": "https://music.apple.com/nz/album/stupid-song/1889992111?i=1889992115"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 9 Dec 2026 16:33:28 +0000",
+        "observedAt": "Thu, 10 Dec 2026 18:03:07 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -383,9 +476,9 @@
       "year": 2025
     }
   },
-  "contentHash": "9e7dd829e990af21816842247ff85d1fb9e8d000972ef328f4ea7aa1f0dfe214",
+  "contentHash": "8f92557ea1f74b085d54c1c6a93f65cbab975ea1f00ae6fe3f285e6c41f96aaa",
   "country": "NZ",
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T16:31:13Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T18:01:43Z",
   "schemaVersion": 1
 }

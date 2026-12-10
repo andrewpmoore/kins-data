@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
         },
         {
-          "artist": "Don Toliver",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          "id": "6842594052",
-          "rank": 2,
-          "releaseDate": "2026-12-03",
-          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-          "url": "https://music.apple.com/ca/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
-        },
-        {
           "artist": "Michael Bublé",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
           "id": "669854831",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2011-10-14",
           "title": "It's Beginning To Look a Lot Like Christmas",
           "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+        },
+        {
+          "artist": "Don Toliver",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+          "id": "6842594052",
+          "rank": 3,
+          "releaseDate": "2026-12-03",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "url": "https://music.apple.com/ca/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
         },
         {
           "artist": "Wham!",
@@ -76,28 +76,28 @@
           "url": "https://music.apple.com/ca/album/housewife/6822497770?i=6822497774"
         },
         {
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477273",
-          "rank": 9,
-          "releaseDate": "2026-11-20",
-          "title": "Flower In A Hurricane",
-          "url": "https://music.apple.com/ca/album/flower-in-a-hurricane/6812476961?i=6812477273"
-        },
-        {
           "artist": "Bobby Helms",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
           "id": "1358462132",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "1957-12-02",
           "title": "Jingle Bell Rock",
           "url": "https://music.apple.com/ca/album/jingle-bell-rock/1358462130?i=1358462132"
+        },
+        {
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
+          "rank": 10,
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/ca/album/flower-in-a-hurricane/6812476961?i=6812477273"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 9 Dec 2026 16:31:42 +0000",
+        "observedAt": "Thu, 10 Dec 2026 18:01:47 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-09T16:31:13Z",
+        "observedAt": "2026-12-10T18:01:43Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "31aa88efb6c84f222eecc547981bf16aa1f9d370e85139bca6fe14443072a60a",
+  "contentHash": "c0add8400207b2c479551dc1f0f46866b7e2706b66f71aa9f523117cea145a6a",
   "country": "CA",
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T16:31:13Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T18:01:43Z",
   "schemaVersion": 1
 }

@@ -76,28 +76,28 @@
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
-          "artist": "Band Aid",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/4f/55/994f5500-c7be-26c5-deff-4e33d9df7ae2/06UMGIM39644.rgb.jpg/100x100bb.jpg",
-          "id": "1445001424",
-          "rank": 9,
-          "releaseDate": "1984-12-03",
-          "title": "Do They Know It's Christmas? (Original 1984 Version)",
-          "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
-        },
-        {
           "artist": "Jamie Miller",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
           "id": "6794168373",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2026-08-07",
           "title": "Babydoll",
           "url": "https://music.apple.com/ie/album/babydoll/6794168372?i=6794168373"
+        },
+        {
+          "artist": "Band Aid",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/4f/55/994f5500-c7be-26c5-deff-4e33d9df7ae2/06UMGIM39644.rgb.jpg/100x100bb.jpg",
+          "id": "1445001424",
+          "rank": 10,
+          "releaseDate": "1984-12-03",
+          "title": "Do They Know It's Christmas? (Original 1984 Version)",
+          "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 9 Dec 2026 16:33:27 +0000",
+        "observedAt": "Thu, 10 Dec 2026 18:02:41 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-09T16:31:13Z",
+        "observedAt": "2026-12-10T18:01:43Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "73ce7e4640e7bf18990cdbcd5c3a480e53692e29459b1a8d67dbabceeb0f60ef",
+  "contentHash": "62fa10710ea581c28574eb3cdcb18f4e2cd5297ae436085680f1bf7f4179d587",
   "country": "IE",
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T16:31:13Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T18:01:43Z",
   "schemaVersion": 1
 }

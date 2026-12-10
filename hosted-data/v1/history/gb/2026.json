@@ -545,12 +545,23 @@
             }
           ],
           "startDate": "2026-10-29"
+        },
+        {
+          "endDate": "2026-12-16",
+          "items": [
+            {
+              "artist": "Ashe",
+              "rank": 1,
+              "title": "Stop the Wedding!"
+            }
+          ],
+          "startDate": "2026-12-10"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-03",
+        "observedAt": "2026-12-10",
         "provider": "Wikipedia contributors",
         "territory": "GB",
         "url": "https://en.wikipedia.org/wiki/Lists_of_UK_Singles_Chart_number_ones"
@@ -558,7 +569,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "d02f2ad6e8264d66e9365713946b3aaba64aeae1c78dcbb4ccc5f769ae188782",
+  "contentHash": "2fc2e720894a62b1734fbd256a6676908b823b365b0288b019f8e7d65f8d8445",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2026
