@@ -14,12 +14,12 @@
         },
         {
           "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
-          "id": "1439640318",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
           "rank": 2,
-          "releaseDate": "1994-11-01",
+          "releaseDate": "1994-10-28",
           "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "The Pogues",
@@ -76,13 +76,13 @@
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
-          "artist": "Jamie Miller",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
-          "id": "6794168373",
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
           "rank": 9,
-          "releaseDate": "2026-08-07",
-          "title": "Babydoll",
-          "url": "https://music.apple.com/ie/album/babydoll/6794168372?i=6794168373"
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
         },
         {
           "artist": "Band Aid",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 10 Dec 2026 18:02:41 +0000",
+        "observedAt": "Fri, 11 Dec 2026 19:27:09 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-10T18:01:43Z",
+        "observedAt": "2026-12-11T19:25:13Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "62fa10710ea581c28574eb3cdcb18f4e2cd5297ae436085680f1bf7f4179d587",
+  "contentHash": "1c32ca6bb2cc2287c0d3f48e35a9bedc2715d8d37e0ddc3c58e947ced3ada338",
   "country": "IE",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T18:01:43Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T19:25:13Z",
   "schemaVersion": 1
 }

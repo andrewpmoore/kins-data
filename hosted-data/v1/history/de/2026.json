@@ -519,7 +519,7 @@
           "startDate": "2026-11-20"
         },
         {
-          "endDate": "2026-12-10",
+          "endDate": "2026-12-17",
           "items": [
             {
               "artist": "Wham!",
@@ -533,7 +533,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-04",
+        "observedAt": "2026-12-11",
         "provider": "Wikipedia contributors",
         "territory": "DE",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Germany)"
@@ -541,7 +541,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "9ba3a866606a029288205fc2de045b3a4b65e015905ae294ffbca4580a1605bb",
+  "contentHash": "260f0580f3ed06d7caca909c32f8f0567da415ac7d3fea30a4f006729e5ecfd9",
   "country": "de",
   "schemaVersion": 1,
   "year": 2026

@@ -5,53 +5,53 @@
       "id": "publishers-weekly-adult-2026-12-07",
       "items": [
         {
+          "creator": "Andy Weir",
+          "isbn13": "9798217374274",
+          "rank": 1,
+          "title": "Project Hail Mary (Deluxe Edition)"
+        },
+        {
           "creator": "Dav Pilkey, Dav Pilkey",
           "isbn13": "9781546199359",
-          "rank": 1,
-          "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
-        },
-        {
-          "creator": "Jeff Kinney",
-          "isbn13": "9781419782701",
           "rank": 2,
-          "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
-        },
-        {
-          "creator": "Suzanne Collins",
-          "isbn13": "9781546171461",
-          "rank": 3,
-          "title": "Sunrise on the Reaping (the Hunger Games)",
-          "url": "https://www.publishersweekly.com/9781546171461"
+          "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
         },
         {
           "creator": "Allen Levi",
           "isbn13": "9781668236512",
-          "rank": 4,
+          "rank": 3,
           "title": "Theo of Golden"
         },
         {
-          "creator": "Sarah J Maas",
-          "isbn13": "9781639739134",
-          "rank": 5,
-          "title": "A Court of Splintered Harmony: The Valkyrie Cycle, Movement I"
-        },
-        {
-          "creator": "Matt Dinniman",
-          "isbn13": "9780593820254",
-          "rank": 6,
-          "title": "Dungeon Crawler Carl"
-        },
-        {
-          "creator": "Rebecca Yarros",
-          "isbn13": "9781662545634",
-          "rank": 7,
-          "title": "Peculiar Stars (Special Edition)"
+          "creator": "Jeff Kinney",
+          "isbn13": "9781419782701",
+          "rank": 4,
+          "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
         },
         {
           "creator": "Manuel Garand",
           "isbn13": "9781454961796",
-          "rank": 8,
+          "rank": 5,
           "title": "Murdoku: 80 Murder Mystery Logic Puzzles"
+        },
+        {
+          "creator": "G T Karber",
+          "isbn13": "9781250892317",
+          "rank": 6,
+          "title": "Murdle: Volume 1: 100 Elementary to Impossible Mysteries to Solve Using Logic, Skill, and the Power of Deduction"
+        },
+        {
+          "creator": "Suzanne Collins",
+          "isbn13": "9781546171461",
+          "rank": 7,
+          "title": "Sunrise on the Reaping (the Hunger Games)",
+          "url": "https://www.publishersweekly.com/9781546171461"
+        },
+        {
+          "creator": "Publications International Ltd",
+          "isbn13": "9781450845809",
+          "rank": 8,
+          "title": "The Book of Unusual Knowledge"
         },
         {
           "creator": "Kathryn Stockett",
@@ -61,10 +61,10 @@
           "url": "https://www.publishersweekly.com/9781954118812"
         },
         {
-          "creator": "Denzil Meyrick",
-          "isbn13": "9781464257902",
+          "creator": "Matt Dinniman",
+          "isbn13": "9780593820254",
           "rank": 10,
-          "title": "The Christmas Stocking Murders"
+          "title": "Dungeon Crawler Carl"
         }
       ],
       "source": {
@@ -101,17 +101,16 @@
           "url": "https://www.publishersweekly.com/9781546171461"
         },
         {
-          "creator": "Suzanne Collins",
-          "isbn13": "9798225044473",
+          "creator": "J. K. Rowling, Levi Pinfold",
+          "isbn13": "9780545791441",
           "rank": 4,
-          "title": "Sunrise on the Reaping (a Hunger Games Novel): Movie Tie-In Edition"
+          "title": "Harry Potter and the Half-Blood Prince: The Illustrated Edition"
         },
         {
-          "creator": "Lynn Painter",
-          "isbn13": "9798347100217",
+          "creator": "Suzanne Collins",
+          "isbn13": "9798225044473",
           "rank": 5,
-          "title": "Trust Fall",
-          "url": "https://www.publishersweekly.com/9798347100217"
+          "title": "Sunrise on the Reaping (a Hunger Games Novel): Movie Tie-In Edition"
         },
         {
           "creator": "Jasmine Warga",
@@ -121,10 +120,10 @@
           "url": "https://www.publishersweekly.com/9781250387189"
         },
         {
-          "creator": "J. K. Rowling, Levi Pinfold",
-          "isbn13": "9780545791441",
+          "creator": "Neal Shusterman",
+          "isbn13": "9781665972086",
           "rank": 7,
-          "title": "Harry Potter and the Half-Blood Prince: The Illustrated Edition"
+          "title": "Rising Thunder: A Prequel to Scythe"
         },
         {
           "creator": "Raina Telgemeier, Adapted by, Raina Telgemeier, Gale Galligan, Adapted by, Gale Galligan, Ann M Martin",
@@ -133,16 +132,17 @@
           "title": "Baby-Sitters on Board!: A Graphic Novel (the Baby-Sitters Club Super Special #1)"
         },
         {
-          "creator": "Anouk Filippini",
-          "isbn13": "9798347118960",
+          "creator": "Lynn Painter",
+          "isbn13": "9798347100217",
           "rank": 9,
-          "title": "It's Christmas Crime!: An Advent Romance"
+          "title": "Trust Fall",
+          "url": "https://www.publishersweekly.com/9798347100217"
         },
         {
-          "creator": "Misty Wilson",
-          "isbn13": "9781665989824",
+          "creator": "Anouk Filippini",
+          "isbn13": "9798347118960",
           "rank": 10,
-          "title": "Falling Like Snow"
+          "title": "It's Christmas Crime!: An Advent Romance"
         }
       ],
       "source": {
@@ -155,17 +155,103 @@
       },
       "title": "Circana BookScan Children's Frontlist Fiction"
     },
+    "movies": {
+      "id": "the-numbers-us-2026-12-04",
+      "items": [
+        {
+          "rank": 1,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "totalGross": "$268,236,432",
+          "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
+          "weekendGross": "$22,140,866"
+        },
+        {
+          "rank": 2,
+          "title": "Focker In-Law",
+          "totalGross": "$54,181,065",
+          "url": "https://www.the-numbers.com/movie/Focker-in-Law-(2026)",
+          "weekendGross": "$9,048,365"
+        },
+        {
+          "rank": 3,
+          "title": "Violent Night 2",
+          "totalGross": "$7,557,565",
+          "url": "https://www.the-numbers.com/movie/Violent-Night-2-(2026)",
+          "weekendGross": "$7,557,565"
+        },
+        {
+          "rank": 4,
+          "title": "Disney’s Hexed",
+          "totalGross": "$41,706,369",
+          "url": "https://www.the-numbers.com/movie/Disneys-Hexed-(2026)",
+          "weekendGross": "$7,025,790"
+        },
+        {
+          "rank": 5,
+          "title": "Spider-Man: Brand New Day",
+          "totalGross": "$964,088,523",
+          "url": "https://www.the-numbers.com/movie/Spider-Man-Brand-New-Day-(2026)",
+          "weekendGross": "$5,005,119"
+        },
+        {
+          "rank": 6,
+          "title": "Ebenezer",
+          "totalGross": "$54,445,201",
+          "url": "https://www.the-numbers.com/movie/Ebenezer-(2026)",
+          "weekendGross": "$4,271,160"
+        },
+        {
+          "rank": 7,
+          "title": "I Play Rocky",
+          "totalGross": "$28,240,869",
+          "url": "https://www.the-numbers.com/movie/I-Play-Rocky-(2026)",
+          "weekendGross": "$3,205,720"
+        },
+        {
+          "rank": 8,
+          "title": "Behemoth!",
+          "totalGross": "$2,702,849",
+          "url": "https://www.the-numbers.com/movie/Behemoth-(2026)",
+          "weekendGross": "$2,702,849"
+        },
+        {
+          "rank": 9,
+          "title": "The Cat in the Hat",
+          "totalGross": "$58,078,323",
+          "url": "https://www.the-numbers.com/movie/Cat-in-the-Hat-The-(2026)",
+          "weekendGross": "$1,626,461"
+        },
+        {
+          "rank": 10,
+          "title": "Hershey",
+          "totalGross": "$10,050,470",
+          "url": "https://www.the-numbers.com/movie/Hershey-(2026)",
+          "weekendGross": "$1,210,316"
+        }
+      ],
+      "reportPeriod": "2026-12-04/2026-12-06",
+      "reportURL": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/04",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "US theatrical weekend gross",
+        "observedAt": "2026-12-06",
+        "provider": "The Numbers",
+        "territory": "US",
+        "url": "https://www.the-numbers.com/box-office"
+      },
+      "title": "US weekend theatrical box office"
+    },
     "music": {
       "id": "apple-music-most-played",
       "items": [
         {
           "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
-          "id": "1439640318",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
           "rank": 1,
-          "releaseDate": "1994-11-01",
+          "releaseDate": "1994-10-28",
           "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318"
+          "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Don Toliver",
@@ -204,10 +290,19 @@
           "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061"
         },
         {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 6,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
           "artist": "Don Toliver",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
           "id": "6842594051",
-          "rank": 6,
+          "rank": 7,
           "releaseDate": "2026-12-03",
           "title": "CENTERSTAGE",
           "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051"
@@ -216,43 +311,34 @@
           "artist": "Don Toliver",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
           "id": "6842594054",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2026-12-03",
           "title": "$100,000,000",
           "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054"
         },
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
-          "rank": 8,
-          "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
-        },
-        {
-          "artist": "Don Toliver",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          "id": "6842594063",
+          "artist": "The Ronettes",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+          "id": "336037282",
           "rank": 9,
-          "releaseDate": "2026-12-03",
-          "title": "DONCHELLA",
-          "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063"
+          "releaseDate": "1963-11-22",
+          "title": "Sleigh Ride",
+          "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
         },
         {
-          "artist": "Don Toliver",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          "id": "6842594067",
+          "artist": "Brenda Lee",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+          "id": "1444032015",
           "rank": 10,
-          "releaseDate": "2026-10-29",
-          "title": "Party With The Boys",
-          "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067"
+          "releaseDate": "1958-01-01",
+          "title": "Rockin' Around the Christmas Tree (Single)",
+          "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 10 Dec 2026 18:01:47 +0000",
+        "observedAt": "Fri, 11 Dec 2026 19:25:41 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -386,7 +472,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-10T18:01:43Z",
+        "observedAt": "2026-12-11T19:25:13Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -395,9 +481,9 @@
       "year": 2025
     }
   },
-  "contentHash": "36f620c42d9f07a965e596ed7c73d51df8093bd0b5c9cbd8236ea59c57fc6eab",
+  "contentHash": "66bb5ef151e0797daa957fb86050b81dabc5d3b362a4823e3e2084573e529b40",
   "country": "US",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T18:01:43Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T19:25:13Z",
   "schemaVersion": 1
 }

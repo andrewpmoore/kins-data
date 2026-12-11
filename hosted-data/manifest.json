@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-10T18:01:43Z",
-  "latestDate": "2026-12-10",
+  "generatedAt": "2026-12-11T19:25:13Z",
+  "latestDate": "2026-12-11",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -56,9 +56,8 @@
       "status": "ok"
     },
     {
-      "detail": "Unable to fetch https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json']' returned non-zero exit status 22.",
       "source": "appleMusic/ES",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "appleMusic/IT",
@@ -91,9 +90,8 @@
       "status": "error"
     },
     {
-      "detail": "Unable to fetch https://www.the-numbers.com/box-office-chart/weekend/2026/12/04: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://www.the-numbers.com/box-office-chart/weekend/2026/12/04']' timed out after 130 seconds",
       "source": "theatricalBoxOffice/US",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "publicBooks/adultBooks/US",

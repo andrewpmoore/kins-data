@@ -525,12 +525,23 @@
             }
           ],
           "startDate": "2026-11-26"
+        },
+        {
+          "endDate": "2026-12-16",
+          "items": [
+            {
+              "artist": "Shiva",
+              "rank": 1,
+              "title": "Acqua santa"
+            }
+          ],
+          "startDate": "2026-12-10"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-03",
+        "observedAt": "2026-12-10",
         "provider": "Wikipedia contributors",
         "territory": "IT",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Italy)"
@@ -538,7 +549,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "2afefc9f24fdc49dca528b92dad70f2e86515bc2bf16c84901450f4dcbed9256",
+  "contentHash": "4c08b4302c7c3deaabe628862fbf4bfa76c0ec409d2e5fb70f00c0bd9871a49e",
   "country": "it",
   "schemaVersion": 1,
   "year": 2026
