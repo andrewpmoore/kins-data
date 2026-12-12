@@ -1,80 +1,5 @@
 {
   "charts": {
-    "adultBooks": {
-      "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-11",
-      "items": [
-        {
-          "category": "Fiction",
-          "isbn13": "9781786588821",
-          "rank": 1,
-          "title": "Peck & Peck"
-        },
-        {
-          "category": "Fiction",
-          "isbn13": "9780571404728",
-          "rank": 2,
-          "title": "Partita"
-        },
-        {
-          "category": "NZ Fiction",
-          "isbn13": "9781776923199",
-          "rank": 3,
-          "title": "The Starving Bride"
-        },
-        {
-          "category": "Fiction",
-          "isbn13": "9780241814307",
-          "rank": 4,
-          "title": "The Things We Never Say"
-        },
-        {
-          "category": "History",
-          "isbn13": "9780241753569",
-          "rank": 5,
-          "title": "Redwood: The Untold Story of the Cold War's Most Extraordinary Spy"
-        },
-        {
-          "category": "Biography",
-          "isbn13": "9780241799550",
-          "rank": 6,
-          "title": "Is It Too Late to Make a Run for It?"
-        },
-        {
-          "category": "NZ Children & Young Adult",
-          "isbn13": "9781869718862",
-          "rank": 7,
-          "title": "Footrot Flats: Here's to the Good Times!"
-        },
-        {
-          "category": "NZ Biography & Memoir",
-          "isbn13": "9781997375029",
-          "rank": 8,
-          "title": "A Life Forensic: a meandering, scarcely credible, thoroughly unreliable memoir"
-        },
-        {
-          "category": "History",
-          "isbn13": "9781805220312",
-          "rank": 9,
-          "title": "Talking Classics: The Shock of the Old"
-        },
-        {
-          "category": "History",
-          "isbn13": "9781846683817",
-          "rank": 10,
-          "title": "SPQR: A History of Ancient Rome"
-        }
-      ],
-      "source": {
-        "kind": "publicBookChart",
-        "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-11",
-        "provider": "Booksellers Aotearoa / Nielsen BookScan",
-        "territory": "NZ",
-        "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
-      },
-      "title": "Official Nielsen Indie Top 10"
-    },
     "childrensBooks": {
       "audience": "children",
       "id": "booksellers-nz-children-2026-12-10",
@@ -128,7 +53,7 @@
           "rank": 1,
           "title": "The Hunger Games: Sunrise on the Reaping",
           "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_1",
-          "weekendGross": "$259,544",
+          "weekendGross": "$271,649",
           "weeksOnRelease": "3"
         },
         {
@@ -192,7 +117,7 @@
           "rank": 9,
           "title": "The Uprising",
           "url": "https://www.boxofficemojo.com/release/rl4115693825/?ref_=bo_we_table_9",
-          "weekendGross": "$17,989",
+          "weekendGross": "$18,311",
           "weeksOnRelease": "1"
         },
         {
@@ -247,13 +172,13 @@
           "url": "https://music.apple.com/nz/album/choosin-texas/1844932149?i=1844932150"
         },
         {
-          "artist": "Sam Fender & Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
-          "id": "1820918468",
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
           "rank": 4,
-          "releaseDate": "2025-10-17",
-          "title": "Rein Me In",
-          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
           "artist": "Olivia Dean",
@@ -274,46 +199,46 @@
           "url": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373"
         },
         {
+          "artist": "Sam Fender & Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
+          "id": "1820918468",
+          "rank": 7,
+          "releaseDate": "2025-10-17",
+          "title": "Rein Me In",
+          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
           "artist": "Ashe",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
           "id": "6795697687",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2026-08-07",
           "title": "Stop The Wedding!",
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Tate McRae",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
-          "id": "6822497774",
-          "rank": 8,
-          "releaseDate": "2026-10-15",
-          "title": "Housewife",
-          "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
-        },
-        {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
           "rank": 9,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/nz/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477273",
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/100x100bb.jpg",
+          "id": "282658482",
           "rank": 10,
-          "releaseDate": "2026-11-20",
-          "title": "Flower In A Hurricane",
-          "url": "https://music.apple.com/nz/album/flower-in-a-hurricane/6812476961?i=6812477273"
+          "releaseDate": "1984-01-01",
+          "title": "Last Christmas",
+          "url": "https://music.apple.com/nz/album/last-christmas/282658449?i=282658482"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 11 Dec 2026 19:27:12 +0000",
+        "observedAt": "Sat, 12 Dec 2026 18:03:56 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -476,9 +401,9 @@
       "year": 2025
     }
   },
-  "contentHash": "29901e69af4eccf0d24f2e6a69eef5f6f4d10fc0f8053e808a8fdd275c4138eb",
+  "contentHash": "df3a6775b28daa082f773590858bf28c8f283228f2f640a4ba874fdf4bee1e44",
   "country": "NZ",
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T19:25:13Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T18:02:06Z",
   "schemaVersion": 1
 }

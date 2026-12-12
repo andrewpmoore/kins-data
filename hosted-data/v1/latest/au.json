@@ -1,80 +1,5 @@
 {
   "charts": {
-    "adultBooks": {
-      "audience": "adult",
-      "id": "aba-buying-group-2026-12-05",
-      "items": [
-        {
-          "creator": "M. John Harrison",
-          "rank": 1,
-          "title": "The End of Everything: Winner of the 2026 Booker Prize",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-end-of-everything-winner-of-the-2026-booker-prize"
-        },
-        {
-          "creator": "Pip Williams",
-          "rank": 2,
-          "title": "The German Ward",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-german-ward"
-        },
-        {
-          "creator": "Axel Scheffler",
-          "rank": 3,
-          "title": "Gruffalo Granny",
-          "url": "https://loveyourbookshop.org.au/bestsellers/gruffalo-granny"
-        },
-        {
-          "creator": "Niall Williams",
-          "rank": 4,
-          "title": "O Now!: From the award-winning, internationally bestselling author of FOUR LETTERS OF LOVE and THIS IS HAPPINESS",
-          "url": "https://loveyourbookshop.org.au/bestsellers/o-now-from-the-award-winning-internationally-bestselling-author-of-four-letters-of-love-and-this-is-happiness"
-        },
-        {
-          "creator": "Barbara Kingsolver",
-          "rank": 5,
-          "title": "Partita",
-          "url": "https://loveyourbookshop.org.au/bestsellers/partita"
-        },
-        {
-          "creator": "Virginia Evans",
-          "rank": 6,
-          "title": "The Correspondent",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-correspondent"
-        },
-        {
-          "creator": "Patrick Radden Keefe",
-          "rank": 7,
-          "title": "London Falling",
-          "url": "https://loveyourbookshop.org.au/bestsellers/london-falling"
-        },
-        {
-          "creator": "Bonnie Garmus",
-          "rank": 8,
-          "title": "Peck & Peck",
-          "url": "https://loveyourbookshop.org.au/bestsellers/peck-peck"
-        },
-        {
-          "creator": "Recipe of the Year",
-          "rank": 9,
-          "title": "Recipe of the Year",
-          "url": "https://loveyourbookshop.org.au/bestsellers/recipe-of-the-year"
-        },
-        {
-          "creator": "Elizabeth Strout",
-          "rank": 10,
-          "title": "The Things We Never Say",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-things-we-never-say"
-        }
-      ],
-      "source": {
-        "kind": "publicBookChart",
-        "metric": "bestsellers in ABA Buying Group stores",
-        "observedAt": "2026-12-05",
-        "provider": "Australian Booksellers Association / NielsenIQ BookScan",
-        "territory": "AU",
-        "url": "https://loveyourbookshop.org.au/aba-top-10/"
-      },
-      "title": "ABA Buying Group Top 10"
-    },
     "movies": {
       "id": "box-office-mojo-au-2026-12-06",
       "items": [
@@ -83,7 +8,7 @@
           "rank": 1,
           "title": "The Hunger Games: Sunrise on the Reaping",
           "url": "https://www.boxofficemojo.com/release/rl4016472321/?ref_=bo_we_table_1",
-          "weekendGross": "$2,193,091",
+          "weekendGross": "$2,337,099",
           "weeksOnRelease": "3"
         },
         {
@@ -139,7 +64,7 @@
           "rank": 8,
           "title": "Violent Night 2",
           "url": "https://www.boxofficemojo.com/release/rl2724888833/?ref_=bo_we_table_8",
-          "weekendGross": "$179,050",
+          "weekendGross": "$179,819",
           "weeksOnRelease": "1"
         },
         {
@@ -211,64 +136,64 @@
           "url": "https://music.apple.com/au/album/housewife/6822497770?i=6822497774"
         },
         {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 5,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/au/album/jingle-bell-rock/1358462130?i=1358462132"
+        },
+        {
           "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
           "id": "6812477273",
-          "rank": 5,
+          "rank": 6,
           "releaseDate": "2026-11-20",
           "title": "Flower In A Hurricane",
           "url": "https://music.apple.com/au/album/flower-in-a-hurricane/6812476961?i=6812477273"
         },
         {
-          "artist": "Ashe",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
-          "id": "6795697687",
-          "rank": 6,
-          "releaseDate": "2026-08-07",
-          "title": "Stop The Wedding!",
-          "url": "https://music.apple.com/au/album/stop-the-wedding/6795697684?i=6795697687"
+          "artist": "Harry Styles",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/100x100bb.jpg",
+          "id": "1870984036",
+          "rank": 7,
+          "releaseDate": "2026-03-06",
+          "title": "American Girls",
+          "url": "https://music.apple.com/au/album/american-girls/1870984032?i=1870984036"
         },
         {
           "artist": "STELLA LEFTY",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
           "id": "1884403093",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2026-03-27",
           "title": "Boston",
           "url": "https://music.apple.com/au/album/boston/1884403092?i=1884403093"
         },
         {
+          "artist": "Ashe",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+          "id": "6795697687",
+          "rank": 9,
+          "releaseDate": "2026-08-07",
+          "title": "Stop The Wedding!",
+          "url": "https://music.apple.com/au/album/stop-the-wedding/6795697684?i=6795697687"
+        },
+        {
           "artist": "Jamie Miller",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
           "id": "6794168373",
-          "rank": 8,
+          "rank": 10,
           "releaseDate": "2026-08-07",
           "title": "Babydoll",
           "url": "https://music.apple.com/au/album/babydoll/6794168372?i=6794168373"
-        },
-        {
-          "artist": "Sam Fender & Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
-          "id": "1820918468",
-          "rank": 9,
-          "releaseDate": "2025-10-17",
-          "title": "Rein Me In",
-          "url": "https://music.apple.com/au/album/rein-me-in/1820918466?i=1820918468"
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
-          "id": "1889992115",
-          "rank": 10,
-          "releaseDate": "2026-06-12",
-          "title": "stupid song",
-          "url": "https://music.apple.com/au/album/stupid-song/1889992111?i=1889992115"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 11 Dec 2026 19:27:07 +0000",
+        "observedAt": "Sat, 12 Dec 2026 18:03:26 +0000",
         "provider": "Apple Music",
         "territory": "AU",
         "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/10/songs.json"
@@ -276,9 +201,9 @@
       "title": "Top Songs"
     }
   },
-  "contentHash": "87783db29381c50c7396d6e2da4854eb7f418a7bc74398bfb9cf54e3ad3f0610",
+  "contentHash": "5a7bb9b25b9f778485db5ead63084a1c91ea5f86a2a28086a42122ff2ce5d6fa",
   "country": "AU",
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T19:25:13Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T18:02:06Z",
   "schemaVersion": 1
 }

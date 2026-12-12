@@ -576,12 +576,23 @@
             }
           ],
           "startDate": "2026-10-31"
+        },
+        {
+          "endDate": "2026-12-18",
+          "items": [
+            {
+              "artist": "Mariah Carey",
+              "rank": 1,
+              "title": "All I Want for Christmas Is You"
+            }
+          ],
+          "startDate": "2026-12-12"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-05",
+        "observedAt": "2026-12-12",
         "provider": "Wikipedia contributors",
         "territory": "US",
         "url": "https://en.wikipedia.org/wiki/Lists_of_Billboard_number-one_singles"
@@ -589,7 +600,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "630ed1fc771ae4b99a47c930cc54e4be4c55ca7486c509596e04f00056b8a123",
+  "contentHash": "3a29457bf5c2ee0b42df11099f821023e81e68d3c579b05c429641cff2cdc314",
   "country": "us",
   "schemaVersion": 1,
   "year": 2026
