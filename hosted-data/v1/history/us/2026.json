@@ -342,12 +342,22 @@
             }
           ],
           "startDate": "2026-12-06"
+        },
+        {
+          "endDate": "2026-12-19",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Zero A.D.: The Birth of Christ"
+            }
+          ],
+          "startDate": "2026-12-13"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -600,7 +610,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "3a29457bf5c2ee0b42df11099f821023e81e68d3c579b05c429641cff2cdc314",
+  "contentHash": "65d8a07d5b618eb78817e2b4e0ca21da89b7d6d188ae999d471308434fcc93fb",
   "country": "us",
   "schemaVersion": 1,
   "year": 2026

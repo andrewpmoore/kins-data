@@ -431,12 +431,23 @@
             }
           ],
           "startDate": "2026-10-30"
+        },
+        {
+          "endDate": "2026-12-03",
+          "items": [
+            {
+              "artist": "Anuel AA and De La Rose",
+              "rank": 1,
+              "title": "Sexo Nama"
+            }
+          ],
+          "startDate": "2026-11-27"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-11-20",
+        "observedAt": "2026-11-27",
         "provider": "Wikipedia contributors",
         "territory": "ES",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Spain)"
@@ -444,7 +455,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "fc01ed7d5b67a71f442cd24345c7e2b7c9375cedc03f210b8a70886d3923cf9f",
+  "contentHash": "b16184fb29b070a944c28ffcd5693622ce372dbefe50e3af913d5bedbf60ab27",
   "country": "es",
   "schemaVersion": 1,
   "year": 2026

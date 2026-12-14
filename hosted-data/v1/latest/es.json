@@ -22,22 +22,22 @@
           "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
         },
         {
-          "artist": "KAROL G, Judeline & rusowsky",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
-          "id": "6796864754",
-          "rank": 3,
-          "releaseDate": "2026-08-05",
-          "title": "BbY WOW",
-          "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
-        },
-        {
           "artist": "mvrk & Quevedo",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
           "id": "6841396596",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2026-12-11",
           "title": "YES",
           "url": "https://music.apple.com/es/album/yes/6841396578?i=6841396596"
+        },
+        {
+          "artist": "KAROL G, Judeline & rusowsky",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+          "id": "6796864754",
+          "rank": 4,
+          "releaseDate": "2026-08-05",
+          "title": "BbY WOW",
+          "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
         },
         {
           "artist": "Quevedo & Elvis Crespo",
@@ -58,22 +58,22 @@
           "url": "https://music.apple.com/es/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154"
         },
         {
-          "artist": "Lucho RK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
-          "id": "6817338657",
-          "rank": 7,
-          "releaseDate": "2026-10-09",
-          "title": "RIGHT NOW",
-          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
-        },
-        {
           "artist": "Kristina, Quevedo & Came Beats",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/f6/ff/e0f6ff90-b0f0-7ac4-731b-a6dead6c8fa8/823375587026_Cover.jpg/100x100bb.jpg",
           "id": "6832586470",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2026-11-19",
           "title": "SOY MEJOR 2.0",
           "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
+        },
+        {
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338657",
+          "rank": 8,
+          "releaseDate": "2026-10-09",
+          "title": "RIGHT NOW",
+          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
         },
         {
           "artist": "Myke Towers",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 13 Dec 2026 17:34:06 +0000",
+        "observedAt": "Mon, 14 Dec 2026 19:02:38 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-01T20:56:55Z",
+        "observedAt": "2026-12-14T19:02:04Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "26ed70897d7795ad7af1069ccd543d597d122e7b540d3c8fcb4ca629ac48d82a",
+  "contentHash": "d550b884e3d26ddbe25f4e6d26e97ca48ee137ffb02a05e7d5d78806530eacae",
   "country": "ES",
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T17:31:22Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T19:02:04Z",
   "schemaVersion": 1
 }

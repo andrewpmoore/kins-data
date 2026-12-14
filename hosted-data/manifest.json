@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-13T17:31:22Z",
-  "latestDate": "2026-12-13",
+  "generatedAt": "2026-12-14T19:02:04Z",
+  "latestDate": "2026-12-14",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -140,13 +140,13 @@
       "status": "error"
     },
     {
+      "detail": "Unable to fetch https://gfds.de/die-beliebtesten-vornamen-2025/: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://gfds.de/die-beliebtesten-vornamen-2025/']' timed out after 130 seconds; Unable to fetch https://gfds.de/die-beliebtesten-vornamen-2024/: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://gfds.de/die-beliebtesten-vornamen-2024/']' timed out after 130 seconds",
       "source": "governmentNames/DE",
-      "status": "ok"
+      "status": "error"
     },
     {
-      "detail": "Unable to fetch https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados']' returned non-zero exit status 60.",
       "source": "governmentNames/ES",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "governmentNames/IT",
@@ -159,7 +159,7 @@
     },
     {
       "detail": "latest published annual chart retained until its official replacement",
-      "source": "namesFallback/ES",
+      "source": "namesFallback/DE",
       "status": "carried"
     },
     {

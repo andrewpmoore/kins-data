@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-13T17:31:22Z",
+        "observedAt": "2026-12-14T19:02:04Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -203,22 +203,22 @@
           "url": "https://music.apple.com/gb/album/one-more-sleep/731437243?i=731437256"
         },
         {
-          "artist": "Ariana Grande",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
-          "id": "1444319982",
-          "rank": 8,
-          "releaseDate": "2013-12-13",
-          "title": "Santa Tell Me",
-          "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
-        },
-        {
           "artist": "Jamie Miller",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
           "id": "6794168373",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-08-07",
           "title": "Babydoll",
           "url": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373"
+        },
+        {
+          "artist": "Ariana Grande",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
+          "id": "1444319982",
+          "rank": 9,
+          "releaseDate": "2013-12-13",
+          "title": "Santa Tell Me",
+          "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
           "artist": "Michael Bublé",
@@ -233,7 +233,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 13 Dec 2026 17:31:50 +0000",
+        "observedAt": "Mon, 14 Dec 2026 19:02:05 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-13T17:31:22Z",
+        "observedAt": "2026-12-14T19:02:04Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "d72bb6e89e26f9b77bc0bb8a0e1a348b4649332d8febe4a733db7b7a31a914fa",
+  "contentHash": "0c291fd6ce43dc3f9d207c80266b49a78876292084b7a41b4665e74dc4729ff9",
   "country": "GB",
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T17:31:22Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T19:02:04Z",
   "schemaVersion": 1
 }

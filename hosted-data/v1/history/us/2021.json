@@ -347,7 +347,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -655,7 +655,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "81fb4de5fb27b117ab4685e05984e35d5d913d3680e16870d61357c8a9d9fe7f",
+  "contentHash": "ceaec108c61e8621de97e9eb753fb42ddada32692720d6a8dc932636b4553d99",
   "country": "us",
   "schemaVersion": 1,
   "year": 2021

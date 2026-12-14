@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "publishers-weekly-adult-2026-12-07",
+      "id": "publishers-weekly-adult-2026-12-14",
       "items": [
         {
           "creator": "Andy Weir",
@@ -70,7 +70,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "Circana BookScan Top 10 Overall",
-        "observedAt": "2026-12-07",
+        "observedAt": "2026-12-14",
         "provider": "Publishers Weekly / Circana BookScan",
         "territory": "US",
         "url": "https://www.publishersweekly.com/pw/nielsen/top100.html"
@@ -79,7 +79,7 @@
     },
     "childrensBooks": {
       "audience": "children",
-      "id": "publishers-weekly-children-2026-12-07",
+      "id": "publishers-weekly-children-2026-12-14",
       "items": [
         {
           "creator": "Dav Pilkey, Dav Pilkey",
@@ -148,7 +148,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "Circana BookScan Children's Frontlist Fiction",
-        "observedAt": "2026-12-07",
+        "observedAt": "2026-12-14",
         "provider": "Publishers Weekly / Circana BookScan",
         "territory": "US",
         "url": "https://www.publishersweekly.com/pw/nielsen/kidsfiction.html"
@@ -161,9 +161,9 @@
         {
           "rank": 1,
           "title": "Zero A.D.: The Birth of Christ",
-          "totalGross": "$14,024,467",
+          "totalGross": "$14,436,128",
           "url": "https://www.the-numbers.com/movie/Zero-A-D-The-Birth-of-Christ-(2026)",
-          "weekendGross": "$14,024,467"
+          "weekendGross": "$14,436,128"
         },
         {
           "rank": 2,
@@ -224,9 +224,9 @@
         {
           "rank": 10,
           "title": "George Michael: The Faith Tour",
-          "totalGross": "$2,139,010",
+          "totalGross": "$2,260,413",
           "url": "https://www.the-numbers.com/movie/George-Michael-The-Faith-Tour-(2026-United-Kingdom)",
-          "weekendGross": "$2,139,010"
+          "weekendGross": "$2,260,413"
         }
       ],
       "reportPeriod": "2026-12-11/2026-12-13",
@@ -299,19 +299,10 @@
           "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
         },
         {
-          "artist": "Don Toliver",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          "id": "6842594052",
-          "rank": 7,
-          "releaseDate": "2026-12-03",
-          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
-        },
-        {
           "artist": "Gene Autry",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg",
           "id": "200299291",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "1949-09-01",
           "title": "Rudolph the Red-Nosed Reindeer",
           "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
@@ -320,25 +311,34 @@
           "artist": "Dean Martin",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg",
           "id": "1440830243",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1959-11-16",
           "title": "Let It Snow! Let It Snow! Let It Snow!",
           "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
         },
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
+          "artist": "Don Toliver",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+          "id": "6842594052",
+          "rank": 9,
+          "releaseDate": "2026-12-03",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+        },
+        {
+          "artist": "Andy Williams",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
+          "id": "171434594",
           "rank": 10,
-          "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+          "releaseDate": "1963-10-14",
+          "title": "It's the Most Wonderful Time of the Year",
+          "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 13 Dec 2026 17:32:18 +0000",
+        "observedAt": "Mon, 14 Dec 2026 19:02:06 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -472,7 +472,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-13T17:31:22Z",
+        "observedAt": "2026-12-14T19:02:04Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -481,9 +481,9 @@
       "year": 2025
     }
   },
-  "contentHash": "6542ec989071770a2ae72c0e892994d9a1746f0e8c8798222e852892376542e6",
+  "contentHash": "2caf74e26cf28b2b3386612fc3e470b6e9a1e844d121b41ef7939461abf108ee",
   "country": "US",
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T17:31:22Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T19:02:04Z",
   "schemaVersion": 1
 }

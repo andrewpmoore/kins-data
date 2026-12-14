@@ -1,104 +1,104 @@
 {
   "charts": {
     "movies": {
-      "id": "cinetel-national-week-2026-12-06",
+      "id": "cinetel-national-week-2026-12-13",
       "items": [
         {
-          "admissions": 192542,
-          "countryOfOrigin": "ITA",
-          "distributor": "MEDUSA FILM",
-          "rank": 1,
-          "releaseDate": "2026-11-26",
-          "title": "LA NOTTE DELLE FRAGOLE",
-          "weekendGrossEUR": 1399436.73
-        },
-        {
-          "admissions": 145517,
-          "countryOfOrigin": "USA",
-          "distributor": "NOTORIOUS PICTURES",
-          "rank": 2,
-          "releaseDate": "2026-11-19",
-          "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-          "weekendGrossEUR": 1202754.37
-        },
-        {
-          "admissions": 144769,
+          "admissions": 192794,
           "countryOfOrigin": "COP",
           "distributor": "01 DISTRIBUTION",
-          "rank": 3,
+          "rank": 1,
           "releaseDate": "2026-12-03",
           "title": "SUCCEDERA' QUESTA NOTTE",
-          "weekendGrossEUR": 1067219.51
+          "weekendGrossEUR": 1430584.21
         },
         {
-          "admissions": 103872,
-          "countryOfOrigin": "USA",
-          "distributor": "EAGLE PICTURES",
-          "rank": 4,
-          "releaseDate": "2026-11-12",
-          "title": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
-          "weekendGrossEUR": 801824.07
+          "admissions": 168655,
+          "countryOfOrigin": "ITA",
+          "distributor": "MEDUSA FILM",
+          "rank": 2,
+          "releaseDate": "2026-11-26",
+          "title": "LA NOTTE DELLE FRAGOLE",
+          "weekendGrossEUR": 1249705.51
         },
         {
-          "admissions": 102506,
+          "admissions": 115083,
           "countryOfOrigin": "USA",
           "distributor": "WALT DISNEY S.M.P. ITALIA",
-          "rank": 5,
+          "rank": 3,
           "releaseDate": "2026-11-26",
           "title": "HEXE: IL REGNO DELLE STREGHE",
-          "weekendGrossEUR": 760450.32
+          "weekendGrossEUR": 866344.6
         },
         {
-          "admissions": 115985,
-          "countryOfOrigin": "ITA",
+          "admissions": 99042,
+          "countryOfOrigin": "USA",
           "distributor": "NOTORIOUS PICTURES",
-          "rank": 6,
-          "releaseDate": "2026-11-05",
-          "title": "SE DOMANI NON TORNO",
-          "weekendGrossEUR": 658320.61
+          "rank": 4,
+          "releaseDate": "2026-11-19",
+          "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+          "weekendGrossEUR": 845492.19
         },
         {
-          "admissions": 82593,
+          "admissions": 101401,
           "countryOfOrigin": "USA",
           "distributor": "EAGLE PICTURES",
-          "rank": 7,
+          "rank": 5,
+          "releaseDate": "2026-11-12",
+          "title": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+          "weekendGrossEUR": 801689.89
+        },
+        {
+          "admissions": 68028,
+          "countryOfOrigin": "USA",
+          "distributor": "EAGLE PICTURES",
+          "rank": 6,
           "releaseDate": "2026-11-26",
           "title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)",
-          "weekendGrossEUR": 639314.85
+          "weekendGrossEUR": 542371.63
         },
         {
-          "admissions": 40209,
+          "admissions": 75106,
+          "countryOfOrigin": "ITA",
+          "distributor": "NOTORIOUS PICTURES",
+          "rank": 7,
+          "releaseDate": "2026-11-05",
+          "title": "SE DOMANI NON TORNO",
+          "weekendGrossEUR": 427736.07
+        },
+        {
+          "admissions": 30481,
+          "countryOfOrigin": "USA",
+          "distributor": "PLAION PICTURES",
+          "rank": 8,
+          "releaseDate": "2026-12-07",
+          "title": "ROCKY 4K - 50° ANNIVERSARIO",
+          "weekendGrossEUR": 273237.74
+        },
+        {
+          "admissions": 32919,
+          "countryOfOrigin": "JPN",
+          "distributor": "ADLER ENTERTAINMENT",
+          "rank": 9,
+          "releaseDate": "2026-12-10",
+          "title": "EXIT 8",
+          "weekendGrossEUR": 262535.07
+        },
+        {
+          "admissions": 26763,
           "countryOfOrigin": "USA",
           "distributor": "EAGLE PICTURES",
-          "rank": 8,
+          "rank": 10,
           "releaseDate": "2026-12-03",
           "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-          "weekendGrossEUR": 358585.4
-        },
-        {
-          "admissions": 40246,
-          "countryOfOrigin": "USA",
-          "distributor": "UNIVERSAL",
-          "rank": 9,
-          "releaseDate": "2026-12-03",
-          "title": "SHREK – 25TH ANNIVERSARY",
-          "weekendGrossEUR": 320997.89
-        },
-        {
-          "admissions": 32535,
-          "countryOfOrigin": "USA",
-          "distributor": "BE WATER FILM",
-          "rank": 10,
-          "releaseDate": "2026-12-02",
-          "title": "BUDDY",
-          "weekendGrossEUR": 261541.91
+          "weekendGrossEUR": 236634.49
         }
       ],
-      "reportPeriod": "2026-11-30/2026-12-06",
+      "reportPeriod": "2026-12-07/2026-12-13",
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "national weekly theatrical gross in euros",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Cinetel",
         "territory": "IT",
         "url": "https://tamburino.cinetel.it/pages/boxoffice.php?edperiodo=c2NvcnNhc2V0dGltYW5hbGU%3D"
@@ -136,31 +136,31 @@
           "url": "https://music.apple.com/it/album/800-cv/6835544984?i=6835545164"
         },
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 4,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
           "id": "6835545167",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "2026-11-20",
           "title": "Non guardarmi così",
           "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
         },
         {
-          "artist": "Wham!",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
-          "id": "202117984",
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
+          "id": "6813811430",
+          "rank": 5,
+          "releaseDate": "2026-09-20",
+          "title": "Lontano",
+          "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
           "rank": 6,
-          "releaseDate": "1984-12-01",
-          "title": "Last Christmas (Single Version)",
-          "url": "https://music.apple.com/it/album/last-christmas-single-version/202117886?i=202117984"
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Night Skinny, Artie 5ive, Guè & Jake La Furia",
@@ -172,37 +172,37 @@
           "url": "https://music.apple.com/it/album/silk-road/6843130214?i=6843130445"
         },
         {
-          "artist": "Night Skinny, Tony Boy, Artie 5ive & Kid Yugi",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
-          "id": "6843130462",
-          "rank": 8,
-          "releaseDate": "2026-12-11",
-          "title": "GENITORI",
-          "url": "https://music.apple.com/it/album/genitori/6843130214?i=6843130462"
-        },
-        {
           "artist": "Night Skinny, Achille Lauro, Tony Boy, Simba La Rue & F.T. Kings",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
           "id": "6843130659",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-12-11",
           "title": "BENNY BLANCO",
           "url": "https://music.apple.com/it/album/benny-blanco/6843130214?i=6843130659"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
-          "id": "6813811430",
+          "artist": "Night Skinny, Tony Boy, Artie 5ive & Kid Yugi",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
+          "id": "6843130462",
+          "rank": 9,
+          "releaseDate": "2026-12-11",
+          "title": "GENITORI",
+          "url": "https://music.apple.com/it/album/genitori/6843130214?i=6843130462"
+        },
+        {
+          "artist": "Night Skinny & Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
+          "id": "6843130458",
           "rank": 10,
-          "releaseDate": "2026-09-20",
-          "title": "Lontano",
-          "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
+          "releaseDate": "2026-12-11",
+          "title": "RIONE",
+          "url": "https://music.apple.com/it/album/rione/6843130214?i=6843130458"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 13 Dec 2026 17:34:07 +0000",
+        "observedAt": "Mon, 14 Dec 2026 19:02:38 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-13T17:31:22Z",
+        "observedAt": "2026-12-14T19:02:04Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "ee2ed682a0135cfec86472a98246f7b038958acbe5334f162611961f6cf53605",
+  "contentHash": "4afd4b12342b3487fdb87e28835c749850ef62953763b3deac0a30e6bbd52f8e",
   "country": "IT",
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T17:31:22Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T19:02:04Z",
   "schemaVersion": 1
 }
