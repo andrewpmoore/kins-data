@@ -207,7 +207,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -438,7 +438,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "90c77e5990a1c6f6235c7d8b847cc060de725d6b3bfbb4771b7a90c1cf274181",
+  "contentHash": "112f8c3170675aa45aa6d9ce530c060e69715f2d47a0d6279d2127ca9cb50c00",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1954

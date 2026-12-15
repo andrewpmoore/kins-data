@@ -237,7 +237,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -842,7 +842,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "02335b4c9bb86186d26bbdd6e616926ebb547ff9993ad53d374e6b83a390fd8c",
+  "contentHash": "acb9f32b4a1a211225a509f07b51b7f938124c8a083a01ee02026e69abe39044",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1958

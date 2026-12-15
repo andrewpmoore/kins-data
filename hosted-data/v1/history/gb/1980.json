@@ -217,7 +217,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -558,7 +558,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "61a104a9640478b48033f88f18e7f9bda581fcfa9943dfa2ff038579ed2fb6e6",
+  "contentHash": "fd8c6e6a5f727e721e40009f91af9086f75b89ebbeb65125f485f83dfe370591",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1980

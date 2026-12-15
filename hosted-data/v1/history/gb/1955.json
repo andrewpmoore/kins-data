@@ -297,7 +297,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -517,7 +517,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "6540c6b9044246616c0e46c76c868608ddce216394228fbd38e751fc6a33f79c",
+  "contentHash": "b7200a75a916ef9ef3c575de4dd8410f51ef35eb283abde5e7666a851403f093",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1955

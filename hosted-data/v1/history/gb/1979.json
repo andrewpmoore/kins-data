@@ -227,7 +227,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -854,7 +854,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "6f6081f0a5bb63f7e7954dcde2e84b291fe656b242d12f94987f7f0bfe105123",
+  "contentHash": "e0f49a974be09d30054082b909a2c3ebdd904b17819057b2c5997756d67afaa9",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1979

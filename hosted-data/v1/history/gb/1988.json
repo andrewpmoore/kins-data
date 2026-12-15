@@ -87,7 +87,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -351,7 +351,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "0a4f4918c818dfb66f18b517e4a95748ac8b37769eaae1f734936f3674fc9409",
+  "contentHash": "da86ad0fcc351dd37f4e28ba42efe1ad933118b619eb3070b8d6becca9e5d1c2",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1988

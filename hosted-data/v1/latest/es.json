@@ -67,22 +67,22 @@
           "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
         },
         {
-          "artist": "Lucho RK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
-          "id": "6817338657",
-          "rank": 8,
-          "releaseDate": "2026-10-09",
-          "title": "RIGHT NOW",
-          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
-        },
-        {
           "artist": "Myke Towers",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/01/e0/5e01e0f6-91a6-d923-2495-855a4610485f/1200220330331.jpg/100x100bb.jpg",
           "id": "6823686094",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-10-21",
           "title": "Te Imagino",
           "url": "https://music.apple.com/es/album/te-imagino/6823686091?i=6823686094"
+        },
+        {
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338657",
+          "rank": 9,
+          "releaseDate": "2026-10-09",
+          "title": "RIGHT NOW",
+          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
         },
         {
           "artist": "Anuel AA",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 14 Dec 2026 19:02:38 +0000",
+        "observedAt": "Tue, 15 Dec 2026 22:58:51 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-14T19:02:04Z",
+        "observedAt": "2026-12-15T22:58:06Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "d550b884e3d26ddbe25f4e6d26e97ca48ee137ffb02a05e7d5d78806530eacae",
+  "contentHash": "8f218504efa0673623e0ec197857df2d2b4521b0145adb59aa1479c49a3836f0",
   "country": "ES",
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T19:02:04Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T22:58:06Z",
   "schemaVersion": 1
 }

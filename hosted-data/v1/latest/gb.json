@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-14T19:02:04Z",
+        "observedAt": "2026-12-15T22:58:06Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -221,19 +221,19 @@
           "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
-          "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
           "rank": 10,
-          "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/gb/album/driving-home-for-christmas/1309541739?i=1309544023"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 14 Dec 2026 19:02:05 +0000",
+        "observedAt": "Tue, 15 Dec 2026 22:58:07 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-14T19:02:04Z",
+        "observedAt": "2026-12-15T22:58:06Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "0c291fd6ce43dc3f9d207c80266b49a78876292084b7a41b4665e74dc4729ff9",
+  "contentHash": "0b491d88255cac254c9e3991e94dbccdc483d2af51c377dd4d7116504a25c991",
   "country": "GB",
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T19:02:04Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T22:58:06Z",
   "schemaVersion": 1
 }

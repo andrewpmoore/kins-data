@@ -17,7 +17,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -523,7 +523,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "2c0006c6d39641f612458fcdb8e34dc435a3b56dfcb0dd0fbe169f534d2a3aa2",
+  "contentHash": "336762d5799500afe0e49589d940680946ac6a8595f2e810b90d439d7b0af0a1",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1996

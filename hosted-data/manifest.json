@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-14T19:02:04Z",
-  "latestDate": "2026-12-14",
+  "generatedAt": "2026-12-15T22:58:06Z",
+  "latestDate": "2026-12-15",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -140,9 +140,8 @@
       "status": "error"
     },
     {
-      "detail": "Unable to fetch https://gfds.de/die-beliebtesten-vornamen-2025/: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://gfds.de/die-beliebtesten-vornamen-2025/']' timed out after 130 seconds; Unable to fetch https://gfds.de/die-beliebtesten-vornamen-2024/: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://gfds.de/die-beliebtesten-vornamen-2024/']' timed out after 130 seconds",
       "source": "governmentNames/DE",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "governmentNames/ES",
@@ -155,11 +154,6 @@
     {
       "detail": "latest published annual chart retained until its official replacement",
       "source": "namesFallback/NZ",
-      "status": "carried"
-    },
-    {
-      "detail": "latest published annual chart retained until its official replacement",
-      "source": "namesFallback/DE",
       "status": "carried"
     },
     {

@@ -327,7 +327,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-06",
+        "observedAt": "2026-12-13",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -335,7 +335,7 @@
       "title": "Historical number-one box office film"
     }
   },
-  "contentHash": "df3b7d8f4b89da2c34c82523b9b120b7fe82b14cfe738af1a98b3f58ec391d3f",
+  "contentHash": "885f718ac5ac581aa37f9f2b250835b8d14607b0801f93d1330b7e021687a2f8",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1950
