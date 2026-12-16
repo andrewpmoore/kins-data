@@ -4,22 +4,22 @@
       "id": "apple-music-most-played",
       "items": [
         {
-          "artist": "mvrk & Quevedo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
-          "id": "6841396592",
-          "rank": 1,
-          "releaseDate": "2026-12-11",
-          "title": "Otro Hotel",
-          "url": "https://music.apple.com/es/album/otro-hotel/6841396578?i=6841396592"
-        },
-        {
           "artist": "Lucho RK",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
           "id": "6817338561",
-          "rank": 2,
+          "rank": 1,
           "releaseDate": "2026-10-09",
           "title": "RETRICA",
           "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
+        },
+        {
+          "artist": "mvrk & Quevedo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
+          "id": "6841396592",
+          "rank": 2,
+          "releaseDate": "2026-12-11",
+          "title": "Otro Hotel",
+          "url": "https://music.apple.com/es/album/otro-hotel/6841396578?i=6841396592"
         },
         {
           "artist": "mvrk & Quevedo",
@@ -40,22 +40,22 @@
           "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "Quevedo & Elvis Crespo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/e5/bf/56e5bfea-2071-1224-1c62-f6119195a949/8718521173821.jpg/100x100bb.jpg",
-          "id": "1894272112",
-          "rank": 5,
-          "releaseDate": "2026-04-23",
-          "title": "LA GRACIOSA",
-          "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
-        },
-        {
           "artist": "Anuel AA",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
           "id": "6839341154",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-11-26",
           "title": "Sexo Nama (feat. De La Rose)",
           "url": "https://music.apple.com/es/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154"
+        },
+        {
+          "artist": "Quevedo & Elvis Crespo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/e5/bf/56e5bfea-2071-1224-1c62-f6119195a949/8718521173821.jpg/100x100bb.jpg",
+          "id": "1894272112",
+          "rank": 6,
+          "releaseDate": "2026-04-23",
+          "title": "LA GRACIOSA",
+          "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
         },
         {
           "artist": "Kristina, Quevedo & Came Beats",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 15 Dec 2026 22:58:51 +0000",
+        "observedAt": "Wed, 16 Dec 2026 14:18:17 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-15T22:58:06Z",
+        "observedAt": "2026-12-16T14:16:24Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "8f218504efa0673623e0ec197857df2d2b4521b0145adb59aa1479c49a3836f0",
+  "contentHash": "2052572801f68a2507f5d0a1090f39c858f5db24963dbc5b00ff68d93dfc599f",
   "country": "ES",
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T22:58:06Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T14:16:24Z",
   "schemaVersion": 1
 }

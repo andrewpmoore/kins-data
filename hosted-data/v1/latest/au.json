@@ -103,10 +103,18 @@
           "weeksOnRelease": "6"
         },
         {
-          "distributor": "Walt Disney Pictures",
+          "distributor": "Roadshow Entertainment",
           "rank": 4,
+          "title": "Wicker",
+          "url": "https://www.boxofficemojo.com/release/rl1281523969/?ref_=bo_we_table_4",
+          "weekendGross": "$53,274",
+          "weeksOnRelease": "6"
+        },
+        {
+          "distributor": "Walt Disney Pictures",
+          "rank": 5,
           "title": "Toy Story 5",
-          "url": "https://www.boxofficemojo.com/release/rl683114497/?ref_=bo_we_table_4",
+          "url": "https://www.boxofficemojo.com/release/rl683114497/?ref_=bo_we_table_5",
           "weekendGross": "$5,943",
           "weeksOnRelease": "26"
         }
@@ -181,46 +189,46 @@
           "url": "https://music.apple.com/au/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Jamie Miller",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
-          "id": "6794168373",
-          "rank": 7,
-          "releaseDate": "2026-08-07",
-          "title": "Babydoll",
-          "url": "https://music.apple.com/au/album/babydoll/6794168372?i=6794168373"
-        },
-        {
           "artist": "STELLA LEFTY",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
           "id": "1884403093",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2026-03-27",
           "title": "Boston",
           "url": "https://music.apple.com/au/album/boston/1884403092?i=1884403093"
         },
         {
-          "artist": "Olivia Rodrigo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
-          "id": "1889992115",
-          "rank": 9,
-          "releaseDate": "2026-06-12",
-          "title": "stupid song",
-          "url": "https://music.apple.com/au/album/stupid-song/1889992111?i=1889992115"
+          "artist": "Jamie Miller",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+          "id": "6794168373",
+          "rank": 8,
+          "releaseDate": "2026-08-07",
+          "title": "Babydoll",
+          "url": "https://music.apple.com/au/album/babydoll/6794168372?i=6794168373"
         },
         {
           "artist": "Sam Fender & Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
           "id": "1820918468",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2025-10-17",
           "title": "Rein Me In",
           "url": "https://music.apple.com/au/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 10,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/au/album/jingle-bell-rock/1358462130?i=1358462132"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 15 Dec 2026 22:58:35 +0000",
+        "observedAt": "Wed, 16 Dec 2026 14:18:10 +0000",
         "provider": "Apple Music",
         "territory": "AU",
         "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/10/songs.json"
@@ -228,9 +236,9 @@
       "title": "Top Songs"
     }
   },
-  "contentHash": "b207793ff1321165d54155cf15c88c097cb86abeb37b24c6e04576a452002524",
+  "contentHash": "d31b1fbfb78e72a00a8e832642922e85fe16a98f28d3dc3c1467fc92c5db905c",
   "country": "AU",
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T22:58:06Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T14:16:24Z",
   "schemaVersion": 1
 }

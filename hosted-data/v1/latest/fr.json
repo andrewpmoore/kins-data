@@ -22,13 +22,13 @@
           "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
         },
         {
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477273",
+          "artist": "Bouss",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
+          "id": "6841193829",
           "rank": 3,
-          "releaseDate": "2026-11-20",
-          "title": "Flower In A Hurricane",
-          "url": "https://music.apple.com/fr/album/flower-in-a-hurricane/6812476961?i=6812477273"
+          "releaseDate": "2026-10-16",
+          "title": "Naomi Campbell",
+          "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
         },
         {
           "artist": "Tiakola & Jorja Smith",
@@ -40,13 +40,13 @@
           "url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256"
         },
         {
-          "artist": "Bouss",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
-          "id": "6841193829",
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
           "rank": 5,
-          "releaseDate": "2026-10-16",
-          "title": "Naomi Campbell",
-          "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/fr/album/flower-in-a-hurricane/6812476961?i=6812477273"
         },
         {
           "artist": "Mous-K & Lagui",
@@ -76,13 +76,13 @@
           "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6803864930",
+          "artist": "Bouss",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
+          "id": "6841193536",
           "rank": 9,
-          "releaseDate": "2026-09-04",
-          "title": "12",
-          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
+          "releaseDate": "2026-10-16",
+          "title": "Maniac",
+          "url": "https://music.apple.com/fr/album/maniac/6841193527?i=6841193536"
         },
         {
           "artist": "Vacra & La Rvfleuze",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 15 Dec 2026 22:58:50 +0000",
+        "observedAt": "Wed, 16 Dec 2026 14:18:15 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-15T22:58:06Z",
+        "observedAt": "2026-12-16T14:16:24Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "4d1164d6a34d04dbaa4eea05dfba2c5f6d72263226a18ead0f29f54cbef868ee",
+  "contentHash": "552743b09523117055e851ceb65ef37ea885801eb7d0c285435ca3812977ad03",
   "country": "FR",
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T22:58:06Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T14:16:24Z",
   "schemaVersion": 1
 }

@@ -154,37 +154,28 @@
           "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
         },
         {
-          "artist": "Night Skinny, Achille Lauro, Tony Boy, Simba La Rue & F.T. Kings",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
-          "id": "6843130659",
-          "rank": 6,
-          "releaseDate": "2026-12-11",
-          "title": "BENNY BLANCO",
-          "url": "https://music.apple.com/it/album/benny-blanco/6843130214?i=6843130659"
-        },
-        {
           "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
           "id": "6835545002",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2026-11-20",
           "title": "Purosangue",
           "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
         },
         {
-          "artist": "Night Skinny & Geolier",
+          "artist": "Night Skinny, Achille Lauro, Tony Boy, Simba La Rue & F.T. Kings",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
-          "id": "6843130458",
-          "rank": 8,
+          "id": "6843130659",
+          "rank": 7,
           "releaseDate": "2026-12-11",
-          "title": "RIONE",
-          "url": "https://music.apple.com/it/album/rione/6843130214?i=6843130458"
+          "title": "BENNY BLANCO",
+          "url": "https://music.apple.com/it/album/benny-blanco/6843130214?i=6843130659"
         },
         {
           "artist": "Mariah Carey",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
           "id": "585972803",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1994-10-28",
           "title": "All I Want for Christmas Is You",
           "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
@@ -193,16 +184,25 @@
           "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
           "id": "6835545172",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2026-11-20",
           "title": "Account",
           "url": "https://music.apple.com/it/album/account/6835544984?i=6835545172"
+        },
+        {
+          "artist": "Night Skinny & Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
+          "id": "6843130458",
+          "rank": 10,
+          "releaseDate": "2026-12-11",
+          "title": "RIONE",
+          "url": "https://music.apple.com/it/album/rione/6843130214?i=6843130458"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 15 Dec 2026 22:58:51 +0000",
+        "observedAt": "Wed, 16 Dec 2026 14:18:44 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-15T22:58:06Z",
+        "observedAt": "2026-12-16T14:16:24Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "00debb7086a0cd5365d055f842fbcb34712a9d87978849ec373a6a1c4e27533b",
+  "contentHash": "6a4d211b3980bc5c41ed0f79bdb671ebfae7c9bee1c8afeb3ee1470257169d19",
   "country": "IT",
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T22:58:06Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T14:16:24Z",
   "schemaVersion": 1
 }

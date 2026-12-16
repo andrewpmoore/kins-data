@@ -290,22 +290,22 @@
           "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
         },
         {
-          "artist": "Gene Autry",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg",
-          "id": "200299291",
-          "rank": 6,
-          "releaseDate": "1949-09-01",
-          "title": "Rudolph the Red-Nosed Reindeer",
-          "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
-        },
-        {
           "artist": "Don Toliver",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
           "id": "6842594052",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2026-12-03",
           "title": "VOGUE (feat. Tame Impala & FKA twigs)",
           "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+        },
+        {
+          "artist": "Gene Autry",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg",
+          "id": "200299291",
+          "rank": 7,
+          "releaseDate": "1949-09-01",
+          "title": "Rudolph the Red-Nosed Reindeer",
+          "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
         },
         {
           "artist": "Nat \"King\" Cole",
@@ -317,28 +317,28 @@
           "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062"
         },
         {
-          "artist": "Dean Martin",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg",
-          "id": "1440830243",
-          "rank": 9,
-          "releaseDate": "1959-11-16",
-          "title": "Let It Snow! Let It Snow! Let It Snow!",
-          "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
-        },
-        {
           "artist": "Ella Langley",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
           "id": "1844932150",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2025-10-17",
           "title": "Choosin' Texas",
           "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 10,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 15 Dec 2026 22:58:33 +0000",
+        "observedAt": "Wed, 16 Dec 2026 14:16:51 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -472,7 +472,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-15T22:58:06Z",
+        "observedAt": "2026-12-16T14:16:24Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -481,9 +481,9 @@
       "year": 2025
     }
   },
-  "contentHash": "de9e7fac358c8dbec4a15d447bc605ff45f1bdb2c9c38889218f86f419f33637",
+  "contentHash": "178629744ddc3fe1dacac7e335f7e5607b0626ad3bb7f6bcf00dbe7d33e754f9",
   "country": "US",
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T22:58:06Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T14:16:24Z",
   "schemaVersion": 1
 }
