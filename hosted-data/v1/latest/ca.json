@@ -67,19 +67,10 @@
           "url": "https://music.apple.com/ca/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
         },
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
-          "rank": 8,
-          "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/ca/album/choosin-texas/1844932149?i=1844932150"
-        },
-        {
           "artist": "Andy Williams",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
           "id": "171434594",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1963-10-14",
           "title": "It's the Most Wonderful Time of the Year",
           "url": "https://music.apple.com/ca/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
@@ -88,16 +79,25 @@
           "artist": "The Ronettes",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
           "id": "336037282",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "1963-11-22",
           "title": "Sleigh Ride",
           "url": "https://music.apple.com/ca/album/sleigh-ride/336036941?i=336037282"
+        },
+        {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 10,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/ca/album/choosin-texas/1844932149?i=1844932150"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 16 Dec 2026 14:16:52 +0000",
+        "observedAt": "Thu, 17 Dec 2026 09:43:11 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-16T14:16:24Z",
+        "observedAt": "2026-12-17T09:43:10Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "87b97302b86d083f53d9aa179e3d5dd37bb68a75b6b2ab8cd5aad595018eff7b",
+  "contentHash": "dea0d607fea352269b21ef4479b7c921e16d792684083fc5f3f21dec9387adb5",
   "country": "CA",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:16:24Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:43:10Z",
   "schemaVersion": 1
 }

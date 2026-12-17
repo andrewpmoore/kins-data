@@ -22,22 +22,22 @@
           "url": "https://music.apple.com/es/album/otro-hotel/6841396578?i=6841396592"
         },
         {
-          "artist": "mvrk & Quevedo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
-          "id": "6841396596",
-          "rank": 3,
-          "releaseDate": "2026-12-11",
-          "title": "YES",
-          "url": "https://music.apple.com/es/album/yes/6841396578?i=6841396596"
-        },
-        {
           "artist": "KAROL G, Judeline & rusowsky",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
           "id": "6796864754",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2026-08-05",
           "title": "BbY WOW",
           "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
+        },
+        {
+          "artist": "mvrk & Quevedo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
+          "id": "6841396596",
+          "rank": 4,
+          "releaseDate": "2026-12-11",
+          "title": "YES",
+          "url": "https://music.apple.com/es/album/yes/6841396578?i=6841396596"
         },
         {
           "artist": "Anuel AA",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 16 Dec 2026 14:18:17 +0000",
+        "observedAt": "Thu, 17 Dec 2026 09:43:13 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-16T14:16:24Z",
+        "observedAt": "2026-12-17T09:43:10Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "2052572801f68a2507f5d0a1090f39c858f5db24963dbc5b00ff68d93dfc599f",
+  "contentHash": "2bbf3b0f7a76cda7e9cb710a2a55213a34fba05e6a9b40caeaa31458d662ab81",
   "country": "ES",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:16:24Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:43:10Z",
   "schemaVersion": 1
 }

@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-16T14:16:24Z",
+        "observedAt": "2026-12-17T09:43:10Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -194,22 +194,22 @@
           "url": "https://music.apple.com/gb/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "Jamie Miller",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
-          "id": "6794168373",
-          "rank": 7,
-          "releaseDate": "2026-08-07",
-          "title": "Babydoll",
-          "url": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373"
-        },
-        {
           "artist": "Leona Lewis",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/db/50/59/db5059dd-0c32-3894-de46-50b2707217ba/dj.arsktdnn.jpg/100x100bb.jpg",
           "id": "731437256",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2013-11-29",
           "title": "One More Sleep",
           "url": "https://music.apple.com/gb/album/one-more-sleep/731437243?i=731437256"
+        },
+        {
+          "artist": "Jamie Miller",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+          "id": "6794168373",
+          "rank": 8,
+          "releaseDate": "2026-08-07",
+          "title": "Babydoll",
+          "url": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373"
         },
         {
           "artist": "Ariana Grande",
@@ -221,19 +221,19 @@
           "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
-          "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
           "rank": 10,
-          "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/gb/album/driving-home-for-christmas/1309541739?i=1309544023"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 16 Dec 2026 14:16:25 +0000",
+        "observedAt": "Thu, 17 Dec 2026 09:43:10 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-16T14:16:24Z",
+        "observedAt": "2026-12-17T09:43:10Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "e9831cb6a030f06cd4738abbd34fd0ccfec83a7d251d8b4f7ac8955dd96d44fa",
+  "contentHash": "de649d3bb9d29acdb8256a992c5b6ab4922eccc24c3c9e421e145fcb1f0f0f5e",
   "country": "GB",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:16:24Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:43:10Z",
   "schemaVersion": 1
 }

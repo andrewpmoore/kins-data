@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/ie/album/last-christmas-single-version/202117886?i=202117984"
         },
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 2,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "The Pogues",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/100x100bb.jpg",
           "id": "52576042",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "1987-11-23",
           "title": "Fairytale of New York (feat. Kirsty MacColl)",
           "url": "https://music.apple.com/ie/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 3,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Shakin' Stevens",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 16 Dec 2026 14:18:10 +0000",
+        "observedAt": "Thu, 17 Dec 2026 09:43:12 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-16T14:16:24Z",
+        "observedAt": "2026-12-17T09:43:10Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "4e4a50decaaa9c15015b69d56f8cce0ec0342058582d3ef6c361ea5684c94db2",
+  "contentHash": "415c18d281523415ea7054486f80b2b9d0ff75dae419a0af068833bfc15a8f7d",
   "country": "IE",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:16:24Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:43:10Z",
   "schemaVersion": 1
 }

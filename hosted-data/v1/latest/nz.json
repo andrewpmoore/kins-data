@@ -1,83 +1,8 @@
 {
   "charts": {
-    "adultBooks": {
-      "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-16",
-      "items": [
-        {
-          "category": "Fiction",
-          "isbn13": "9781786588821",
-          "rank": 1,
-          "title": "Peck & Peck"
-        },
-        {
-          "category": "Fiction",
-          "isbn13": "9780571404728",
-          "rank": 2,
-          "title": "Partita"
-        },
-        {
-          "category": "NZ Fiction",
-          "isbn13": "9781776923199",
-          "rank": 3,
-          "title": "The Starving Bride"
-        },
-        {
-          "category": "International Fiction",
-          "isbn13": "9780241745953",
-          "rank": 4,
-          "title": "In One Brief Moment All Eternity"
-        },
-        {
-          "category": "Fiction",
-          "isbn13": "9781806493753",
-          "rank": 5,
-          "title": "The End of Everything"
-        },
-        {
-          "category": "Fiction",
-          "isbn13": "9780241814307",
-          "rank": 6,
-          "title": "The Things We Never Say"
-        },
-        {
-          "category": "Current Affairs",
-          "isbn13": "9781035056293",
-          "rank": 7,
-          "title": "London Falling"
-        },
-        {
-          "category": "NZ Children & Young Adult",
-          "isbn13": "9781869718862",
-          "rank": 8,
-          "title": "Footrot Flats: Here's to the Good Times!"
-        },
-        {
-          "category": "NZ Non-fiction",
-          "isbn13": "9781991436306",
-          "rank": 9,
-          "title": "From Golden Bay to Gaza: A Surgeon's Journey"
-        },
-        {
-          "category": "Fiction",
-          "isbn13": "9781408731550",
-          "rank": 10,
-          "title": "The House of Wolf"
-        }
-      ],
-      "source": {
-        "kind": "publicBookChart",
-        "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-16",
-        "provider": "Booksellers Aotearoa / Nielsen BookScan",
-        "territory": "NZ",
-        "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
-      },
-      "title": "Official Nielsen Indie Top 10"
-    },
     "childrensBooks": {
       "audience": "children",
-      "id": "booksellers-nz-children-2026-12-10",
+      "id": "booksellers-nz-children-2026-12-17",
       "items": [
         {
           "creator": "Blair Cooper & Cheryl Smith",
@@ -92,10 +17,10 @@
           "title": "Hairy Maclary and Friends Christmas Fun"
         },
         {
-          "creator": "Deano Yipadee & Bruce Potter",
-          "isbn13": "9781775439295",
+          "creator": "Kat Quin",
+          "isbn13": "9781067079307",
           "rank": 3,
-          "title": "Nee Naw's Cracker Christmas"
+          "title": "Who, Who? Ruru?"
         },
         {
           "creator": "Deano Yipadee & Paul Beavis & Bruce Potter",
@@ -104,16 +29,16 @@
           "title": "Race to the Rescue (Nee Naw & Friends)"
         },
         {
-          "creator": "Kat Quin",
-          "isbn13": "9781067079307",
+          "creator": "Lynley Dodd",
+          "isbn13": "9781776957309",
           "rank": 5,
-          "title": "Who, Who? Ruru? (Kuwi & Friends)"
+          "title": "Hairy Maclary's Magnet Fun"
         }
       ],
       "source": {
         "kind": "publicBookChart",
         "metric": "NZ Children and Teens",
-        "observedAt": "2026-12-10",
+        "observedAt": "2026-12-17",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://www.booksellers.co.nz/news/nielsen-bookscan"
@@ -128,7 +53,7 @@
           "rank": 1,
           "title": "The Hunger Games: Sunrise on the Reaping",
           "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_1",
-          "weekendGross": "$191,044",
+          "weekendGross": "$200,073",
           "weeksOnRelease": "4"
         },
         {
@@ -256,22 +181,22 @@
           "url": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373"
         },
         {
-          "artist": "Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
-          "id": "1817609507",
-          "rank": 5,
-          "releaseDate": "2026-09-26",
-          "title": "So Easy (To Fall In Love)",
-          "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
-        },
-        {
           "artist": "Sam Fender & Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
           "id": "1820918468",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2025-10-17",
           "title": "Rein Me In",
           "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
+          "artist": "Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+          "id": "1817609507",
+          "rank": 6,
+          "releaseDate": "2026-09-26",
+          "title": "So Easy (To Fall In Love)",
+          "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
           "artist": "Ashe",
@@ -313,7 +238,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 16 Dec 2026 14:18:14 +0000",
+        "observedAt": "Thu, 17 Dec 2026 09:43:12 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -476,9 +401,9 @@
       "year": 2025
     }
   },
-  "contentHash": "2a6047ccf1e996b20f52ebee36fe9a05864a1bc7fb6f311221a0b34279967d15",
+  "contentHash": "2fb04dbfa341806a02b7d6baf7ad9301128ae3a80592c256590fbd375063913b",
   "country": "NZ",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:16:24Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:43:10Z",
   "schemaVersion": 1
 }

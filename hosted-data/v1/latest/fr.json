@@ -40,49 +40,49 @@
           "url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256"
         },
         {
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477273",
-          "rank": 5,
-          "releaseDate": "2026-11-20",
-          "title": "Flower In A Hurricane",
-          "url": "https://music.apple.com/fr/album/flower-in-a-hurricane/6812476961?i=6812477273"
-        },
-        {
           "artist": "Mous-K & Lagui",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
           "id": "6830218966",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-12-04",
           "title": "Gandhi",
           "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
         },
         {
-          "artist": "SDM",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/e4/93/ade493dc-b63b-61ec-cac2-b2fe4d9108a7/cover.jpg/100x100bb.jpg",
-          "id": "6816216709",
-          "rank": 7,
-          "releaseDate": "2026-11-13",
-          "title": "ÇA CHAUFFE",
-          "url": "https://music.apple.com/fr/album/%C3%A7a-chauffe/6816215989?i=6816216709"
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
+          "rank": 6,
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/fr/album/flower-in-a-hurricane/6812476961?i=6812477273"
         },
         {
           "artist": "Tiakola",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/7b/bf/0c7bbfe2-0a42-02ce-e4b4-3e065023cf05/ticket.kplujxum.jpg/100x100bb.jpg",
           "id": "6775967738",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2026-06-12",
           "title": "Mélo Décalé",
           "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
         },
         {
-          "artist": "Bouss",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
-          "id": "6841193536",
+          "artist": "SDM",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/e4/93/ade493dc-b63b-61ec-cac2-b2fe4d9108a7/cover.jpg/100x100bb.jpg",
+          "id": "6816216709",
+          "rank": 8,
+          "releaseDate": "2026-11-13",
+          "title": "ÇA CHAUFFE",
+          "url": "https://music.apple.com/fr/album/%C3%A7a-chauffe/6816215989?i=6816216709"
+        },
+        {
+          "artist": "Mauvais Djo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
+          "id": "6803864930",
           "rank": 9,
-          "releaseDate": "2026-10-16",
-          "title": "Maniac",
-          "url": "https://music.apple.com/fr/album/maniac/6841193527?i=6841193536"
+          "releaseDate": "2026-09-04",
+          "title": "12",
+          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
         },
         {
           "artist": "Vacra & La Rvfleuze",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 16 Dec 2026 14:18:15 +0000",
+        "observedAt": "Thu, 17 Dec 2026 09:43:12 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-16T14:16:24Z",
+        "observedAt": "2026-12-17T09:43:10Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "552743b09523117055e851ceb65ef37ea885801eb7d0c285435ca3812977ad03",
+  "contentHash": "d13e37c64f3cf60f45be471127b71b65bd4466af5752bae320fc6f8f824aa6ec",
   "country": "FR",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:16:24Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:43:10Z",
   "schemaVersion": 1
 }
