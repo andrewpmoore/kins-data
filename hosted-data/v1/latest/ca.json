@@ -14,12 +14,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
           "rank": 2,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
         },
         {
           "artist": "Wham!",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 17 Dec 2026 09:43:11 +0000",
+        "observedAt": "Fri, 18 Dec 2026 09:29:14 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-17T09:43:10Z",
+        "observedAt": "2026-12-18T09:29:13Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "dea0d607fea352269b21ef4479b7c921e16d792684083fc5f3f21dec9387adb5",
+  "contentHash": "647e191d3fd88a33f99c74fccf0870e0c42fd3d7716641dcdd4b52bd9e08742d",
   "country": "CA",
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T09:43:10Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:29:13Z",
   "schemaVersion": 1
 }

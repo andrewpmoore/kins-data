@@ -1,5 +1,80 @@
 {
   "charts": {
+    "adultBooks": {
+      "audience": "adult",
+      "id": "bookhub-nielsen-indie-2026-12-18",
+      "items": [
+        {
+          "category": "Fiction",
+          "isbn13": "9781786588821",
+          "rank": 1,
+          "title": "Peck & Peck"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9780571404728",
+          "rank": 2,
+          "title": "Partita"
+        },
+        {
+          "category": "NZ Fiction",
+          "isbn13": "9781776923199",
+          "rank": 3,
+          "title": "The Starving Bride"
+        },
+        {
+          "category": "International Fiction",
+          "isbn13": "9780241745953",
+          "rank": 4,
+          "title": "In One Brief Moment All Eternity"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9781806493753",
+          "rank": 5,
+          "title": "The End of Everything"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9780241814307",
+          "rank": 6,
+          "title": "The Things We Never Say"
+        },
+        {
+          "category": "Current Affairs",
+          "isbn13": "9781035056293",
+          "rank": 7,
+          "title": "London Falling"
+        },
+        {
+          "category": "NZ Children & Young Adult",
+          "isbn13": "9781869718862",
+          "rank": 8,
+          "title": "Footrot Flats: Here's to the Good Times!"
+        },
+        {
+          "category": "NZ Non-fiction",
+          "isbn13": "9781991436306",
+          "rank": 9,
+          "title": "From Golden Bay to Gaza: A Surgeon's Journey"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9781408731550",
+          "rank": 10,
+          "title": "The House of Wolf"
+        }
+      ],
+      "source": {
+        "kind": "publicBookChart",
+        "metric": "weekly sales through participating independent booksellers",
+        "observedAt": "2026-12-18",
+        "provider": "Booksellers Aotearoa / Nielsen BookScan",
+        "territory": "NZ",
+        "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
+      },
+      "title": "Official Nielsen Indie Top 10"
+    },
     "childrensBooks": {
       "audience": "children",
       "id": "booksellers-nz-children-2026-12-17",
@@ -181,13 +256,13 @@
           "url": "https://music.apple.com/nz/album/babydoll/6794168372?i=6794168373"
         },
         {
-          "artist": "Sam Fender & Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
-          "id": "1820918468",
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
           "rank": 5,
-          "releaseDate": "2025-10-17",
-          "title": "Rein Me In",
-          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
           "artist": "Olivia Dean",
@@ -199,22 +274,22 @@
           "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
+          "artist": "Sam Fender & Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
+          "id": "1820918468",
+          "rank": 7,
+          "releaseDate": "2025-10-17",
+          "title": "Rein Me In",
+          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
           "artist": "Ashe",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
           "id": "6795697687",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2026-08-07",
           "title": "Stop The Wedding!",
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
-        },
-        {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
-          "rank": 8,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/nz/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
           "artist": "Tate McRae",
@@ -238,7 +313,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 17 Dec 2026 09:43:12 +0000",
+        "observedAt": "Fri, 18 Dec 2026 09:29:16 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -401,9 +476,9 @@
       "year": 2025
     }
   },
-  "contentHash": "2fb04dbfa341806a02b7d6baf7ad9301128ae3a80592c256590fbd375063913b",
+  "contentHash": "522f2fef8b07151f930e17d43be9fde53e4570ce0a6e88343649701480135abc",
   "country": "NZ",
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T09:43:10Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:29:13Z",
   "schemaVersion": 1
 }

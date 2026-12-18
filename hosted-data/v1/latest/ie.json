@@ -4,22 +4,22 @@
       "id": "apple-music-most-played",
       "items": [
         {
-          "artist": "Wham!",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
-          "id": "202117984",
-          "rank": 1,
-          "releaseDate": "1984-12-01",
-          "title": "Last Christmas (Single Version)",
-          "url": "https://music.apple.com/ie/album/last-christmas-single-version/202117886?i=202117984"
-        },
-        {
           "artist": "The Pogues",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/100x100bb.jpg",
           "id": "52576042",
-          "rank": 2,
+          "rank": 1,
           "releaseDate": "1987-11-23",
           "title": "Fairytale of New York (feat. Kirsty MacColl)",
           "url": "https://music.apple.com/ie/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 2,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/ie/album/last-christmas-single-version/202117886?i=202117984"
         },
         {
           "artist": "Mariah Carey",
@@ -77,12 +77,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
           "rank": 9,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
         },
         {
           "artist": "Band Aid",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 17 Dec 2026 09:43:12 +0000",
+        "observedAt": "Fri, 18 Dec 2026 09:29:15 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-17T09:43:10Z",
+        "observedAt": "2026-12-18T09:29:13Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "415c18d281523415ea7054486f80b2b9d0ff75dae419a0af068833bfc15a8f7d",
+  "contentHash": "7b8d29992a3c85e200085c7ebc746f7778c6924486c0ebead57feca9b288812f",
   "country": "IE",
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T09:43:10Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:29:13Z",
   "schemaVersion": 1
 }

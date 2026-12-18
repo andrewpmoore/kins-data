@@ -19,7 +19,7 @@
           "rank": 2,
           "releaseDate": "2026-11-26",
           "title": "LA NOTTE DELLE FRAGOLE",
-          "weekendGrossEUR": 1252975.51
+          "weekendGrossEUR": 1252978.51
         },
         {
           "admissions": 115229,
@@ -58,13 +58,13 @@
           "weekendGrossEUR": 542854.63
         },
         {
-          "admissions": 75109,
+          "admissions": 75173,
           "countryOfOrigin": "ITA",
           "distributor": "NOTORIOUS PICTURES",
           "rank": 7,
           "releaseDate": "2026-11-05",
           "title": "SE DOMANI NON TORNO",
-          "weekendGrossEUR": 427753.07
+          "weekendGrossEUR": 428009.07
         },
         {
           "admissions": 30498,
@@ -172,37 +172,37 @@
           "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545172",
-          "rank": 8,
-          "releaseDate": "2026-11-20",
-          "title": "Account",
-          "url": "https://music.apple.com/it/album/account/6835544984?i=6835545172"
-        },
-        {
           "artist": "Mariah Carey",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
           "id": "585972803",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1994-10-28",
           "title": "All I Want for Christmas Is You",
           "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
-          "artist": "Night Skinny & Geolier",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
-          "id": "6843130458",
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 9,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/it/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545172",
           "rank": 10,
-          "releaseDate": "2026-12-11",
-          "title": "RIONE",
-          "url": "https://music.apple.com/it/album/rione/6843130214?i=6843130458"
+          "releaseDate": "2026-11-20",
+          "title": "Account",
+          "url": "https://music.apple.com/it/album/account/6835544984?i=6835545172"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 17 Dec 2026 09:43:13 +0000",
+        "observedAt": "Fri, 18 Dec 2026 09:29:17 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-17T09:43:10Z",
+        "observedAt": "2026-12-18T09:29:13Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "5a8b8f641800354028d6b94c07395953168ce627194317e96d104775a342e19f",
+  "contentHash": "2c3ad6b07156a50f73cfcd1238d987810f79b923eab8a9f5c55c3e6cc90673d4",
   "country": "IT",
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T09:43:10Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T09:29:13Z",
   "schemaVersion": 1
 }

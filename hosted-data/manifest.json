@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-17T09:43:10Z",
-  "latestDate": "2026-12-17",
+  "generatedAt": "2026-12-18T09:29:13Z",
+  "latestDate": "2026-12-18",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -107,9 +107,8 @@
       "status": "error"
     },
     {
-      "detail": "Unable to fetch https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10: HTTP Error 403: Forbidden",
       "source": "publicBooks/adultBooks/NZ",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "publicBooks/childrensBooks/NZ",
