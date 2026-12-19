@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-18T09:29:13Z",
-  "latestDate": "2026-12-18",
+  "generatedAt": "2026-12-19T09:06:24Z",
+  "latestDate": "2026-12-19",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -102,9 +102,8 @@
       "status": "ok"
     },
     {
-      "detail": "Unable to fetch https://loveyourbookshop.org.au/aba-top-10/: HTTP Error 403: Forbidden",
       "source": "publicBooks/adultBooks/AU",
-      "status": "error"
+      "status": "ok"
     },
     {
       "source": "publicBooks/adultBooks/NZ",

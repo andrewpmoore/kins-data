@@ -67,22 +67,22 @@
           "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
-          "artist": "Chris Rea",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
-          "id": "1309544023",
-          "rank": 8,
-          "releaseDate": "1986-01-01",
-          "title": "Driving Home for Christmas",
-          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
-        },
-        {
           "artist": "Michael Bublé",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
           "id": "1831874211",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2011-10-14",
           "title": "It's Beginning to Look a Lot like Christmas",
           "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+        },
+        {
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
+          "rank": 9,
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
         },
         {
           "artist": "Band Aid",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 18 Dec 2026 09:29:15 +0000",
+        "observedAt": "Sat, 19 Dec 2026 09:06:26 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-18T09:29:13Z",
+        "observedAt": "2026-12-19T09:06:24Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "7b8d29992a3c85e200085c7ebc746f7778c6924486c0ebead57feca9b288812f",
+  "contentHash": "78154af63c78bd1e7a769c197aad400af4601340141bf0cb255934d5dab3e6b6",
   "country": "IE",
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T09:29:13Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T09:06:24Z",
   "schemaVersion": 1
 }
