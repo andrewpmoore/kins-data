@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-19T09:06:24Z",
-  "latestDate": "2026-12-19",
+  "generatedAt": "2026-12-20T09:16:55Z",
+  "latestDate": "2026-12-20",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -90,8 +90,9 @@
       "status": "error"
     },
     {
+      "detail": "Unable to fetch https://www.the-numbers.com/box-office-chart/weekend/2026/12/18: HTTP Error 404: Not Found",
       "source": "theatricalBoxOffice/US",
-      "status": "ok"
+      "status": "error"
     },
     {
       "source": "publicBooks/adultBooks/US",

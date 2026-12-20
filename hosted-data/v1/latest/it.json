@@ -136,40 +136,40 @@
           "url": "https://music.apple.com/it/album/800-cv/6835544984?i=6835545164"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545167",
-          "rank": 4,
-          "releaseDate": "2026-11-20",
-          "title": "Non guardarmi così",
-          "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
-        },
-        {
           "artist": "Mariah Carey",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
           "id": "585972803",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "1994-10-28",
           "title": "All I Want for Christmas Is You",
           "url": "https://music.apple.com/it/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
           "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
-          "id": "6813811430",
-          "rank": 6,
-          "releaseDate": "2026-09-20",
-          "title": "Lontano",
-          "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545167",
+          "rank": 5,
+          "releaseDate": "2026-11-20",
+          "title": "Non guardarmi così",
+          "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
         },
         {
           "artist": "Wham!",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
           "id": "202117984",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "1984-12-01",
           "title": "Last Christmas (Single Version)",
           "url": "https://music.apple.com/it/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
+          "id": "6813811430",
+          "rank": 7,
+          "releaseDate": "2026-09-20",
+          "title": "Lontano",
+          "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
         },
         {
           "artist": "Night Skinny, Achille Lauro, Tony Boy, Simba La Rue & F.T. Kings",
@@ -190,19 +190,19 @@
           "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545172",
+          "artist": "ANNA",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/71/24/1e712472-21d6-1ff0-e3cf-3b723b7969e9/26UMGIM74291.rgb.jpg/100x100bb.jpg",
+          "id": "6787217385",
           "rank": 10,
-          "releaseDate": "2026-11-20",
-          "title": "Account",
-          "url": "https://music.apple.com/it/album/account/6835544984?i=6835545172"
+          "releaseDate": "2026-07-09",
+          "title": "DON'T TELL NOBODY",
+          "url": "https://music.apple.com/it/album/dont-tell-nobody/6787217382?i=6787217385"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 19 Dec 2026 09:06:29 +0000",
+        "observedAt": "Sun, 20 Dec 2026 09:16:58 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-19T09:06:24Z",
+        "observedAt": "2026-12-20T09:16:55Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "f2039c210165d5d36b37a8ac0f0e95169146f2d15b4d34c058a9ad6bd74a0487",
+  "contentHash": "db10b2a9baca6541711db3cbb78d0a884c3257ef80c9cfe6f55849661c19b2e7",
   "country": "IT",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:06:24Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T09:16:55Z",
   "schemaVersion": 1
 }

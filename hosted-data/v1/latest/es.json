@@ -22,19 +22,10 @@
           "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "mvrk & Quevedo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
-          "id": "6841396592",
-          "rank": 3,
-          "releaseDate": "2026-12-11",
-          "title": "Otro Hotel",
-          "url": "https://music.apple.com/es/album/otro-hotel/6841396578?i=6841396592"
-        },
-        {
           "artist": "Quevedo & Elvis Crespo",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/e5/bf/56e5bfea-2071-1224-1c62-f6119195a949/8718521173821.jpg/100x100bb.jpg",
           "id": "1894272112",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2026-04-23",
           "title": "LA GRACIOSA",
           "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
@@ -43,10 +34,19 @@
           "artist": "Anuel AA",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
           "id": "6839341154",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "2026-11-26",
           "title": "Sexo Nama (feat. De La Rose)",
           "url": "https://music.apple.com/es/album/sexo-nama-feat-de-la-rose/6839341139?i=6839341154"
+        },
+        {
+          "artist": "mvrk & Quevedo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/76/5b/30765b5c-b36e-a691-f1b5-d4905ff60a1d/711641421986.jpg/100x100bb.jpg",
+          "id": "6841396592",
+          "rank": 5,
+          "releaseDate": "2026-12-11",
+          "title": "Otro Hotel",
+          "url": "https://music.apple.com/es/album/otro-hotel/6841396578?i=6841396592"
         },
         {
           "artist": "mvrk & Quevedo",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
         },
         {
-          "artist": "Anuel AA",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
-          "id": "6839341512",
+          "artist": "Bad Bunny & ROSALÍA",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/70/1c/64701cff-71ed-912f-ce62-71d409f5e6ad/195497640560.jpg/100x100bb.jpg",
+          "id": "1542103215",
           "rank": 10,
-          "releaseDate": "2026-11-26",
-          "title": "Instagram (feat. Blessd & Wisin)",
-          "url": "https://music.apple.com/es/album/instagram-feat-blessd-wisin/6839341139?i=6839341512"
+          "releaseDate": "2020-11-27",
+          "title": "LA NOCHE DE ANOCHE",
+          "url": "https://music.apple.com/es/album/la-noche-de-anoche/1542102907?i=1542103215"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 19 Dec 2026 09:06:28 +0000",
+        "observedAt": "Sun, 20 Dec 2026 09:16:58 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-19T09:06:24Z",
+        "observedAt": "2026-12-20T09:16:55Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "f2168ae3f70d8b1343e2ee1987d6ded206aa18b09c012d1a740ae058f0a6d122",
+  "contentHash": "73743a57d96845572efb726e8d39bf7d8a4d7279fa6c0071782ba3381f966a88",
   "country": "ES",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:06:24Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T09:16:55Z",
   "schemaVersion": 1
 }

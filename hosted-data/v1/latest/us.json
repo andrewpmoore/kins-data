@@ -155,92 +155,6 @@
       },
       "title": "Circana BookScan Children's Frontlist Fiction"
     },
-    "movies": {
-      "id": "the-numbers-us-2026-12-11",
-      "items": [
-        {
-          "rank": 1,
-          "title": "Zero A.D.: The Birth of Christ",
-          "totalGross": "$14,436,128",
-          "url": "https://www.the-numbers.com/movie/Zero-A-D-The-Birth-of-Christ-(2026)",
-          "weekendGross": "$14,436,128"
-        },
-        {
-          "rank": 2,
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "totalGross": "$290,045,540",
-          "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
-          "weekendGross": "$13,365,048"
-        },
-        {
-          "rank": 3,
-          "title": "Focker In-Law",
-          "totalGross": "$63,852,150",
-          "url": "https://www.the-numbers.com/movie/Focker-in-Law-(2026)",
-          "weekendGross": "$6,001,670"
-        },
-        {
-          "rank": 4,
-          "title": "Disney’s Hexed",
-          "totalGross": "$47,845,195",
-          "url": "https://www.the-numbers.com/movie/Disneys-Hexed-(2026)",
-          "weekendGross": "$4,508,897"
-        },
-        {
-          "rank": 5,
-          "title": "Ebenezer",
-          "totalGross": "$60,047,616",
-          "url": "https://www.the-numbers.com/movie/Ebenezer-(2026)",
-          "weekendGross": "$3,620,491"
-        },
-        {
-          "rank": 6,
-          "title": "Violent Night 2",
-          "totalGross": "$13,728,780",
-          "url": "https://www.the-numbers.com/movie/Violent-Night-2-(2026)",
-          "weekendGross": "$3,553,140"
-        },
-        {
-          "rank": 7,
-          "title": "The Odyssey",
-          "totalGross": "$628,955,035",
-          "url": "https://www.the-numbers.com/movie/Odyssey-The-(2026)",
-          "weekendGross": "$3,359,600"
-        },
-        {
-          "rank": 8,
-          "title": "Project Hail Mary",
-          "totalGross": "$346,658,871",
-          "url": "https://www.the-numbers.com/movie/Project-Hail-Mary-(2026)",
-          "weekendGross": "$2,608,864"
-        },
-        {
-          "rank": 9,
-          "title": "I Play Rocky",
-          "totalGross": "$32,125,102",
-          "url": "https://www.the-numbers.com/movie/I-Play-Rocky-(2026)",
-          "weekendGross": "$2,282,371"
-        },
-        {
-          "rank": 10,
-          "title": "George Michael: The Faith Tour",
-          "totalGross": "$2,260,413",
-          "url": "https://www.the-numbers.com/movie/George-Michael-The-Faith-Tour-(2026-United-Kingdom)",
-          "weekendGross": "$2,260,413"
-        }
-      ],
-      "reportPeriod": "2026-12-11/2026-12-13",
-      "reportURL": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/11",
-      "source": {
-        "kind": "theatricalBoxOffice",
-        "metric": "US theatrical weekend gross",
-        "observedAt": "2026-12-13",
-        "provider": "The Numbers",
-        "territory": "US",
-        "url": "https://www.the-numbers.com/box-office"
-      },
-      "title": "US weekend theatrical box office"
-    },
     "music": {
       "id": "apple-music-most-played",
       "items": [
@@ -338,7 +252,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 19 Dec 2026 09:06:25 +0000",
+        "observedAt": "Sun, 20 Dec 2026 09:16:55 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -472,7 +386,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-19T09:06:24Z",
+        "observedAt": "2026-12-20T09:16:55Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -481,9 +395,9 @@
       "year": 2025
     }
   },
-  "contentHash": "688b5b51198d9f7d311aa4c48dafbd9119fe476f96df0621082ac8afcdf27112",
+  "contentHash": "5c6f853eb27a069b04fa230b6c341947cbbb61f1e82cd43ef7fd5231ddc27106",
   "country": "US",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:06:24Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T09:16:55Z",
   "schemaVersion": 1
 }

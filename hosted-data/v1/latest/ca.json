@@ -14,12 +14,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874211",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854831",
           "rank": 2,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
           "artist": "Wham!",
@@ -67,37 +67,37 @@
           "url": "https://music.apple.com/ca/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
         },
         {
-          "artist": "The Ronettes",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-          "id": "336037282",
-          "rank": 8,
-          "releaseDate": "1963-11-22",
-          "title": "Sleigh Ride",
-          "url": "https://music.apple.com/ca/album/sleigh-ride/336036941?i=336037282"
-        },
-        {
           "artist": "Andy Williams",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
           "id": "171434594",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1963-10-14",
           "title": "It's the Most Wonderful Time of the Year",
           "url": "https://music.apple.com/ca/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         },
         {
-          "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874220",
+          "artist": "The Ronettes",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+          "id": "336037282",
+          "rank": 9,
+          "releaseDate": "1963-11-22",
+          "title": "Sleigh Ride",
+          "url": "https://music.apple.com/ca/album/sleigh-ride/336036941?i=336037282"
+        },
+        {
+          "artist": "Elton John",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/100x100bb.jpg",
+          "id": "1484999360",
           "rank": 10,
-          "releaseDate": "2011-10-14",
-          "title": "Holly Jolly Christmas",
-          "url": "https://music.apple.com/ca/album/holly-jolly-christmas/1831874210?i=1831874220"
+          "releaseDate": "1973-10-05",
+          "title": "Step into Christmas",
+          "url": "https://music.apple.com/ca/album/step-into-christmas/1484997755?i=1484999360"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 19 Dec 2026 09:06:25 +0000",
+        "observedAt": "Sun, 20 Dec 2026 09:16:56 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-19T09:06:24Z",
+        "observedAt": "2026-12-20T09:16:55Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "5e65fcf7d7a9b5f6494ab3365ef9b0bddad7a1a57e8c25e7d6b4eda0b659dfa4",
+  "contentHash": "eeed4ae3b85aea555385124e7fdf1f51d6f2896f556f0c64622399375a0c1d2b",
   "country": "CA",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:06:24Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T09:16:55Z",
   "schemaVersion": 1
 }
