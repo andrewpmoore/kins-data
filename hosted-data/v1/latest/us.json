@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "publishers-weekly-adult-2026-12-14",
+      "id": "publishers-weekly-adult-2026-12-21",
       "items": [
         {
           "creator": "Dav Pilkey, Dav Pilkey",
@@ -70,7 +70,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "Circana BookScan Top 10 Overall",
-        "observedAt": "2026-12-14",
+        "observedAt": "2026-12-21",
         "provider": "Publishers Weekly / Circana BookScan",
         "territory": "US",
         "url": "https://www.publishersweekly.com/pw/nielsen/top100.html"
@@ -154,6 +154,71 @@
         "url": "https://www.publishersweekly.com/pw/nielsen/kidsfiction.html"
       },
       "title": "Circana BookScan Children's Frontlist Fiction"
+    },
+    "movies": {
+      "id": "the-numbers-us-2026-12-18",
+      "items": [
+        {
+          "rank": 1,
+          "title": "Avengers: Doomsday",
+          "totalGross": "$365,000,000",
+          "url": "https://www.the-numbers.com/movie/Avengers-Doomsday-(2026)",
+          "weekendGross": "$365,000,000"
+        },
+        {
+          "rank": 2,
+          "title": "Dune: Part Three",
+          "totalGross": "$78,000,000",
+          "url": "https://www.the-numbers.com/movie/Dune-Part-Three-(2026)",
+          "weekendGross": "$78,000,000"
+        },
+        {
+          "rank": 3,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "totalGross": "$301,905,000",
+          "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
+          "weekendGross": "$6,000,000"
+        },
+        {
+          "rank": 4,
+          "title": "Zero A.D.: The Birth of Christ",
+          "totalGross": "$22,187,552",
+          "url": "https://www.the-numbers.com/movie/Zero-A-D-The-Birth-of-Christ-(2026)",
+          "weekendGross": "$3,206,643"
+        },
+        {
+          "rank": 5,
+          "title": "Focker In-Law",
+          "totalGross": "$69,138,000",
+          "url": "https://www.the-numbers.com/movie/Focker-in-Law-(2026)",
+          "weekendGross": "$2,700,000"
+        },
+        {
+          "rank": 6,
+          "title": "Disney’s Hexed",
+          "totalGross": "$50,840,809",
+          "url": "https://www.the-numbers.com/movie/Disneys-Hexed-(2026)",
+          "weekendGross": "$1,700,000"
+        },
+        {
+          "rank": 7,
+          "title": "Ebenezer",
+          "totalGross": "$63,142,000",
+          "url": "https://www.the-numbers.com/movie/Ebenezer-(2026)",
+          "weekendGross": "$1,400,000"
+        }
+      ],
+      "reportPeriod": "2026-12-18/2026-12-20",
+      "reportURL": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/18",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "US theatrical weekend gross",
+        "observedAt": "2026-12-20",
+        "provider": "The Numbers",
+        "territory": "US",
+        "url": "https://www.the-numbers.com/box-office"
+      },
+      "title": "US weekend theatrical box office"
     },
     "music": {
       "id": "apple-music-most-played",
@@ -252,7 +317,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 20 Dec 2026 09:16:55 +0000",
+        "observedAt": "Mon, 21 Dec 2026 10:27:18 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -386,7 +451,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-20T09:16:55Z",
+        "observedAt": "2026-12-21T10:27:17Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -395,9 +460,9 @@
       "year": 2025
     }
   },
-  "contentHash": "5c6f853eb27a069b04fa230b6c341947cbbb61f1e82cd43ef7fd5231ddc27106",
+  "contentHash": "fbaeded89f5e65d7ce2a064f4216264e6169b8e8d46b293093629dad264c8d7b",
   "country": "US",
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T09:16:55Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T10:27:17Z",
   "schemaVersion": 1
 }

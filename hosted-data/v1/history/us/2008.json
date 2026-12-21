@@ -417,7 +417,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -692,7 +692,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "f3365459c95280668f0d07d0e51aa348f7eeaf7e0fb104b0d78abb12d6c9b72e",
+  "contentHash": "5708c5ca069274dccc5bd79a57d4fb44d9884fecefc5c52c6cb316ce535f36cd",
   "country": "us",
   "schemaVersion": 1,
   "year": 2008

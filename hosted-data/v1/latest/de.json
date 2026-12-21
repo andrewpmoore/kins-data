@@ -67,22 +67,22 @@
           "url": "https://music.apple.com/de/album/wonderful-dream-holidays-are-coming/1446856961?i=1446856966"
         },
         {
-          "artist": "José Feliciano",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg",
-          "id": "255615879",
-          "rank": 8,
-          "releaseDate": "1970-11-01",
-          "title": "Feliz Navidad",
-          "url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879"
-        },
-        {
           "artist": "Kelly Clarkson",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
           "id": "1537216368",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2013-10-25",
           "title": "Underneath the Tree",
           "url": "https://music.apple.com/de/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
+          "artist": "José Feliciano",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg",
+          "id": "255615879",
+          "rank": 9,
+          "releaseDate": "1970-11-01",
+          "title": "Feliz Navidad",
+          "url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879"
         },
         {
           "artist": "Justin Bieber",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 20 Dec 2026 09:16:57 +0000",
+        "observedAt": "Mon, 21 Dec 2026 10:27:20 +0000",
         "provider": "Apple Music",
         "territory": "DE",
         "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
-        "observedAt": "2026-12-20T09:16:55Z",
+        "observedAt": "2026-12-21T10:27:17Z",
         "provider": "Gesellschaft für deutsche Sprache",
         "territory": "DE",
         "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "60e17bffbdcbcdaf576e689fcec7ad9f04c892fe5d405ee6f63f027a53e2fa11",
+  "contentHash": "09d24647403fd7231b7c6ee93fbd0579242cdd867111469758e6ec5f900679c2",
   "country": "DE",
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T09:16:55Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T10:27:17Z",
   "schemaVersion": 1
 }

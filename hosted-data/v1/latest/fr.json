@@ -22,22 +22,22 @@
           "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6803864930",
-          "rank": 3,
-          "releaseDate": "2026-09-04",
-          "title": "12",
-          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
-        },
-        {
           "artist": "Bouss",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
           "id": "6841193829",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2026-10-16",
           "title": "Naomi Campbell",
           "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
+        },
+        {
+          "artist": "Mauvais Djo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
+          "id": "6803864930",
+          "rank": 4,
+          "releaseDate": "2026-09-04",
+          "title": "12",
+          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
         },
         {
           "artist": "Tiakola",
@@ -67,19 +67,10 @@
           "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/76/33/1f7633e7-aa04-9d0c-3a44-c848744ee4c3/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6812268638",
-          "rank": 8,
-          "releaseDate": "2026-09-04",
-          "title": "4",
-          "url": "https://music.apple.com/fr/album/4/6812268278?i=6812268638"
-        },
-        {
           "artist": "Vacra & La Rvfleuze",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/50/f0/8350f0d2-eb4f-c247-5294-b5bdcb550c7e/cover.jpg/100x100bb.jpg",
           "id": "6809781929",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-09-18",
           "title": "Fille à Papa",
           "url": "https://music.apple.com/fr/album/fille-a-papa/6809781922?i=6809781929"
@@ -88,16 +79,25 @@
           "artist": "Ninho",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/e2/93/5ce2935c-cd63-bcf4-0d47-a948a2923761/5060899072439_cover.jpg/100x100bb.jpg",
           "id": "1565402015",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2021-05-14",
           "title": "Sur paname",
           "url": "https://music.apple.com/fr/album/sur-paname/1565400560?i=1565402015"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 10,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/fr/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 20 Dec 2026 09:16:57 +0000",
+        "observedAt": "Mon, 21 Dec 2026 10:27:21 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-20T09:16:55Z",
+        "observedAt": "2026-12-21T10:27:17Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "bd2cfb375aa6f9f0b90d8fb9b55fe7aee991c65446194d33d51da512007d93ff",
+  "contentHash": "58fd2a0ee7b497122aea2556cbd8116853f84625bf96c209957ec7f8795a76d9",
   "country": "FR",
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T09:16:55Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T10:27:17Z",
   "schemaVersion": 1
 }

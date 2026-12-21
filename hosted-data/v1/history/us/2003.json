@@ -437,7 +437,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "US",
         "url": "https://www.boxofficemojo.com/weekend/by-year/"
@@ -591,7 +591,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "d060c6e5fc1181638b33ce3b4799432a20e6fb996ace8ec51e334eff7d048436",
+  "contentHash": "880f0b4afda2e775c74e5d062a9a334a4cad247787b873cc70ba074915169648",
   "country": "us",
   "schemaVersion": 1,
   "year": 2003
