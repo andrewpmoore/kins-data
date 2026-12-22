@@ -17,7 +17,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "FR",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=FR"
@@ -25,7 +25,7 @@
       "title": "Historical number-one box office film"
     }
   },
-  "contentHash": "977eef057ad0f681d61f4bd00f164c80672be7689dd3d28e91275c5d3666377e",
+  "contentHash": "9234c8c4627f62a5d8c4f0a4446856b8615e8d4ba1a327706787266ec6ddfca8",
   "country": "fr",
   "schemaVersion": 1,
   "year": 1999

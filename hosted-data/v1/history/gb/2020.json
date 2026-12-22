@@ -227,7 +227,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -513,7 +513,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "da38fe96ad2c77797489ca45d5b1cfd29f06f5b343df641eaf0e77fd9bfaeb73",
+  "contentHash": "873b02d31178eb01c1623fb810d6ae31cdd9838a7d6cbc84b10e68e568e69dce",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2020

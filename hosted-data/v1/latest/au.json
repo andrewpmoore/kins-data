@@ -1,170 +1,47 @@
 {
   "charts": {
-    "adultBooks": {
-      "audience": "adult",
-      "id": "aba-buying-group-2026-12-12",
-      "items": [
-        {
-          "creator": "M. John Harrison",
-          "rank": 1,
-          "title": "The End of Everything: Winner of the 2026 Booker Prize",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-end-of-everything-winner-of-the-2026-booker-prize"
-        },
-        {
-          "creator": "Pip Williams",
-          "rank": 2,
-          "title": "The German Ward",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-german-ward"
-        },
-        {
-          "creator": "Elizabeth Strout",
-          "rank": 3,
-          "title": "The Things We Never Say",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-things-we-never-say"
-        },
-        {
-          "creator": "Patrick Radden Keefe",
-          "rank": 4,
-          "title": "London Falling",
-          "url": "https://loveyourbookshop.org.au/bestsellers/london-falling"
-        },
-        {
-          "creator": "Axel Scheffler",
-          "rank": 5,
-          "title": "Gruffalo Granny",
-          "url": "https://loveyourbookshop.org.au/bestsellers/gruffalo-granny"
-        },
-        {
-          "creator": "Virginia Evans",
-          "rank": 6,
-          "title": "The Correspondent",
-          "url": "https://loveyourbookshop.org.au/bestsellers/the-correspondent"
-        },
-        {
-          "creator": "Dame Judi Dench",
-          "rank": 7,
-          "title": "Is It Too Late to Make a Run for It?",
-          "url": "https://loveyourbookshop.org.au/bestsellers/is-it-too-late-to-make-a-run-for-it"
-        },
-        {
-          "creator": "Josh Silver",
-          "rank": 8,
-          "title": "Fruit Fly",
-          "url": "https://loveyourbookshop.org.au/bestsellers/fruit-fly"
-        },
-        {
-          "creator": "Bonnie Garmus",
-          "rank": 9,
-          "title": "Peck & Peck",
-          "url": "https://loveyourbookshop.org.au/bestsellers/peck-peck"
-        },
-        {
-          "creator": "Niall Williams",
-          "rank": 10,
-          "title": "O Now!: From the award-winning, internationally bestselling author of FOUR LETTERS OF LOVE and THIS IS HAPPINESS",
-          "url": "https://loveyourbookshop.org.au/bestsellers/o-now-from-the-award-winning-internationally-bestselling-author-of-four-letters-of-love-and-this-is-happiness"
-        }
-      ],
-      "source": {
-        "kind": "publicBookChart",
-        "metric": "bestsellers in ABA Buying Group stores",
-        "observedAt": "2026-12-12",
-        "provider": "Australian Booksellers Association / NielsenIQ BookScan",
-        "territory": "AU",
-        "url": "https://loveyourbookshop.org.au/aba-top-10/"
-      },
-      "title": "ABA Buying Group Top 10"
-    },
     "movies": {
-      "id": "box-office-mojo-au-2026-12-13",
+      "id": "box-office-mojo-au-2026-12-20",
       "items": [
         {
-          "distributor": "Roadshow Films",
+          "distributor": "Walt Disney Pictures",
           "rank": 1,
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "url": "https://www.boxofficemojo.com/release/rl4016472321/?ref_=bo_we_table_1",
-          "weekendGross": "$1,607,238",
-          "weeksOnRelease": "4"
+          "title": "Avengers: Doomsday",
+          "url": "https://www.boxofficemojo.com/release/rl3933110529/?ref_=bo_we_table_1",
+          "weekendGross": "$22,040,289",
+          "weeksOnRelease": "1"
         },
         {
-          "distributor": "Paramount Pictures International",
+          "distributor": "Walt Disney Pictures",
           "rank": 2,
-          "title": "Focker In-Law",
-          "url": "https://www.boxofficemojo.com/release/rl1959821313/?ref_=bo_we_table_2",
-          "weekendGross": "$783,078",
-          "weeksOnRelease": "3"
+          "title": "Hexed",
+          "url": "https://www.boxofficemojo.com/release/rl1214808321/?ref_=bo_we_table_2",
+          "weekendGross": "$481,684",
+          "weeksOnRelease": "4"
         },
         {
           "distributor": "Walt Disney Pictures",
           "rank": 3,
-          "title": "Hexed",
-          "url": "https://www.boxofficemojo.com/release/rl1214808321/?ref_=bo_we_table_3",
-          "weekendGross": "$539,523",
-          "weeksOnRelease": "3"
-        },
-        {
-          "distributor": "A24",
-          "rank": 4,
-          "title": "You Can See Everything",
-          "url": "https://www.boxofficemojo.com/release/rl3647242497/?ref_=bo_we_table_4",
-          "weekendGross": "$285,131",
-          "weeksOnRelease": "5"
-        },
-        {
-          "distributor": "Universal Pictures International (UPI)",
-          "rank": 5,
-          "title": "The Odyssey",
-          "url": "https://www.boxofficemojo.com/release/rl2487320833/?ref_=bo_we_table_5",
-          "weekendGross": "$211,031",
-          "weeksOnRelease": "22"
-        },
-        {
-          "distributor": "Sony Pictures Releasing",
-          "rank": 6,
-          "title": "Spider-Man: Brand New Day",
-          "url": "https://www.boxofficemojo.com/release/rl1011187969/?ref_=bo_we_table_6",
-          "weekendGross": "$143,192",
-          "weeksOnRelease": "20"
-        },
-        {
-          "distributor": "Universal Pictures International (UPI)",
-          "rank": 7,
-          "title": "Violent Night 2",
-          "url": "https://www.boxofficemojo.com/release/rl2724888833/?ref_=bo_we_table_7",
-          "weekendGross": "$126,503",
-          "weeksOnRelease": "2"
-        },
-        {
-          "distributor": "Walt Disney Studios Motion Pictures",
-          "rank": 8,
-          "title": "Home Alone",
-          "url": "https://www.boxofficemojo.com/release/rl1447919873/?ref_=bo_we_table_8",
-          "weekendGross": "$118,418",
-          "weeksOnRelease": "16"
-        },
-        {
-          "distributor": "-",
-          "rank": 9,
-          "title": "The Happiest Cell",
-          "url": "https://www.boxofficemojo.com/release/rl493781249/?ref_=bo_we_table_9",
-          "weekendGross": "$93,372",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "MUBI",
-          "rank": 10,
-          "title": "The Fox",
-          "url": "https://www.boxofficemojo.com/release/rl3133112321/?ref_=bo_we_table_10",
-          "weekendGross": "$90,029",
+          "title": "Wild Horse Nine",
+          "url": "https://www.boxofficemojo.com/release/rl2875359489/?ref_=bo_we_table_3",
+          "weekendGross": "$40,919",
           "weeksOnRelease": "7"
+        },
+        {
+          "distributor": "Walt Disney Pictures",
+          "rank": 4,
+          "title": "Behemoth!",
+          "url": "https://www.boxofficemojo.com/release/rl2741666049/?ref_=bo_we_table_4",
+          "weekendGross": "$22,717",
+          "weeksOnRelease": "3"
         }
       ],
-      "reportPeriod": "December 10-13, 2026",
-      "reportURL": "https://www.boxofficemojo.com/weekend/2026W50/?area=AU&ref_=bo_wey_table_1",
+      "reportPeriod": "December 17-20, 2026",
+      "reportURL": "https://www.boxofficemojo.com/weekend/2026W51/?area=AU&ref_=bo_wey_table_1",
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "country weekend theatrical gross in local currency",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo",
         "territory": "AU",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=AU"
@@ -184,22 +61,22 @@
           "url": "https://music.apple.com/au/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
-          "artist": "Bobby Helms",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
-          "id": "1358462132",
-          "rank": 2,
-          "releaseDate": "1957-12-02",
-          "title": "Jingle Bell Rock",
-          "url": "https://music.apple.com/au/album/jingle-bell-rock/1358462130?i=1358462132"
-        },
-        {
           "artist": "Ella Langley",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
           "id": "1844932150",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2025-10-17",
           "title": "Choosin' Texas",
           "url": "https://music.apple.com/au/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 3,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/au/album/jingle-bell-rock/1358462130?i=1358462132"
         },
         {
           "artist": "Olivia Dean",
@@ -229,10 +106,19 @@
           "url": "https://music.apple.com/au/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
+          "artist": "Paul Kelly",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/fd/08/abfd087c-13a8-663f-0cb7-c7b53053478d/10UMGIM29133.rgb.jpg/100x99bb.jpg",
+          "id": "1440746585",
+          "rank": 7,
+          "releaseDate": "1997-05-13",
+          "title": "How To Make Gravy",
+          "url": "https://music.apple.com/au/album/how-to-make-gravy/1440745546?i=1440746585"
+        },
+        {
           "artist": "Wham!",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/100x100bb.jpg",
           "id": "282658482",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "1984-01-01",
           "title": "Last Christmas",
           "url": "https://music.apple.com/au/album/last-christmas/282658449?i=282658482"
@@ -241,19 +127,10 @@
           "artist": "Tate McRae",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
           "id": "6822497774",
-          "rank": 8,
+          "rank": 9,
           "releaseDate": "2026-10-15",
           "title": "Housewife",
           "url": "https://music.apple.com/au/album/housewife/6822497770?i=6822497774"
-        },
-        {
-          "artist": "Paul Kelly",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/fd/08/abfd087c-13a8-663f-0cb7-c7b53053478d/10UMGIM29133.rgb.jpg/100x99bb.jpg",
-          "id": "1440746585",
-          "rank": 9,
-          "releaseDate": "1997-05-13",
-          "title": "How To Make Gravy",
-          "url": "https://music.apple.com/au/album/how-to-make-gravy/1440745546?i=1440746585"
         },
         {
           "artist": "The Ronettes",
@@ -268,7 +145,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 21 Dec 2026 10:27:19 +0000",
+        "observedAt": "Tue, 22 Dec 2026 10:05:01 +0000",
         "provider": "Apple Music",
         "territory": "AU",
         "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/10/songs.json"
@@ -276,9 +153,9 @@
       "title": "Top Songs"
     }
   },
-  "contentHash": "45ec1b7c79fffcfa24c15444ed03b53bb6b3520f073e830389db6abfbea8c7e5",
+  "contentHash": "3907206c0fb9ecab24b6aa496afb6b1f867dbedcfe2dabc48e1c1a6ddf9c6006",
   "country": "AU",
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T10:27:17Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T10:04:59Z",
   "schemaVersion": 1
 }

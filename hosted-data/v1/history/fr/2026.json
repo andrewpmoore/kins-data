@@ -272,12 +272,22 @@
             }
           ],
           "startDate": "2026-11-29"
+        },
+        {
+          "endDate": "2026-12-26",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Avengers: Doomsday"
+            }
+          ],
+          "startDate": "2026-12-20"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "FR",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=FR"
@@ -407,12 +417,23 @@
             }
           ],
           "startDate": "2026-11-27"
+        },
+        {
+          "endDate": "2026-12-24",
+          "items": [
+            {
+              "artist": "L2B",
+              "rank": 1,
+              "title": "Dedans"
+            }
+          ],
+          "startDate": "2026-12-18"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-11",
+        "observedAt": "2026-12-18",
         "provider": "Wikipedia contributors",
         "territory": "FR",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_singles_in_France"
@@ -420,7 +441,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "d0f912325be2253b232320ceeef379f392757f72c99d72fb87b7667c5ce7db6a",
+  "contentHash": "29676057201786c8750b22845e923bba1547b8d0bd5ff007cde6e57d56b228a3",
   "country": "fr",
   "schemaVersion": 1,
   "year": 2026

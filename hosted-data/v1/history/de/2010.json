@@ -217,7 +217,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "DE",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=DE"
@@ -426,7 +426,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "c3926d16b65679982dd899b901c0c07bee504373a24c6fe4b860abbe987f128a",
+  "contentHash": "5fd84d2a3b572e3033ddab1f0ec1a9287c5099f63ea42619fd3a5cfe907c87f6",
   "country": "de",
   "schemaVersion": 1,
   "year": 2010

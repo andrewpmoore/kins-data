@@ -227,7 +227,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -733,7 +733,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "a43b7f4c0318d848caac11b8dca6288cb048267622905dad22a24fdd23a41efc",
+  "contentHash": "fb3c8af0ac5312e9ecd7ae668c7e2fb300c5b5c4f8b8257155e4936dfbca0181",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1975

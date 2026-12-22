@@ -252,12 +252,22 @@
             }
           ],
           "startDate": "2026-11-29"
+        },
+        {
+          "endDate": "2026-12-26",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Avengers: Doomsday"
+            }
+          ],
+          "startDate": "2026-12-20"
         }
       ],
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "ES",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=ES"
@@ -466,7 +476,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "fac589731155fdd0eaedc56e7e7fe0932ce5d017f1c1ddf9d8db487f0ab84d4b",
+  "contentHash": "f67764b5ebb06913102a8ba94c76d788df6ed1963ba2897fbb05a93910e27d3e",
   "country": "es",
   "schemaVersion": 1,
   "year": 2026

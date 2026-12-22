@@ -267,7 +267,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -905,7 +905,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "3515c068907c74cb05f19cf5badb535023584b8ec5fa002919180805eaa1891b",
+  "contentHash": "5bda2ab28c0520da12fb38531b18b9b2304756b65c1132df5d79061235177103",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1976

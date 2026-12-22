@@ -67,7 +67,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -331,7 +331,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "befd374a1d86f0e27600793e44ffc93a7787c358b27f5e92aab95c73147b0032",
+  "contentHash": "fe17683a90760106b8c06be77ef791f1e559bb81646e9595d5ba6acacff69b94",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1987

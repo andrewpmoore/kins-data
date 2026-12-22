@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 21 Dec 2026 10:27:19 +0000",
+        "observedAt": "Tue, 22 Dec 2026 10:05:02 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-21T10:27:17Z",
+        "observedAt": "2026-12-22T10:04:59Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "65f939d7b8c02b88661b9e0f924adef9ace58a9aaf0e2d43c0011abdf1442c0c",
+  "contentHash": "6215d34285ffcc2d11a223675a25cad53baf44a3a1e3065f37b561629f84fb45",
   "country": "IE",
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T10:27:17Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T10:04:59Z",
   "schemaVersion": 1
 }

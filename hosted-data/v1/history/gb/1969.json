@@ -327,7 +327,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -932,7 +932,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "a8109a6f654445b8e48515f28853b5726d464a73ae1dd672df3dc4d7bb547f5a",
+  "contentHash": "94be09f44e4c076c000300c97992bd5c127221980fa4927cbc2bee5f264fca0e",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1969

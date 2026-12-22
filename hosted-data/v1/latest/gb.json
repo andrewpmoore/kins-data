@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-21T10:27:17Z",
+        "observedAt": "2026-12-22T10:04:59Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -233,7 +233,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 21 Dec 2026 10:27:18 +0000",
+        "observedAt": "Tue, 22 Dec 2026 10:05:00 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-21T10:27:17Z",
+        "observedAt": "2026-12-22T10:04:59Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "c70cd07163783858918afb645c9bd22575bb7bd83f63051b1d90ceca548c5f66",
+  "contentHash": "fe921be57eb30650ee6d8e0aa3d8a65a3c1810c5dffef6d2bfdec2c2f737dda5",
   "country": "GB",
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T10:27:17Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T10:04:59Z",
   "schemaVersion": 1
 }

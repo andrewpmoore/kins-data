@@ -277,7 +277,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -772,7 +772,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "0a6cc2366d1512cace10c0f9cc89666b73f67dc2683db5e93c2e5e9ff14fb4bb",
+  "contentHash": "7c0bf636ddfa84190ec29431463fc7fdb376f437bab627e96da4a410a0dd9207",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1971

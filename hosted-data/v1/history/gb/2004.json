@@ -327,7 +327,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -690,7 +690,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "34ab0e1818d34f037348794b6084198b7b817867f96ab3de26f82b0034339cf7",
+  "contentHash": "9cdf676d8c2d4609b4ef79a8e482f0867d5b5817c1f91ca88b40ba26fedaefc9",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2004

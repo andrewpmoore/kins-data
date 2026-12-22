@@ -31,13 +31,13 @@
           "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6803864930",
+          "artist": "Tiakola & Jorja Smith",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/43/1c/8d431c7d-6d86-f830-d914-0a18c497e02a/1200214616663.jpg/100x100bb.jpg",
+          "id": "6809755256",
           "rank": 4,
-          "releaseDate": "2026-09-04",
-          "title": "12",
-          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
+          "releaseDate": "2026-09-23",
+          "title": "Jet Lag",
+          "url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256"
         },
         {
           "artist": "Tiakola",
@@ -49,31 +49,31 @@
           "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
         },
         {
-          "artist": "Tiakola & Jorja Smith",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/43/1c/8d431c7d-6d86-f830-d914-0a18c497e02a/1200214616663.jpg/100x100bb.jpg",
-          "id": "6809755256",
+          "artist": "Mauvais Djo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
+          "id": "6803864930",
           "rank": 6,
-          "releaseDate": "2026-09-23",
-          "title": "Jet Lag",
-          "url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256"
-        },
-        {
-          "artist": "Mous-K & Lagui",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
-          "id": "6830218966",
-          "rank": 7,
-          "releaseDate": "2026-12-04",
-          "title": "Gandhi",
-          "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
+          "releaseDate": "2026-09-04",
+          "title": "12",
+          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
         },
         {
           "artist": "Vacra & La Rvfleuze",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/50/f0/8350f0d2-eb4f-c247-5294-b5bdcb550c7e/cover.jpg/100x100bb.jpg",
           "id": "6809781929",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2026-09-18",
           "title": "Fille à Papa",
           "url": "https://music.apple.com/fr/album/fille-a-papa/6809781922?i=6809781929"
+        },
+        {
+          "artist": "Mous-K & Lagui",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
+          "id": "6830218966",
+          "rank": 8,
+          "releaseDate": "2026-12-04",
+          "title": "Gandhi",
+          "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
         },
         {
           "artist": "Ninho",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/fr/album/sur-paname/1565400560?i=1565402015"
         },
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
+          "artist": "Le Crime & TK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/6a/66/946a666c-c14b-f778-f79e-81c2a40d0ca7/cover.jpg/100x100bb.jpg",
+          "id": "6773819547",
           "rank": 10,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/fr/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+          "releaseDate": "2026-06-11",
+          "title": "Bodycount",
+          "url": "https://music.apple.com/fr/album/bodycount/6773818926?i=6773819547"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 21 Dec 2026 10:27:21 +0000",
+        "observedAt": "Tue, 22 Dec 2026 10:05:03 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-21T10:27:17Z",
+        "observedAt": "2026-12-22T10:04:59Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "58fd2a0ee7b497122aea2556cbd8116853f84625bf96c209957ec7f8795a76d9",
+  "contentHash": "3584ee5fe8fd9e70a03ed3e885f698716f6d1b0c31e16b03842c1c50fb49bfb9",
   "country": "FR",
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T10:27:17Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T10:04:59Z",
   "schemaVersion": 1
 }

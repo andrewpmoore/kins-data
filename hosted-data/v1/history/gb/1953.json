@@ -247,7 +247,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -478,7 +478,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "8094965af8ada9a1307f0a946df21c84f8cc4326fba96c12faaa01b4ac3e2b3c",
+  "contentHash": "3edc3c06a37945761d1db58b73bc7d790d695518dac1c9b4c9fc565858a29581",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1953

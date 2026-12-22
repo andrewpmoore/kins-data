@@ -267,7 +267,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-13",
+        "observedAt": "2026-12-20",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -1224,7 +1224,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "efd82624dbae84ec85ad9f806be08527bf157d01b26c6ba95ab4cbeff404c71a",
+  "contentHash": "03fecf3b41b1ebbec6ce78038b8debc7bb3210cbacb425eab8fdcbabbe77cb81",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1961
