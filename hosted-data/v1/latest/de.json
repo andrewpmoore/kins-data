@@ -32,30 +32,30 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
           "rank": 4,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/de/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
-        },
-        {
-          "artist": "Shakin' Stevens",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
-          "id": "347010852",
-          "rank": 5,
-          "releaseDate": "1985-11-25",
-          "title": "Merry Christmas Everyone",
-          "url": "https://music.apple.com/de/album/merry-christmas-everyone/347010666?i=347010852"
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/de/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
         },
         {
           "artist": "Sia",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/100x100bb.jpg",
           "id": "1440098017",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2017-11-09",
           "title": "Snowman",
           "url": "https://music.apple.com/de/album/snowman/1440098012?i=1440098017"
+        },
+        {
+          "artist": "Shakin' Stevens",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
+          "id": "347010852",
+          "rank": 6,
+          "releaseDate": "1985-11-25",
+          "title": "Merry Christmas Everyone",
+          "url": "https://music.apple.com/de/album/merry-christmas-everyone/347010666?i=347010852"
         },
         {
           "artist": "Melanie Thornton",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 22 Dec 2026 10:05:03 +0000",
+        "observedAt": "Wed, 23 Dec 2026 09:53:26 +0000",
         "provider": "Apple Music",
         "territory": "DE",
         "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
-        "observedAt": "2026-12-22T10:04:59Z",
+        "observedAt": "2026-12-23T09:53:24Z",
         "provider": "Gesellschaft für deutsche Sprache",
         "territory": "DE",
         "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "3021e6edacdd2b33652ba7690ca57d0e8b321526fa7a1f76235ad77d6faeaf97",
+  "contentHash": "826566dcc667d71def5af19ad1ac858974652c4d12908eb97b759a109886050d",
   "country": "DE",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T10:04:59Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T09:53:24Z",
   "schemaVersion": 1
 }

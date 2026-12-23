@@ -4,22 +4,22 @@
       "id": "cinetel-national-week-2026-12-20",
       "items": [
         {
-          "admissions": 1782413,
+          "admissions": 1782593,
           "countryOfOrigin": "GBR",
           "distributor": "WALT DISNEY S.M.P. ITALIA",
           "rank": 1,
           "releaseDate": "2026-12-16",
           "title": "AVENGERS: DOOMSDAY",
-          "weekendGrossEUR": 15990306.69
+          "weekendGrossEUR": 15991579.69
         },
         {
-          "admissions": 339383,
+          "admissions": 338624,
           "countryOfOrigin": "USA",
           "distributor": "WARNER BROS. ITALIA",
           "rank": 2,
           "releaseDate": "2026-12-16",
           "title": "DUNE - PARTE TRE",
-          "weekendGrossEUR": 3099141.37
+          "weekendGrossEUR": 3089981.87
         },
         {
           "admissions": 250263,
@@ -31,13 +31,13 @@
           "weekendGrossEUR": 1891710.26
         },
         {
-          "admissions": 67669,
+          "admissions": 67709,
           "countryOfOrigin": "COP",
           "distributor": "01 DISTRIBUTION",
           "rank": 4,
           "releaseDate": "2026-12-03",
           "title": "SUCCEDERA' QUESTA NOTTE",
-          "weekendGrossEUR": 486815.4
+          "weekendGrossEUR": 487105.4
         },
         {
           "admissions": 67004,
@@ -49,13 +49,13 @@
           "weekendGrossEUR": 331625.02
         },
         {
-          "admissions": 36103,
+          "admissions": 36138,
           "countryOfOrigin": "USA",
           "distributor": "WALT DISNEY S.M.P. ITALIA",
           "rank": 6,
           "releaseDate": "2026-11-26",
           "title": "HEXE: IL REGNO DELLE STREGHE",
-          "weekendGrossEUR": 263555.72
+          "weekendGrossEUR": 263765.72
         },
         {
           "admissions": 36812,
@@ -76,13 +76,13 @@
           "weekendGrossEUR": 225885.8
         },
         {
-          "admissions": 22691,
+          "admissions": 22628,
           "countryOfOrigin": "GBR",
           "distributor": "FANDANGO",
           "rank": 9,
           "releaseDate": "2026-12-09",
           "title": "I SWEAR – È PIÚ FORTE DI ME",
-          "weekendGrossEUR": 156137.25
+          "weekendGrossEUR": 155674.25
         },
         {
           "admissions": 18535,
@@ -202,7 +202,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 22 Dec 2026 10:05:04 +0000",
+        "observedAt": "Wed, 23 Dec 2026 09:53:27 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "648dce792b36d1281a8e9e73ff9a031c09576b3464dffad84e361468fabf6253",
+  "contentHash": "a958689074a31509fd622e50ad0c7449aea3b4422caaf5f90d0901e1602e5133",
   "country": "IT",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T10:04:59Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T09:53:24Z",
   "schemaVersion": 1
 }

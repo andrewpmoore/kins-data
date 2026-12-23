@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-22T10:04:59Z",
+        "observedAt": "2026-12-23T09:53:24Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -204,12 +204,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
           "rank": 8,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
         },
         {
           "artist": "Ariana Grande",
@@ -233,7 +233,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 22 Dec 2026 10:05:00 +0000",
+        "observedAt": "Wed, 23 Dec 2026 09:53:24 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-22T10:04:59Z",
+        "observedAt": "2026-12-23T09:53:24Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "fe921be57eb30650ee6d8e0aa3d8a65a3c1810c5dffef6d2bfdec2c2f737dda5",
+  "contentHash": "be01aea77991bf614551cbd40a738748b7440c011346a07f003a8f06565b3dca",
   "country": "GB",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T10:04:59Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T09:53:24Z",
   "schemaVersion": 1
 }

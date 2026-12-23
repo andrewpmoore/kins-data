@@ -49,40 +49,40 @@
           "url": "https://music.apple.com/ie/album/step-into-christmas/1484997755?i=1484999360"
         },
         {
+          "artist": "Michael Bublé",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
+          "rank": 6,
+          "releaseDate": "2011-10-14",
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+        },
+        {
           "artist": "Kelly Clarkson",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
           "id": "1537216368",
-          "rank": 6,
+          "rank": 7,
           "releaseDate": "2013-10-25",
           "title": "Underneath the Tree",
           "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
-          "rank": 7,
-          "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "artist": "Chris Rea",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+          "id": "1309544023",
+          "rank": 8,
+          "releaseDate": "1986-01-01",
+          "title": "Driving Home for Christmas",
+          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
         },
         {
           "artist": "Ariana Grande",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
           "id": "1444319982",
-          "rank": 8,
+          "rank": 9,
           "releaseDate": "2013-12-13",
           "title": "Santa Tell Me",
           "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
-        },
-        {
-          "artist": "Chris Rea",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
-          "id": "1309544023",
-          "rank": 9,
-          "releaseDate": "1986-01-01",
-          "title": "Driving Home for Christmas",
-          "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
         },
         {
           "artist": "Band Aid",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 22 Dec 2026 10:05:02 +0000",
+        "observedAt": "Wed, 23 Dec 2026 09:53:25 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-22T10:04:59Z",
+        "observedAt": "2026-12-23T09:53:24Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "6215d34285ffcc2d11a223675a25cad53baf44a3a1e3065f37b561629f84fb45",
+  "contentHash": "a5a4bf3378713b24b2b93c2d9474e2ff723e997bcd49f4eb2071025b21285a3f",
   "country": "IE",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T10:04:59Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T09:53:24Z",
   "schemaVersion": 1
 }

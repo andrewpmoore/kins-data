@@ -305,19 +305,19 @@
           "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         },
         {
-          "artist": "Jonas Brothers",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/100x100bb.jpg",
-          "id": "1485796558",
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
           "rank": 10,
-          "releaseDate": "2019-11-08",
-          "title": "Like It's Christmas",
-          "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558"
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 22 Dec 2026 10:05:00 +0000",
+        "observedAt": "Wed, 23 Dec 2026 09:53:24 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -451,7 +451,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-22T10:04:59Z",
+        "observedAt": "2026-12-23T09:53:24Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -460,9 +460,9 @@
       "year": 2025
     }
   },
-  "contentHash": "fa52f53f04afb6d361f6e1fb4d3bc59e6c8bdf30494a3a67b5a2cf28f4b52bb1",
+  "contentHash": "6c8c44c06d70ac3f1470eef08103ea8582525935aac67e161bc367e8db2a3253",
   "country": "US",
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T10:04:59Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T09:53:24Z",
   "schemaVersion": 1
 }
