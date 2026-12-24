@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/es/album/soy-mejor-2-0/6832586454?i=6832586470"
         },
         {
-          "artist": "Lucho RK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
-          "id": "6817338657",
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
           "rank": 10,
-          "releaseDate": "2026-10-09",
-          "title": "RIGHT NOW",
-          "url": "https://music.apple.com/es/album/right-now/6817338538?i=6817338657"
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/es/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 23 Dec 2026 09:53:26 +0000",
+        "observedAt": "Thu, 24 Dec 2026 10:14:21 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-23T09:53:24Z",
+        "observedAt": "2026-12-24T10:14:17Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "82c045658e5a9e0ba75e717c34d2418aea6a4eeeb170da80239abd4cc30b0fe6",
+  "contentHash": "bf6ae587952f796445d420a94c2788f6e5810e03ec0e44cd0e22eaba3f51bd47",
   "country": "ES",
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:53:24Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T10:14:17Z",
   "schemaVersion": 1
 }

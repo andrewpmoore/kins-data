@@ -577,12 +577,23 @@
             }
           ],
           "startDate": "2026-12-17"
+        },
+        {
+          "endDate": "2026-12-30",
+          "items": [
+            {
+              "artist": "Elton John and CMAT",
+              "rank": 1,
+              "title": "Step into Christmas"
+            }
+          ],
+          "startDate": "2026-12-24"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-17",
+        "observedAt": "2026-12-24",
         "provider": "Wikipedia contributors",
         "territory": "GB",
         "url": "https://en.wikipedia.org/wiki/Lists_of_UK_Singles_Chart_number_ones"
@@ -590,7 +601,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "a966b332d87f4727764218881ebcd9d34e361f0eca541490350d70f8aa3ea8f0",
+  "contentHash": "961ca7faab19f94ec17db1e9be0e78d869735e994478a98f16baf65831758c9a",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2026

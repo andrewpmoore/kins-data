@@ -50,30 +50,30 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874211",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854831",
           "rank": 6,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
-        },
-        {
-          "artist": "Kelly Clarkson",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
-          "id": "1537216368",
-          "rank": 7,
-          "releaseDate": "2013-10-25",
-          "title": "Underneath the Tree",
-          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
           "artist": "Chris Rea",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
           "id": "1309544023",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "1986-01-01",
           "title": "Driving Home for Christmas",
           "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 8,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
           "artist": "Ariana Grande",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 23 Dec 2026 09:53:25 +0000",
+        "observedAt": "Thu, 24 Dec 2026 10:14:20 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-23T09:53:24Z",
+        "observedAt": "2026-12-24T10:14:17Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "a5a4bf3378713b24b2b93c2d9474e2ff723e997bcd49f4eb2071025b21285a3f",
+  "contentHash": "f5b6990a780dfb6f8d1557d969c12ad63e876c2cb8ea50e75fd563cdc0a5606c",
   "country": "IE",
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:53:24Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T10:14:17Z",
   "schemaVersion": 1
 }

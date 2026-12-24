@@ -14,12 +14,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874211",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854831",
           "rank": 2,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "url": "https://music.apple.com/ca/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
           "artist": "Wham!",
@@ -86,18 +86,18 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874220",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854837",
           "rank": 10,
           "releaseDate": "2011-10-14",
           "title": "Holly Jolly Christmas",
-          "url": "https://music.apple.com/ca/album/holly-jolly-christmas/1831874210?i=1831874220"
+          "url": "https://music.apple.com/ca/album/holly-jolly-christmas/669854820?i=669854837"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 23 Dec 2026 09:53:24 +0000",
+        "observedAt": "Thu, 24 Dec 2026 10:14:19 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-23T09:53:24Z",
+        "observedAt": "2026-12-24T10:14:17Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "57efc3169b510701ede6e28be976fe98be55ef9e0f90bd7872fb6a980d7b4601",
+  "contentHash": "9782c355cabff29369359f82009ca4e931e087cd3dd0acae942a74e67e36ccbf",
   "country": "CA",
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:53:24Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T10:14:17Z",
   "schemaVersion": 1
 }
