@@ -1,0 +1,268 @@
+{
+  "charts": {
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 1,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/es/album/last-christmas-single-version/202117886?i=202117984"
+        },
+        {
+          "artist": "Mariah Carey",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
+          "id": "585972803",
+          "rank": 2,
+          "releaseDate": "1994-10-28",
+          "title": "All I Want for Christmas Is You",
+          "url": "https://music.apple.com/es/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+        },
+        {
+          "artist": "Lucho RK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/ca/0d/1bca0dcb-fa2d-df63-46c5-5accb98d45b3/1200220209156.jpg/100x100bb.jpg",
+          "id": "6817338561",
+          "rank": 3,
+          "releaseDate": "2026-10-09",
+          "title": "RETRICA",
+          "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
+        },
+        {
+          "artist": "Niña Pastori",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e3/d2/40e3d2bd-9780-3ee0-d891-b38a554cc414/196872404715.jpg/100x100bb.jpg",
+          "id": "1771047743",
+          "rank": 4,
+          "releaseDate": "2024-10-31",
+          "title": "Palillos y Panderos",
+          "url": "https://music.apple.com/es/album/palillos-y-panderos/1771047604?i=1771047743"
+        },
+        {
+          "artist": "KAROL G, Judeline & rusowsky",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+          "id": "6796864754",
+          "rank": 5,
+          "releaseDate": "2026-08-05",
+          "title": "BbY WOW",
+          "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
+        },
+        {
+          "artist": "Quevedo & Elvis Crespo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/e5/bf/56e5bfea-2071-1224-1c62-f6119195a949/8718521173821.jpg/100x100bb.jpg",
+          "id": "1894272112",
+          "rank": 6,
+          "releaseDate": "2026-04-23",
+          "title": "LA GRACIOSA",
+          "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 7,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/es/album/underneath-the-tree/1537216364?i=1537216368"
+        },
+        {
+          "artist": "Cyril Kamer",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/fe/47/7ffe477d-2b01-f06d-908c-67bae56bf0bf/1200220627783.jpg/100x100bb.jpg",
+          "id": "6845602063",
+          "rank": 8,
+          "releaseDate": "2026-12-18",
+          "title": "Megan Foxxx",
+          "url": "https://music.apple.com/es/album/megan-foxxx/6845601718?i=6845602063"
+        },
+        {
+          "artist": "Michael Bublé",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
+          "rank": 9,
+          "releaseDate": "2011-10-14",
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/es/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+        },
+        {
+          "artist": "Bobby Helms",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+          "id": "1358462132",
+          "rank": 10,
+          "releaseDate": "1957-12-02",
+          "title": "Jingle Bell Rock",
+          "url": "https://music.apple.com/es/album/jingle-bell-rock/1358462130?i=1358462132"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Fri, 25 Dec 2026 10:23:39 +0000",
+        "provider": "Apple Music",
+        "territory": "ES",
+        "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
+      },
+      "title": "Top canciones"
+    },
+    "names": {
+      "id": "ine-spain-newborn-names",
+      "items": [
+        {
+          "category": "boy",
+          "count": 3142,
+          "name": "Mateo",
+          "rank": 1,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2653,
+          "name": "Hugo",
+          "rank": 2,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2620,
+          "name": "Martin",
+          "rank": 3,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2318,
+          "name": "Leo",
+          "rank": 4,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2289,
+          "name": "Manuel",
+          "rank": 5,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2211,
+          "name": "Lucas",
+          "rank": 6,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2129,
+          "name": "Pablo",
+          "rank": 7,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 2048,
+          "name": "Alejandro",
+          "rank": 8,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1909,
+          "name": "Enzo",
+          "rank": 9,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "count": 1901,
+          "name": "Alvaro",
+          "rank": 10,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "girl",
+          "count": 3569,
+          "name": "Sofia",
+          "rank": 1,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2771,
+          "name": "Lucia",
+          "rank": 2,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2287,
+          "name": "Julia",
+          "rank": 3,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2286,
+          "name": "Martina",
+          "rank": 4,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2208,
+          "name": "Maria",
+          "rank": 5,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2018,
+          "name": "Olivia",
+          "rank": 6,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 2013,
+          "name": "Vega",
+          "rank": 7,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1643,
+          "name": "Carmen",
+          "rank": 8,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1636,
+          "name": "Emma",
+          "rank": 9,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "count": 1590,
+          "name": "Valeria",
+          "rank": 10,
+          "rankGroup": "girl"
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national newborn-name rank and count by sex",
+        "observedAt": "2026-12-25T10:23:35Z",
+        "provider": "Instituto Nacional de Estadística",
+        "territory": "ES",
+        "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "c67dd985c2b21eec6669742212ee459dfa706d2995dbd08131c37f3c271584d4",
+  "country": "ES",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T10:23:35Z",
+  "schemaVersion": 1
+}

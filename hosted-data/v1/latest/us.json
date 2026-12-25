@@ -251,31 +251,31 @@
           "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "The Ronettes",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-          "id": "336037282",
-          "rank": 4,
-          "releaseDate": "1963-11-22",
-          "title": "Sleigh Ride",
-          "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
-        },
-        {
-          "artist": "Gene Autry",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg",
-          "id": "200299291",
-          "rank": 5,
-          "releaseDate": "1949-09-01",
-          "title": "Rudolph the Red-Nosed Reindeer",
-          "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
-        },
-        {
           "artist": "Brenda Lee",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
           "id": "1444032015",
-          "rank": 6,
+          "rank": 4,
           "releaseDate": "1958-01-01",
           "title": "Rockin' Around the Christmas Tree (Single)",
           "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015"
+        },
+        {
+          "artist": "Andy Williams",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
+          "id": "171434594",
+          "rank": 5,
+          "releaseDate": "1963-10-14",
+          "title": "It's the Most Wonderful Time of the Year",
+          "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+        },
+        {
+          "artist": "The Ronettes",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+          "id": "336037282",
+          "rank": 6,
+          "releaseDate": "1963-11-22",
+          "title": "Sleigh Ride",
+          "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282"
         },
         {
           "artist": "Nat \"King\" Cole",
@@ -296,28 +296,28 @@
           "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
         },
         {
-          "artist": "Andy Williams",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
-          "id": "171434594",
+          "artist": "Gene Autry",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg",
+          "id": "200299291",
           "rank": 9,
-          "releaseDate": "1963-10-14",
-          "title": "It's the Most Wonderful Time of the Year",
-          "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+          "releaseDate": "1949-09-01",
+          "title": "Rudolph the Red-Nosed Reindeer",
+          "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291"
         },
         {
-          "artist": "Wham!",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
-          "id": "202117984",
+          "artist": "Burl Ives",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/100x100bb.jpg",
+          "id": "1444213351",
           "rank": 10,
-          "releaseDate": "1984-12-01",
-          "title": "Last Christmas (Single Version)",
-          "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
+          "releaseDate": "1964-11-01",
+          "title": "A Holly Jolly Christmas (Single Version)",
+          "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 24 Dec 2026 10:14:18 +0000",
+        "observedAt": "Fri, 25 Dec 2026 10:23:36 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -451,7 +451,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-24T10:14:17Z",
+        "observedAt": "2026-12-25T10:23:35Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -460,9 +460,9 @@
       "year": 2025
     }
   },
-  "contentHash": "eebef3edf81e8830d18d7cc76d1ca62b08d70b2646ea8d3bcd1ed16d5adf72a9",
+  "contentHash": "2ae7abb5ee732dd68802ca9dce951e805d4ddb456477bc529387e6c16883595b",
   "country": "US",
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T10:14:17Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T10:23:35Z",
   "schemaVersion": 1
 }

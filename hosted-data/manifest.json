@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-24T10:14:17Z",
-  "latestDate": "2026-12-24",
+  "generatedAt": "2026-12-25T10:23:35Z",
+  "latestDate": "2026-12-25",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -148,18 +148,12 @@
       "status": "ok"
     },
     {
-      "detail": "Unable to fetch https://www.istat.it/wp-content/themes/EGPbs5-child/contanomi/nati/index2022.php?type=years&callback=callbackY: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://www.istat.it/wp-content/themes/EGPbs5-child/contanomi/nati/index2022.php?type=years&callback=callbackY']' timed out after 130 seconds",
       "source": "governmentNames/IT",
-      "status": "error"
+      "status": "ok"
     },
     {
       "detail": "latest published annual chart retained until its official replacement",
       "source": "namesFallback/NZ",
-      "status": "carried"
-    },
-    {
-      "detail": "latest published annual chart retained until its official replacement",
-      "source": "namesFallback/IT",
       "status": "carried"
     },
     {

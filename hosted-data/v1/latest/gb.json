@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-24T10:14:17Z",
+        "observedAt": "2026-12-25T10:23:35Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -194,19 +194,10 @@
           "url": "https://music.apple.com/gb/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
-          "rank": 7,
-          "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
-        },
-        {
           "artist": "Leona Lewis",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/db/50/59/db5059dd-0c32-3894-de46-50b2707217ba/dj.arsktdnn.jpg/100x100bb.jpg",
           "id": "731437256",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "2013-11-29",
           "title": "One More Sleep",
           "url": "https://music.apple.com/gb/album/one-more-sleep/731437243?i=731437256"
@@ -215,25 +206,34 @@
           "artist": "Chris Rea",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
           "id": "1309544023",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1986-01-01",
           "title": "Driving Home for Christmas",
           "url": "https://music.apple.com/gb/album/driving-home-for-christmas/1309541739?i=1309544023"
         },
         {
-          "artist": "Ariana Grande",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
-          "id": "1444319982",
+          "artist": "Michael Bublé",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
+          "rank": 9,
+          "releaseDate": "2011-10-14",
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+        },
+        {
+          "artist": "Andy Williams",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
+          "id": "171434594",
           "rank": 10,
-          "releaseDate": "2013-12-13",
-          "title": "Santa Tell Me",
-          "url": "https://music.apple.com/gb/album/santa-tell-me/1444319981?i=1444319982"
+          "releaseDate": "1963-10-14",
+          "title": "It's the Most Wonderful Time of the Year",
+          "url": "https://music.apple.com/gb/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 24 Dec 2026 10:14:18 +0000",
+        "observedAt": "Fri, 25 Dec 2026 10:23:35 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-24T10:14:17Z",
+        "observedAt": "2026-12-25T10:23:35Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "a66254c76aad17b017b34e36115f036a2bef57ab2ae3f33f8c78ddd8bfced901",
+  "contentHash": "214452e5526e17e86725d1d2231ea8708bd4f38c2abeb5a93f09a38768107e66",
   "country": "GB",
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T10:14:17Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T10:23:35Z",
   "schemaVersion": 1
 }

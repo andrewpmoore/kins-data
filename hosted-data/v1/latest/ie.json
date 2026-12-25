@@ -50,12 +50,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
-          "id": "669854831",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
           "rank": 6,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
         },
         {
           "artist": "Chris Rea",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
         },
         {
-          "artist": "Band Aid",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/4f/55/994f5500-c7be-26c5-deff-4e33d9df7ae2/06UMGIM39644.rgb.jpg/100x100bb.jpg",
-          "id": "1445001424",
+          "artist": "Andy Williams",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
+          "id": "171434594",
           "rank": 10,
-          "releaseDate": "1984-12-03",
-          "title": "Do They Know It's Christmas? (Original 1984 Version)",
-          "url": "https://music.apple.com/ie/album/do-they-know-its-christmas-original-1984-version/1445001415?i=1445001424"
+          "releaseDate": "1963-10-14",
+          "title": "It's the Most Wonderful Time of the Year",
+          "url": "https://music.apple.com/ie/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 24 Dec 2026 10:14:20 +0000",
+        "observedAt": "Fri, 25 Dec 2026 10:23:37 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-24T10:14:17Z",
+        "observedAt": "2026-12-25T10:23:35Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "f5b6990a780dfb6f8d1557d969c12ad63e876c2cb8ea50e75fd563cdc0a5606c",
+  "contentHash": "d2ebfc9f029acf4ebe17c004fa1643bd88f4135eff0c0fcec193ca97acca8c13",
   "country": "IE",
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T10:14:17Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T10:23:35Z",
   "schemaVersion": 1
 }
