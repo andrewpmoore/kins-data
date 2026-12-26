@@ -598,7 +598,7 @@
           "startDate": "2026-10-31"
         },
         {
-          "endDate": "2026-12-25",
+          "endDate": "2026-12-31",
           "items": [
             {
               "artist": "Mariah Carey",
@@ -612,7 +612,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-19",
+        "observedAt": "2026-12-26",
         "provider": "Wikipedia contributors",
         "territory": "US",
         "url": "https://en.wikipedia.org/wiki/Lists_of_Billboard_number-one_singles"
@@ -620,7 +620,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "4fe2e9bf8c1941ce00a84ccc90d4c0988ccbd12ebdbceb1e68090afb07db0e36",
+  "contentHash": "128e3888a1081fe73442e555a0b85036795d2d62cb64a289bb7444b42e66341f",
   "country": "us",
   "schemaVersion": 1,
   "year": 2026

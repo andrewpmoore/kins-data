@@ -31,22 +31,22 @@
           "url": "https://music.apple.com/ie/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
-          "artist": "Shakin' Stevens",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
-          "id": "347010852",
-          "rank": 4,
-          "releaseDate": "1985-11-25",
-          "title": "Merry Christmas Everyone",
-          "url": "https://music.apple.com/ie/album/merry-christmas-everyone/347010666?i=347010852"
-        },
-        {
           "artist": "Elton John",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/100x100bb.jpg",
           "id": "1484999360",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "1973-10-05",
           "title": "Step into Christmas",
           "url": "https://music.apple.com/ie/album/step-into-christmas/1484997755?i=1484999360"
+        },
+        {
+          "artist": "Shakin' Stevens",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/100x100bb.jpg",
+          "id": "347010852",
+          "rank": 5,
+          "releaseDate": "1985-11-25",
+          "title": "Merry Christmas Everyone",
+          "url": "https://music.apple.com/ie/album/merry-christmas-everyone/347010666?i=347010852"
         },
         {
           "artist": "Michael Bublé",
@@ -76,28 +76,28 @@
           "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
         },
         {
-          "artist": "Ariana Grande",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
-          "id": "1444319982",
-          "rank": 9,
-          "releaseDate": "2013-12-13",
-          "title": "Santa Tell Me",
-          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
-        },
-        {
           "artist": "Andy Williams",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
           "id": "171434594",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "1963-10-14",
           "title": "It's the Most Wonderful Time of the Year",
           "url": "https://music.apple.com/ie/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+        },
+        {
+          "artist": "Ariana Grande",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
+          "id": "1444319982",
+          "rank": 10,
+          "releaseDate": "2013-12-13",
+          "title": "Santa Tell Me",
+          "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 25 Dec 2026 10:23:37 +0000",
+        "observedAt": "Sat, 26 Dec 2026 09:50:31 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-25T10:23:35Z",
+        "observedAt": "2026-12-26T09:50:29Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "d2ebfc9f029acf4ebe17c004fa1643bd88f4135eff0c0fcec193ca97acca8c13",
+  "contentHash": "27ec7d905591ae9bfa1376b0ba4f74511cd8206af13b516f3756b8cb2090306a",
   "country": "IE",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T10:23:35Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T09:50:29Z",
   "schemaVersion": 1
 }

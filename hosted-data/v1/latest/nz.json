@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-25",
+      "id": "bookhub-nielsen-indie-2026-12-26",
       "items": [
         {
           "category": "Fiction",
@@ -68,7 +68,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-25",
+        "observedAt": "2026-12-26",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
@@ -274,22 +274,22 @@
           "url": "https://music.apple.com/nz/album/last-christmas/282658449?i=282658482"
         },
         {
-          "artist": "Dean Martin",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg",
-          "id": "1440830243",
-          "rank": 7,
-          "releaseDate": "1959-11-16",
-          "title": "Let It Snow! Let It Snow! Let It Snow!",
-          "url": "https://music.apple.com/nz/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
-        },
-        {
           "artist": "Andy Williams",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
           "id": "171434594",
-          "rank": 8,
+          "rank": 7,
           "releaseDate": "1963-10-14",
           "title": "It's the Most Wonderful Time of the Year",
           "url": "https://music.apple.com/nz/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
+        },
+        {
+          "artist": "Dean Martin",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/100x100bb.jpg",
+          "id": "1440830243",
+          "rank": 8,
+          "releaseDate": "1959-11-16",
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "url": "https://music.apple.com/nz/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243"
         },
         {
           "artist": "The Ronettes",
@@ -313,7 +313,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 25 Dec 2026 10:23:38 +0000",
+        "observedAt": "Sat, 26 Dec 2026 09:50:31 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -476,9 +476,9 @@
       "year": 2025
     }
   },
-  "contentHash": "9f8de16310f4b9dac3c605acc04ec481808ad5afd877446de95f79f81d99b8ce",
+  "contentHash": "508889c8bfd0532d88cb47c5cc8992de7d48a87ffea2de4310f97e8098b6bb8d",
   "country": "NZ",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T10:23:35Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T09:50:29Z",
   "schemaVersion": 1
 }

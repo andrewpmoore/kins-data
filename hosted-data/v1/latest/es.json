@@ -31,22 +31,22 @@
           "url": "https://music.apple.com/es/album/retrica/6817338538?i=6817338561"
         },
         {
-          "artist": "Niña Pastori",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e3/d2/40e3d2bd-9780-3ee0-d891-b38a554cc414/196872404715.jpg/100x100bb.jpg",
-          "id": "1771047743",
-          "rank": 4,
-          "releaseDate": "2024-10-31",
-          "title": "Palillos y Panderos",
-          "url": "https://music.apple.com/es/album/palillos-y-panderos/1771047604?i=1771047743"
-        },
-        {
           "artist": "KAROL G, Judeline & rusowsky",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
           "id": "6796864754",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "2026-08-05",
           "title": "BbY WOW",
           "url": "https://music.apple.com/es/album/bby-wow/6796864741?i=6796864754"
+        },
+        {
+          "artist": "Cyril Kamer",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/fe/47/7ffe477d-2b01-f06d-908c-67bae56bf0bf/1200220627783.jpg/100x100bb.jpg",
+          "id": "6845602063",
+          "rank": 5,
+          "releaseDate": "2026-12-18",
+          "title": "Megan Foxxx",
+          "url": "https://music.apple.com/es/album/megan-foxxx/6845601718?i=6845602063"
         },
         {
           "artist": "Quevedo & Elvis Crespo",
@@ -58,22 +58,22 @@
           "url": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
         },
         {
+          "artist": "Niña Pastori",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e3/d2/40e3d2bd-9780-3ee0-d891-b38a554cc414/196872404715.jpg/100x100bb.jpg",
+          "id": "1771047743",
+          "rank": 7,
+          "releaseDate": "2024-10-31",
+          "title": "Palillos y Panderos",
+          "url": "https://music.apple.com/es/album/palillos-y-panderos/1771047604?i=1771047743"
+        },
+        {
           "artist": "Kelly Clarkson",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
           "id": "1537216368",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2013-10-25",
           "title": "Underneath the Tree",
           "url": "https://music.apple.com/es/album/underneath-the-tree/1537216364?i=1537216368"
-        },
-        {
-          "artist": "Cyril Kamer",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/fe/47/7ffe477d-2b01-f06d-908c-67bae56bf0bf/1200220627783.jpg/100x100bb.jpg",
-          "id": "6845602063",
-          "rank": 8,
-          "releaseDate": "2026-12-18",
-          "title": "Megan Foxxx",
-          "url": "https://music.apple.com/es/album/megan-foxxx/6845601718?i=6845602063"
         },
         {
           "artist": "Michael Bublé",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 25 Dec 2026 10:23:39 +0000",
+        "observedAt": "Sat, 26 Dec 2026 09:50:33 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-25T10:23:35Z",
+        "observedAt": "2026-12-26T09:50:29Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "c67dd985c2b21eec6669742212ee459dfa706d2995dbd08131c37f3c271584d4",
+  "contentHash": "32f0252335d32d9c42f6a30ca6605beec030db39aaf37a6d3c309845965b04da",
   "country": "ES",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T10:23:35Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T09:50:29Z",
   "schemaVersion": 1
 }

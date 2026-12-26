@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/fr/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
         },
         {
-          "artist": "Wham!",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
-          "id": "202117984",
-          "rank": 2,
-          "releaseDate": "1984-12-01",
-          "title": "Last Christmas (Single Version)",
-          "url": "https://music.apple.com/fr/album/last-christmas-single-version/202117886?i=202117984"
-        },
-        {
           "artist": "L2B",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/f2/00/b8f2009f-6bb9-cf31-769e-655689770532/26UM1IM40473.rgb.jpg/100x100bb.jpg",
           "id": "6829004300",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2026-11-06",
           "title": "Dedans",
           "url": "https://music.apple.com/fr/album/dedans/6829004154?i=6829004300"
+        },
+        {
+          "artist": "Wham!",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/100x100bb.jpg",
+          "id": "202117984",
+          "rank": 3,
+          "releaseDate": "1984-12-01",
+          "title": "Last Christmas (Single Version)",
+          "url": "https://music.apple.com/fr/album/last-christmas-single-version/202117886?i=202117984"
         },
         {
           "artist": "Andy Williams",
@@ -58,46 +58,46 @@
           "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
         },
         {
+          "artist": "Bouss",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
+          "id": "6841193829",
+          "rank": 7,
+          "releaseDate": "2026-10-16",
+          "title": "Naomi Campbell",
+          "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
+        },
+        {
           "artist": "Sia",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/100x100bb.jpg",
           "id": "1440098017",
-          "rank": 7,
+          "rank": 8,
           "releaseDate": "2017-11-09",
           "title": "Snowman",
           "url": "https://music.apple.com/fr/album/snowman/1440098012?i=1440098017"
         },
         {
-          "artist": "José Feliciano",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg",
-          "id": "255615879",
-          "rank": 8,
-          "releaseDate": "1970-11-01",
-          "title": "Feliz Navidad",
-          "url": "https://music.apple.com/fr/album/feliz-navidad/255615877?i=255615879"
+          "artist": "Tiakola & Jorja Smith",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/43/1c/8d431c7d-6d86-f830-d914-0a18c497e02a/1200214616663.jpg/100x100bb.jpg",
+          "id": "6809755256",
+          "rank": 9,
+          "releaseDate": "2026-09-23",
+          "title": "Jet Lag",
+          "url": "https://music.apple.com/fr/album/jet-lag/6809754889?i=6809755256"
         },
         {
           "artist": "Tiakola",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/7b/bf/0c7bbfe2-0a42-02ce-e4b4-3e065023cf05/ticket.kplujxum.jpg/100x100bb.jpg",
           "id": "6775967738",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2026-06-12",
           "title": "Mélo Décalé",
           "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
-        },
-        {
-          "artist": "Bouss",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
-          "id": "6841193829",
-          "rank": 10,
-          "releaseDate": "2026-10-16",
-          "title": "Naomi Campbell",
-          "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 25 Dec 2026 10:23:38 +0000",
+        "observedAt": "Sat, 26 Dec 2026 09:50:32 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-25T10:23:35Z",
+        "observedAt": "2026-12-26T09:50:29Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "74671ab13fd43a5046a1d6b859401f0ada79649c94be3f42459318464cce98a5",
+  "contentHash": "3312efe2c73508cf2ab941ff180e5c6b3da78cd142705c70efa4738193d6f8dd",
   "country": "FR",
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T10:23:35Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T09:50:29Z",
   "schemaVersion": 1
 }
