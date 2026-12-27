@@ -129,7 +129,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "Friday-to-Sunday theatrical box-office gross in pounds sterling",
-        "observedAt": "2026-12-26T09:50:29Z",
+        "observedAt": "2026-12-27T10:10:52Z",
         "provider": "British Film Institute",
         "territory": "GB",
         "url": "https://www.bfi.org.uk/industry-data-insights/weekend-box-office-figures"
@@ -203,22 +203,22 @@
           "url": "https://music.apple.com/gb/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
         },
         {
-          "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874211",
-          "rank": 8,
-          "releaseDate": "2011-10-14",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
-        },
-        {
           "artist": "Leona Lewis",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/db/50/59/db5059dd-0c32-3894-de46-50b2707217ba/dj.arsktdnn.jpg/100x100bb.jpg",
           "id": "731437256",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2013-11-29",
           "title": "One More Sleep",
           "url": "https://music.apple.com/gb/album/one-more-sleep/731437243?i=731437256"
+        },
+        {
+          "artist": "Michael Bublé",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+          "id": "1831874211",
+          "rank": 9,
+          "releaseDate": "2011-10-14",
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "url": "https://music.apple.com/gb/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
         },
         {
           "artist": "Chris Rea",
@@ -233,7 +233,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sat, 26 Dec 2026 09:50:29 +0000",
+        "observedAt": "Sun, 27 Dec 2026 10:10:53 +0000",
         "provider": "Apple Music",
         "territory": "GB",
         "url": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/songs.json"
@@ -387,7 +387,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "England and Wales birth-name rank by sex; counts below three suppressed",
-        "observedAt": "2026-12-26T09:50:29Z",
+        "observedAt": "2026-12-27T10:10:52Z",
         "provider": "Office for National Statistics",
         "territory": "GB",
         "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesinenglandandwalesfrom1996"
@@ -396,9 +396,9 @@
       "year": 2025
     }
   },
-  "contentHash": "40cab80b36d10b428b02b8ca838fd58b685a63b5fd8c310bbd9606ca5a67ce1f",
+  "contentHash": "f568be7699a5c984af80412361c431bfe56208637701ad990243cc16a8d2bdc2",
   "country": "GB",
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T09:50:29Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T10:10:52Z",
   "schemaVersion": 1
 }
