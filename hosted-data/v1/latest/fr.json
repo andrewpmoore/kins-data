@@ -49,55 +49,55 @@
           "url": "https://music.apple.com/fr/album/m%C3%A9lo-d%C3%A9cal%C3%A9/6775967737?i=6775967738"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6803864930",
-          "rank": 6,
-          "releaseDate": "2026-09-04",
-          "title": "12",
-          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
-        },
-        {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 7,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/fr/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "Lagui & Freeze Corleone",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/9f/41/dc9f41a4-3a18-57e3-68c5-f080e8e03efa/cover.jpg/100x100bb.jpg",
           "id": "6842508048",
-          "rank": 8,
+          "rank": 6,
           "releaseDate": "2026-12-23",
           "title": "Matcha",
           "url": "https://music.apple.com/fr/album/matcha/6842508036?i=6842508048"
         },
         {
+          "artist": "Mauvais Djo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/3c/37/f43c3795-a208-9f15-759e-35742017484f/26UM1IM07939.rgb.jpg/100x100bb.jpg",
+          "id": "6803864930",
+          "rank": 7,
+          "releaseDate": "2026-09-04",
+          "title": "12",
+          "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
+        },
+        {
           "artist": "Le Crime & TK",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/6a/66/946a666c-c14b-f778-f79e-81c2a40d0ca7/cover.jpg/100x100bb.jpg",
           "id": "6773819547",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-06-12",
           "title": "Bodycount",
           "url": "https://music.apple.com/fr/album/bodycount/6773818926?i=6773819547"
         },
         {
-          "artist": "Mauvais Djo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/76/33/1f7633e7-aa04-9d0c-3a44-c848744ee4c3/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-          "id": "6812268638",
+          "artist": "Mous-K & Lagui",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
+          "id": "6830218966",
+          "rank": 9,
+          "releaseDate": "2026-12-04",
+          "title": "Gandhi",
+          "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
+        },
+        {
+          "artist": "Vacra & La Rvfleuze",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/50/f0/8350f0d2-eb4f-c247-5294-b5bdcb550c7e/cover.jpg/100x100bb.jpg",
+          "id": "6809781929",
           "rank": 10,
-          "releaseDate": "2026-09-04",
-          "title": "4",
-          "url": "https://music.apple.com/fr/album/4/6812268278?i=6812268638"
+          "releaseDate": "2026-09-18",
+          "title": "Fille à Papa",
+          "url": "https://music.apple.com/fr/album/fille-a-papa/6809781922?i=6809781929"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 27 Dec 2026 10:10:56 +0000",
+        "observedAt": "Mon, 28 Dec 2026 11:18:30 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-27T10:10:52Z",
+        "observedAt": "2026-12-28T11:18:27Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "584e34e12318464053bc2b8c8803d6518c3bd0f5f18bc046108f8e9214c8b3f6",
+  "contentHash": "11402ebb61d6c3b4dc634d78bf2e21d6abbb2c7fc49a6841ae6ec6b388750e9d",
   "country": "FR",
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T10:10:52Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T11:18:27Z",
   "schemaVersion": 1
 }

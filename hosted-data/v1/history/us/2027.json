@@ -1,5 +1,29 @@
 {
   "charts": {
+    "movies": {
+      "id": "legacy-national-number-one-film",
+      "periods": [
+        {
+          "endDate": "2027-01-02",
+          "items": [
+            {
+              "rank": 1,
+              "title": "Avengers: Doomsday"
+            }
+          ],
+          "startDate": "2027-01-01"
+        }
+      ],
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
+        "observedAt": "2026-12-27",
+        "provider": "Box Office Mojo / Wikipedia contributors",
+        "territory": "US",
+        "url": "https://www.boxofficemojo.com/weekend/by-year/"
+      },
+      "title": "Historical number-one box office film"
+    },
     "music": {
       "id": "legacy-national-number-one-single",
       "periods": [
@@ -26,7 +50,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "634fcd1cf850eafe3b2588e236fe8617a03327361097350ac2a782f309433b17",
+  "contentHash": "09dd8c62b850eb75ec02163117ceb7107966223a6be91264fed258e9acead5a9",
   "country": "us",
   "schemaVersion": 1,
   "year": 2027

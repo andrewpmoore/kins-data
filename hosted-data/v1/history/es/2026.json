@@ -463,12 +463,23 @@
             }
           ],
           "startDate": "2026-12-04"
+        },
+        {
+          "endDate": "2026-12-17",
+          "items": [
+            {
+              "artist": "MVRK and Quevedo",
+              "rank": 1,
+              "title": "Otro Hotel"
+            }
+          ],
+          "startDate": "2026-12-11"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-04",
+        "observedAt": "2026-12-11",
         "provider": "Wikipedia contributors",
         "territory": "ES",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Spain)"
@@ -476,7 +487,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "f67764b5ebb06913102a8ba94c76d788df6ed1963ba2897fbb05a93910e27d3e",
+  "contentHash": "dcb39790f5c6572bb3d27f0f7c80e168836a0043cd1835f049fe724a3009109a",
   "country": "es",
   "schemaVersion": 1,
   "year": 2026

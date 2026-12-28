@@ -50,12 +50,12 @@
         },
         {
           "artist": "Michael Bublé",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-          "id": "1831874211",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/100x100bb.jpg",
+          "id": "669854831",
           "rank": 6,
           "releaseDate": "2011-10-14",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211"
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "url": "https://music.apple.com/ie/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831"
         },
         {
           "artist": "Chris Rea",
@@ -67,19 +67,10 @@
           "url": "https://music.apple.com/ie/album/driving-home-for-christmas/1309541739?i=1309544023"
         },
         {
-          "artist": "Kelly Clarkson",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
-          "id": "1537216368",
-          "rank": 8,
-          "releaseDate": "2013-10-25",
-          "title": "Underneath the Tree",
-          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
-        },
-        {
           "artist": "Andy Williams",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/100x100bb.jpg",
           "id": "171434594",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "1963-10-14",
           "title": "It's the Most Wonderful Time of the Year",
           "url": "https://music.apple.com/ie/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594"
@@ -88,16 +79,25 @@
           "artist": "Ariana Grande",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/100x100bb.jpg",
           "id": "1444319982",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2013-12-13",
           "title": "Santa Tell Me",
           "url": "https://music.apple.com/ie/album/santa-tell-me/1444319981?i=1444319982"
+        },
+        {
+          "artist": "Kelly Clarkson",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
+          "id": "1537216368",
+          "rank": 10,
+          "releaseDate": "2013-10-25",
+          "title": "Underneath the Tree",
+          "url": "https://music.apple.com/ie/album/underneath-the-tree/1537216364?i=1537216368"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Sun, 27 Dec 2026 10:10:55 +0000",
+        "observedAt": "Mon, 28 Dec 2026 11:18:29 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-27T10:10:52Z",
+        "observedAt": "2026-12-28T11:18:27Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "6aa52fdd9772ed42375e099a577b451838799c328cde62107e2da6e086928526",
+  "contentHash": "73a8e4e65e5dbfc07ae1f3312bf3225acbd05ad85d43b724c742cff5c79467ce",
   "country": "IE",
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T10:10:52Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T11:18:27Z",
   "schemaVersion": 1
 }
