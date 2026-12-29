@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/fr/album/dedans/6829004154?i=6829004300"
         },
         {
-          "artist": "Aya Nakamura",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/55/81/8b558128-12e6-18bb-117a-13e46c59a0c5/1200214235055.jpg/100x100bb.jpg",
-          "id": "6774091989",
-          "rank": 2,
-          "releaseDate": "2026-05-30",
-          "title": "Tchiki",
-          "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
-        },
-        {
           "artist": "Bouss",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/100x100bb.jpg",
           "id": "6841193829",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2026-10-16",
           "title": "Naomi Campbell",
           "url": "https://music.apple.com/fr/album/naomi-campbell/6841193527?i=6841193829"
+        },
+        {
+          "artist": "Aya Nakamura",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/55/81/8b558128-12e6-18bb-117a-13e46c59a0c5/1200214235055.jpg/100x100bb.jpg",
+          "id": "6774091989",
+          "rank": 3,
+          "releaseDate": "2026-05-30",
+          "title": "Tchiki",
+          "url": "https://music.apple.com/fr/album/tchiki/6774090882?i=6774091989"
         },
         {
           "artist": "Tiakola & Jorja Smith",
@@ -67,13 +67,13 @@
           "url": "https://music.apple.com/fr/album/12/6803864921?i=6803864930"
         },
         {
-          "artist": "Le Crime & TK",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/6a/66/946a666c-c14b-f778-f79e-81c2a40d0ca7/cover.jpg/100x100bb.jpg",
-          "id": "6773819547",
+          "artist": "Vacra & La Rvfleuze",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/50/f0/8350f0d2-eb4f-c247-5294-b5bdcb550c7e/cover.jpg/100x100bb.jpg",
+          "id": "6809781929",
           "rank": 8,
-          "releaseDate": "2026-06-12",
-          "title": "Bodycount",
-          "url": "https://music.apple.com/fr/album/bodycount/6773818926?i=6773819547"
+          "releaseDate": "2026-09-18",
+          "title": "Fille à Papa",
+          "url": "https://music.apple.com/fr/album/fille-a-papa/6809781922?i=6809781929"
         },
         {
           "artist": "Mous-K & Lagui",
@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/fr/album/gandhi/6830218956?i=6830218966"
         },
         {
-          "artist": "Vacra & La Rvfleuze",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/50/f0/8350f0d2-eb4f-c247-5294-b5bdcb550c7e/cover.jpg/100x100bb.jpg",
-          "id": "6809781929",
+          "artist": "Le Crime & TK",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/6a/66/946a666c-c14b-f778-f79e-81c2a40d0ca7/cover.jpg/100x100bb.jpg",
+          "id": "6773819547",
           "rank": 10,
-          "releaseDate": "2026-09-18",
-          "title": "Fille à Papa",
-          "url": "https://music.apple.com/fr/album/fille-a-papa/6809781922?i=6809781929"
+          "releaseDate": "2026-06-12",
+          "title": "Bodycount",
+          "url": "https://music.apple.com/fr/album/bodycount/6773818926?i=6773819547"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 28 Dec 2026 11:18:30 +0000",
+        "observedAt": "Tue, 29 Dec 2026 10:52:00 +0000",
         "provider": "Apple Music",
         "territory": "FR",
         "url": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; counts rounded to nearest five",
-        "observedAt": "2026-12-28T11:18:27Z",
+        "observedAt": "2026-12-29T10:51:57Z",
         "provider": "INSEE",
         "territory": "FR",
         "url": "https://www.insee.fr/fr/statistiques/8595130"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "11402ebb61d6c3b4dc634d78bf2e21d6abbb2c7fc49a6841ae6ec6b388750e9d",
+  "contentHash": "0c31c9af5de2f5db5b740c033ba8b6623d33e91b2239dbbc5b72adc3d99bc7cf",
   "country": "FR",
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T11:18:27Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T10:51:57Z",
   "schemaVersion": 1
 }

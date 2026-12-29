@@ -317,7 +317,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-20",
+        "observedAt": "2026-12-27",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "IT",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=IT"
@@ -496,7 +496,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-17",
+        "observedAt": "2026-12-24",
         "provider": "Wikipedia contributors",
         "territory": "IT",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Italy)"
@@ -504,7 +504,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "0216f2a2726cb8e16d79f2d9ea53c5bc59a3071cb103c338ff97a2a673e8a8f5",
+  "contentHash": "2cedb35468ecdc418d6659a3ae89c55e4b1d871dbda258dffcaaf892e6bd439f",
   "country": "it",
   "schemaVersion": 1,
   "year": 2012

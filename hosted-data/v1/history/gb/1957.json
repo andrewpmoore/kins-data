@@ -217,7 +217,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-20",
+        "observedAt": "2026-12-27",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -657,7 +657,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "fc91ab189756d38b09b6e275c023364858269943c7d317fd46899342a47d9a51",
+  "contentHash": "2688a9565578c615a05e9fd9ab1b6255859108bf9e2ac6d2701380622e3e69ee",
   "country": "gb",
   "schemaVersion": 1,
   "year": 1957

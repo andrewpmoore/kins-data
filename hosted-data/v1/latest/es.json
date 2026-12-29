@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Mon, 28 Dec 2026 11:18:30 +0000",
+        "observedAt": "Tue, 29 Dec 2026 10:52:00 +0000",
         "provider": "Apple Music",
         "territory": "ES",
         "url": "https://rss.marketingtools.apple.com/api/v2/es/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national newborn-name rank and count by sex",
-        "observedAt": "2026-12-28T11:18:27Z",
+        "observedAt": "2026-12-29T10:51:57Z",
         "provider": "Instituto Nacional de Estadística",
         "territory": "ES",
         "url": "https://ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009&idp=1254735572981&menu=resultados"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "e1c416c24689ab5c7310e267bf48358628bdaaaf021b4abc03a47d8b03b0eb3e",
+  "contentHash": "b36d87b0e923378e029bccf4cb27801b82b969e143fc039f0dc6a3e2448bec2f",
   "country": "ES",
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T11:18:27Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T10:51:57Z",
   "schemaVersion": 1
 }

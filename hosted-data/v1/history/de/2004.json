@@ -287,7 +287,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-20",
+        "observedAt": "2026-12-27",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "DE",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=DE"
@@ -455,7 +455,7 @@
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-18",
+        "observedAt": "2026-12-25",
         "provider": "Wikipedia contributors",
         "territory": "DE",
         "url": "https://en.wikipedia.org/wiki/List_of_number-one_hits_(Germany)"
@@ -463,7 +463,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "a4edb8fc42961876e6ad06c464fccf20a8e745e9aa8de4c84c972fc1677e81d6",
+  "contentHash": "a9e8cf206b18ccccf599ef87a810e1d94b8f56c9d27a0d19bda27114e55d2426",
   "country": "de",
   "schemaVersion": 1,
   "year": 2004

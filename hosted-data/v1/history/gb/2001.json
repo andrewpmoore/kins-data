@@ -257,7 +257,7 @@
       "source": {
         "kind": "theatricalBoxOffice",
         "metric": "historical weekly theatrical box-office number-one film; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-20",
+        "observedAt": "2026-12-27",
         "provider": "Box Office Mojo / Wikipedia contributors",
         "territory": "GB",
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
@@ -631,7 +631,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "9c1d0687babff278e656f41cf9545311b121ef278a559c712d47937bd0b1a7b1",
+  "contentHash": "c5ed2db48a4d2e1c669a000d2df4fd3421fa426c93552d9b2c5f08460df04f6b",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2001
