@@ -1,5 +1,80 @@
 {
   "charts": {
+    "adultBooks": {
+      "audience": "adult",
+      "id": "bookhub-nielsen-indie-2026-12-30",
+      "items": [
+        {
+          "category": "Fiction",
+          "isbn13": "9781786588821",
+          "rank": 1,
+          "title": "Peck & Peck"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9780571404728",
+          "rank": 2,
+          "title": "Partita: Author of Demon Copperhead, Double Winner of the Women’s Prize for Fiction"
+        },
+        {
+          "category": "International Fiction",
+          "isbn13": "9780241745953",
+          "rank": 3,
+          "title": "In One Brief Moment All Eternity"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9781806493753",
+          "rank": 4,
+          "title": "The End of Everything"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9780241814307",
+          "rank": 5,
+          "title": "The Things We Never Say"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9781529153231",
+          "rank": 6,
+          "title": "Farewell to Eden"
+        },
+        {
+          "category": "Fiction",
+          "isbn13": "9781405971553",
+          "rank": 7,
+          "title": "The Correspondent"
+        },
+        {
+          "category": "NZ Children & Young Adult",
+          "isbn13": "9781869718862",
+          "rank": 8,
+          "title": "Footrot Flats: Here's to the Good Times!"
+        },
+        {
+          "category": "NZ Biography & Memoir",
+          "isbn13": "9781997375029",
+          "rank": 9,
+          "title": "A Life Forensic: a meandering, scarcely credible, thoroughly unreliable memoir"
+        },
+        {
+          "category": "Current Affairs",
+          "isbn13": "9781035056293",
+          "rank": 10,
+          "title": "London Falling: A Mysterious Death in a Gilded City, and a Family’s Search for Truth"
+        }
+      ],
+      "source": {
+        "kind": "publicBookChart",
+        "metric": "weekly sales through participating independent booksellers",
+        "observedAt": "2026-12-30",
+        "provider": "Booksellers Aotearoa / Nielsen BookScan",
+        "territory": "NZ",
+        "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
+      },
+      "title": "Official Nielsen Indie Top 10"
+    },
     "childrensBooks": {
       "audience": "children",
       "id": "booksellers-nz-children-2026-12-17",
@@ -57,28 +132,76 @@
           "weeksOnRelease": "2"
         },
         {
-          "distributor": "Walt Disney Pictures",
+          "distributor": "Sony Pictures Releasing",
           "rank": 2,
+          "title": "Jumanji: Open World",
+          "url": "https://www.boxofficemojo.com/release/rl3648094465/?ref_=bo_we_table_2",
+          "weekendGross": "$284,051",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Warner Bros.",
+          "rank": 3,
+          "title": "Dune: Part Three",
+          "url": "https://www.boxofficemojo.com/release/rl191987969/?ref_=bo_we_table_3",
+          "weekendGross": "$281,424",
+          "weeksOnRelease": "2"
+        },
+        {
+          "distributor": "-",
+          "rank": 4,
+          "title": "King",
+          "url": "https://www.boxofficemojo.com/release/rl3664871681/?ref_=bo_we_table_4",
+          "weekendGross": "$150,949",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Paramount Pictures International",
+          "rank": 5,
+          "title": "The Angry Birds Movie 3",
+          "url": "https://www.boxofficemojo.com/release/rl3225321473/?ref_=bo_we_table_5",
+          "weekendGross": "$55,969",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "-",
+          "rank": 6,
+          "title": "Athimanoharam",
+          "url": "https://www.boxofficemojo.com/release/rl3681648897/?ref_=bo_we_table_6",
+          "weekendGross": "$26,437",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "STX International",
+          "rank": 7,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_7",
+          "weekendGross": "$25,835",
+          "weeksOnRelease": "6"
+        },
+        {
+          "distributor": "Madman Entertainment",
+          "rank": 8,
+          "title": "The Debut",
+          "url": "https://www.boxofficemojo.com/release/rl4268851457/?ref_=bo_we_table_8",
+          "weekendGross": "$25,602",
+          "weeksOnRelease": "1"
+        },
+        {
+          "distributor": "Walt Disney Pictures",
+          "rank": 9,
           "title": "Hexed",
-          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_2",
+          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_9",
           "weekendGross": "$15,051",
           "weeksOnRelease": "5"
         },
         {
-          "distributor": "Walt Disney Pictures",
-          "rank": 3,
-          "title": "Wild Horse Nine",
-          "url": "https://www.boxofficemojo.com/release/rl2724364545/?ref_=bo_we_table_3",
-          "weekendGross": "$4,277",
-          "weeksOnRelease": "8"
-        },
-        {
-          "distributor": "Walt Disney Pictures",
-          "rank": 4,
-          "title": "Behemoth!",
-          "url": "https://www.boxofficemojo.com/release/rl4184506625/?ref_=bo_we_table_4",
-          "weekendGross": "$903",
-          "weeksOnRelease": "4"
+          "distributor": "Paramount Pictures International",
+          "rank": 10,
+          "title": "Focker In-Law",
+          "url": "https://www.boxofficemojo.com/release/rl1993375745/?ref_=bo_we_table_10",
+          "weekendGross": "$9,211",
+          "weeksOnRelease": "5"
         }
       ],
       "reportPeriod": "December 24-27, 2026",
@@ -133,22 +256,22 @@
           "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
-          "artist": "Sam Fender & Olivia Dean",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
-          "id": "1820918468",
-          "rank": 5,
-          "releaseDate": "2025-10-17",
-          "title": "Rein Me In",
-          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
-        },
-        {
           "artist": "Ashe",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
           "id": "6795697687",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-08-07",
           "title": "Stop The Wedding!",
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
+        },
+        {
+          "artist": "Sam Fender & Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
+          "id": "1820918468",
+          "rank": 6,
+          "releaseDate": "2025-10-17",
+          "title": "Rein Me In",
+          "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
         },
         {
           "artist": "Tate McRae",
@@ -160,37 +283,37 @@
           "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
         },
         {
-          "artist": "Olivia Rodrigo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
-          "id": "1889992115",
-          "rank": 8,
-          "releaseDate": "2026-06-12",
-          "title": "stupid song",
-          "url": "https://music.apple.com/nz/album/stupid-song/1889992111?i=1889992115"
-        },
-        {
           "artist": "Alex Warren",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
           "id": "1793663645",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2024-09-26",
           "title": "Ordinary",
           "url": "https://music.apple.com/nz/album/ordinary/1793663382?i=1793663645"
         },
         {
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477273",
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992123",
+          "rank": 9,
+          "releaseDate": "2026-05-22",
+          "title": "the cure",
+          "url": "https://music.apple.com/nz/album/the-cure/1889992111?i=1889992123"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992115",
           "rank": 10,
-          "releaseDate": "2026-11-20",
-          "title": "Flower In A Hurricane",
-          "url": "https://music.apple.com/nz/album/flower-in-a-hurricane/6812476961?i=6812477273"
+          "releaseDate": "2026-06-12",
+          "title": "stupid song",
+          "url": "https://music.apple.com/nz/album/stupid-song/1889992111?i=1889992115"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 29 Dec 2026 10:51:59 +0000",
+        "observedAt": "Wed, 30 Dec 2026 10:39:09 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -353,9 +476,9 @@
       "year": 2025
     }
   },
-  "contentHash": "d51d58b1cc7526dc0effb24b02a67323f3b548e8b5811e4c599256693e47a93a",
+  "contentHash": "9658b94d0a1d827d26c310cc8ab101e3a1d013307ed3cea248b253dee5132c41",
   "country": "NZ",
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:51:57Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:39:06Z",
   "schemaVersion": 1
 }

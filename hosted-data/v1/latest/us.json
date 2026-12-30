@@ -2,25 +2,25 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "publishers-weekly-adult-2026-12-21",
+      "id": "publishers-weekly-adult-2026-12-29",
       "items": [
-        {
-          "creator": "Dav Pilkey, Dav Pilkey",
-          "isbn13": "9781546199359",
-          "rank": 1,
-          "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
-        },
         {
           "creator": "Allen Levi",
           "isbn13": "9781668236512",
-          "rank": 2,
+          "rank": 1,
           "title": "Theo of Golden"
         },
         {
           "creator": "Manuel Garand",
           "isbn13": "9781454961796",
-          "rank": 3,
+          "rank": 2,
           "title": "Murdoku: 80 Murder Mystery Logic Puzzles"
+        },
+        {
+          "creator": "Dav Pilkey, Dav Pilkey",
+          "isbn13": "9781546199359",
+          "rank": 3,
+          "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
         },
         {
           "creator": "Jeff Kinney",
@@ -29,48 +29,48 @@
           "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
         },
         {
-          "creator": "G T Karber",
-          "isbn13": "9781250892317",
+          "creator": "Matt Dinniman",
+          "isbn13": "9780593820254",
           "rank": 5,
-          "title": "Murdle: Volume 1: 100 Elementary to Impossible Mysteries to Solve Using Logic, Skill, and the Power of Deduction"
-        },
-        {
-          "creator": "Suzanne Collins",
-          "isbn13": "9781546171461",
-          "rank": 6,
-          "title": "Sunrise on the Reaping (the Hunger Games)",
-          "url": "https://www.publishersweekly.com/9781546171461"
-        },
-        {
-          "creator": "Publications International Ltd",
-          "isbn13": "9781450845809",
-          "rank": 7,
-          "title": "The Book of Unusual Knowledge"
+          "title": "Dungeon Crawler Carl"
         },
         {
           "creator": "Kathryn Stockett",
           "isbn13": "9781954118812",
-          "rank": 8,
+          "rank": 6,
           "title": "The Calamity Club",
           "url": "https://www.publishersweekly.com/9781954118812"
         },
         {
-          "creator": "Matt Dinniman",
-          "isbn13": "9780593820254",
-          "rank": 9,
-          "title": "Dungeon Crawler Carl"
-        },
-        {
           "creator": "Iris Starling",
           "isbn13": "9780316616188",
-          "rank": 10,
+          "rank": 7,
           "title": "The Killer Isn't Alice: The Bestselling Murder Mystery Puzzle Book - 46,600 Suspects, 1 Killer. Can You Solve the Crime?"
+        },
+        {
+          "creator": "Suzanne Collins",
+          "isbn13": "9781546171461",
+          "rank": 8,
+          "title": "Sunrise on the Reaping (the Hunger Games)",
+          "url": "https://www.publishersweekly.com/9781546171461"
+        },
+        {
+          "creator": "Jack Haynes",
+          "isbn13": "9781957590424",
+          "rank": 9,
+          "title": "Learn A Lot While You Sit On The Pot: Fascinating Trivia and Fun Facts About Science, History, Sports, Pop Culture, Technology, Mind Puzzles, and So M"
+        },
+        {
+          "creator": "G T Karber",
+          "isbn13": "9781250892317",
+          "rank": 10,
+          "title": "Murdle: Volume 1: 100 Elementary to Impossible Mysteries to Solve Using Logic, Skill, and the Power of Deduction"
         }
       ],
       "source": {
         "kind": "publicBookChart",
         "metric": "Circana BookScan Top 10 Overall",
-        "observedAt": "2026-12-21",
+        "observedAt": "2026-12-29",
         "provider": "Publishers Weekly / Circana BookScan",
         "territory": "US",
         "url": "https://www.publishersweekly.com/pw/nielsen/top100.html"
@@ -79,7 +79,7 @@
     },
     "childrensBooks": {
       "audience": "children",
-      "id": "publishers-weekly-children-2026-12-21",
+      "id": "publishers-weekly-children-2026-12-29",
       "items": [
         {
           "creator": "Dav Pilkey, Dav Pilkey",
@@ -88,67 +88,67 @@
           "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
         },
         {
+          "creator": "Jeff Kinney",
+          "isbn13": "9781419782701",
+          "rank": 2,
+          "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
+        },
+        {
           "creator": "Suzanne Collins",
           "isbn13": "9781546171461",
-          "rank": 2,
+          "rank": 3,
           "title": "Sunrise on the Reaping (the Hunger Games)",
           "url": "https://www.publishersweekly.com/9781546171461"
         },
         {
-          "creator": "Jeff Kinney",
-          "isbn13": "9781419782701",
-          "rank": 3,
-          "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
-        },
-        {
-          "creator": "Jasmine Warga",
-          "isbn13": "9781250387189",
-          "rank": 4,
-          "title": "The Unlikely Tale of Chase and Finnegan",
-          "url": "https://www.publishersweekly.com/9781250387189"
-        },
-        {
           "creator": "Suzanne Collins",
           "isbn13": "9798225044473",
-          "rank": 5,
+          "rank": 4,
           "title": "Sunrise on the Reaping (a Hunger Games Novel): Movie Tie-In Edition"
         },
         {
           "creator": "J. K. Rowling, Levi Pinfold",
           "isbn13": "9780545791441",
-          "rank": 6,
+          "rank": 5,
           "title": "Harry Potter and the Half-Blood Prince: The Illustrated Edition"
         },
         {
-          "creator": "Raina Telgemeier, Adapted by, Raina Telgemeier, Gale Galligan, Adapted by, Gale Galligan, Ann M Martin",
-          "isbn13": "9781546174363",
-          "rank": 7,
-          "title": "Baby-Sitters on Board!: A Graphic Novel (the Baby-Sitters Club Super Special #1)"
+          "creator": "Jasmine Warga",
+          "isbn13": "9781250387189",
+          "rank": 6,
+          "title": "The Unlikely Tale of Chase and Finnegan",
+          "url": "https://www.publishersweekly.com/9781250387189"
         },
         {
           "creator": "Sammy Savos, Gibson Twist",
           "isbn13": "9780063450882",
-          "rank": 8,
+          "rank": 7,
           "title": "Warriors Graphic Novel: The New Prophecy #1"
         },
         {
-          "creator": "Neal Shusterman",
-          "isbn13": "9781665972086",
-          "rank": 9,
-          "title": "Rising Thunder: A Prequel to Scythe"
+          "creator": "Suzanne Collins",
+          "isbn13": "9798225093815",
+          "rank": 8,
+          "title": "The Hunger Games: Collector's Edition (the Hunger Games)"
         },
         {
           "creator": "Lynn Painter",
           "isbn13": "9798347100217",
-          "rank": 10,
+          "rank": 9,
           "title": "Trust Fall",
           "url": "https://www.publishersweekly.com/9798347100217"
+        },
+        {
+          "creator": "Raina Telgemeier, Adapted by, Raina Telgemeier, Gale Galligan, Adapted by, Gale Galligan, Ann M Martin",
+          "isbn13": "9781546174363",
+          "rank": 10,
+          "title": "Baby-Sitters on Board!: A Graphic Novel (the Baby-Sitters Club Super Special #1)"
         }
       ],
       "source": {
         "kind": "publicBookChart",
         "metric": "Circana BookScan Children's Frontlist Fiction",
-        "observedAt": "2026-12-21",
+        "observedAt": "2026-12-29",
         "provider": "Publishers Weekly / Circana BookScan",
         "territory": "US",
         "url": "https://www.publishersweekly.com/pw/nielsen/kidsfiction.html"
@@ -249,19 +249,10 @@
           "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
         },
         {
-          "artist": "Don Toliver",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          "id": "6842594052",
-          "rank": 3,
-          "releaseDate": "2026-12-03",
-          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
-        },
-        {
           "artist": "Morgan Wallen",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
           "id": "6792676860",
-          "rank": 4,
+          "rank": 3,
           "releaseDate": "2026-07-24",
           "title": "Been By Now",
           "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
@@ -270,28 +261,37 @@
           "artist": "Lil Baby",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/100x100bb.jpg",
           "id": "1648587330",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "2022-04-08",
           "title": "In A Minute",
           "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
         },
         {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477290",
-          "rank": 6,
-          "releaseDate": "2026-09-17",
-          "title": "Last Thing You Need",
-          "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
-        },
-        {
           "artist": "Lil Baby",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/100x100bb.jpg",
           "id": "1440929293",
-          "rank": 7,
+          "rank": 5,
           "releaseDate": "2017-12-01",
           "title": "Freestyle",
           "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+        },
+        {
+          "artist": "Don Toliver",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+          "id": "6842594052",
+          "rank": 6,
+          "releaseDate": "2026-12-03",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+        },
+        {
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477290",
+          "rank": 7,
+          "releaseDate": "2026-09-17",
+          "title": "Last Thing You Need",
+          "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
         },
         {
           "artist": "KAROL G, Judeline & rusowsky",
@@ -303,28 +303,28 @@
           "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "Olivia Rodrigo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
-          "id": "1889992123",
-          "rank": 9,
-          "releaseDate": "2026-05-22",
-          "title": "the cure",
-          "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123"
-        },
-        {
           "artist": "Future",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/100x100bb.jpg",
           "id": "1621119447",
-          "rank": 10,
+          "rank": 9,
           "releaseDate": "2022-04-29",
           "title": "WAIT FOR U (feat. Drake & Tems)",
           "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992123",
+          "rank": 10,
+          "releaseDate": "2026-05-22",
+          "title": "the cure",
+          "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 29 Dec 2026 10:51:58 +0000",
+        "observedAt": "Wed, 30 Dec 2026 10:39:07 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -458,7 +458,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2026-12-29T10:51:57Z",
+        "observedAt": "2026-12-30T10:39:06Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -467,9 +467,9 @@
       "year": 2025
     }
   },
-  "contentHash": "12283b8c509bb7b1cd767c80ceefe8dab75c1367f9af7277016c9ef3206fa064",
+  "contentHash": "c082ab30b8f531268e46bdeafcbbfe6613cafdffdeb6b374af7512009dd38b1f",
   "country": "US",
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:51:57Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:39:06Z",
   "schemaVersion": 1
 }

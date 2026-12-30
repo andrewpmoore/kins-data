@@ -1,0 +1,268 @@
+{
+  "charts": {
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+          "id": "6822497774",
+          "rank": 1,
+          "releaseDate": "2026-10-15",
+          "title": "Housewife",
+          "url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774"
+        },
+        {
+          "artist": "Akim4t4",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/69/c9/0469c9b2-1e5e-31aa-8696-66423a22aaa6/26UM1IM53808.rgb.jpg/100x100bb.jpg",
+          "id": "6841126240",
+          "rank": 2,
+          "releaseDate": "2026-12-17",
+          "title": "Y&Y (sag nochmal)",
+          "url": "https://music.apple.com/de/album/y-y-sag-nochmal/6841126238?i=6841126240"
+        },
+        {
+          "artist": "Sampagne",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/100x100bb.jpg",
+          "id": "6839980489",
+          "rank": 3,
+          "releaseDate": "2026-11-12",
+          "title": "365",
+          "url": "https://music.apple.com/de/album/365/6839980487?i=6839980489"
+        },
+        {
+          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477273",
+          "rank": 4,
+          "releaseDate": "2026-11-20",
+          "title": "Flower In A Hurricane",
+          "url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273"
+        },
+        {
+          "artist": "Finn Askew",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/59/e7/ce59e7d1-d300-a6ba-4b51-9c9c12f2bde9/5064089336592.jpg/100x100bb.jpg",
+          "id": "6831576247",
+          "rank": 5,
+          "releaseDate": "2026-09-16",
+          "title": "Music All Over Her Body",
+          "url": "https://music.apple.com/de/album/music-all-over-her-body/6831576064?i=6831576247"
+        },
+        {
+          "artist": "The Killers",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/100x100bb.jpg",
+          "id": "1526194192",
+          "rank": 6,
+          "releaseDate": "2003-09-29",
+          "title": "Mr. Brightside",
+          "url": "https://music.apple.com/de/album/mr-brightside/1526194184?i=1526194192"
+        },
+        {
+          "artist": "Jamie Miller",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+          "id": "6794168373",
+          "rank": 7,
+          "releaseDate": "2026-08-07",
+          "title": "Babydoll",
+          "url": "https://music.apple.com/de/album/babydoll/6794168372?i=6794168373"
+        },
+        {
+          "artist": "HUGEL, Imael Angel & Ultra Naté",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/100x100bb.jpg",
+          "id": "6769070199",
+          "rank": 8,
+          "releaseDate": "2026-05-22",
+          "title": "Movin' To The Sun",
+          "url": "https://music.apple.com/de/album/movin-to-the-sun/6769069923?i=6769070199"
+        },
+        {
+          "artist": "Ashe",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+          "id": "6795697687",
+          "rank": 9,
+          "releaseDate": "2026-08-07",
+          "title": "Stop The Wedding!",
+          "url": "https://music.apple.com/de/album/stop-the-wedding/6795697684?i=6795697687"
+        },
+        {
+          "artist": "Pashanim",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/100x100bb.jpg",
+          "id": "6850137719",
+          "rank": 10,
+          "releaseDate": "2026-12-28",
+          "title": "liegen bleiben freestyle",
+          "url": "https://music.apple.com/de/album/liegen-bleiben-freestyle/6850137355?i=6850137719"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Wed, 30 Dec 2026 10:39:09 +0000",
+        "provider": "Apple Music",
+        "territory": "DE",
+        "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
+      },
+      "title": "Top-Titel"
+    },
+    "names": {
+      "id": "gfds-germany-first-names",
+      "items": [
+        {
+          "category": "boy",
+          "name": "Noah",
+          "rank": 1,
+          "rankGroup": "boy",
+          "sharePercent": 1.48
+        },
+        {
+          "category": "boy",
+          "name": "Mat(h)eo/Matt(h)eo",
+          "rank": 2,
+          "rankGroup": "boy",
+          "sharePercent": 1.32
+        },
+        {
+          "category": "boy",
+          "name": "Theo",
+          "rank": 3,
+          "rankGroup": "boy",
+          "sharePercent": 1.08
+        },
+        {
+          "category": "boy",
+          "name": "Leo",
+          "rank": 4,
+          "rankGroup": "boy",
+          "sharePercent": 1.08
+        },
+        {
+          "category": "boy",
+          "name": "Emil",
+          "rank": 5,
+          "rankGroup": "boy",
+          "sharePercent": 1.05
+        },
+        {
+          "category": "boy",
+          "name": "Leon",
+          "rank": 6,
+          "rankGroup": "boy",
+          "sharePercent": 1.03
+        },
+        {
+          "category": "boy",
+          "name": "Elias",
+          "rank": 7,
+          "rankGroup": "boy",
+          "sharePercent": 1.03
+        },
+        {
+          "category": "boy",
+          "name": "Paul",
+          "rank": 8,
+          "rankGroup": "boy",
+          "sharePercent": 1.02
+        },
+        {
+          "category": "boy",
+          "name": "Luca/Luka",
+          "rank": 9,
+          "rankGroup": "boy",
+          "sharePercent": 1.02
+        },
+        {
+          "category": "boy",
+          "name": "Henry/Henri",
+          "rank": 10,
+          "rankGroup": "boy",
+          "sharePercent": 1.0
+        },
+        {
+          "category": "girl",
+          "name": "Sophia/Sofia",
+          "rank": 1,
+          "rankGroup": "girl",
+          "sharePercent": 1.33
+        },
+        {
+          "category": "girl",
+          "name": "Emma",
+          "rank": 2,
+          "rankGroup": "girl",
+          "sharePercent": 1.25
+        },
+        {
+          "category": "girl",
+          "name": "Emilia",
+          "rank": 3,
+          "rankGroup": "girl",
+          "sharePercent": 1.25
+        },
+        {
+          "category": "girl",
+          "name": "Mia",
+          "rank": 4,
+          "rankGroup": "girl",
+          "sharePercent": 1.01
+        },
+        {
+          "category": "girl",
+          "name": "Lina",
+          "rank": 5,
+          "rankGroup": "girl",
+          "sharePercent": 1.0
+        },
+        {
+          "category": "girl",
+          "name": "Ella",
+          "rank": 6,
+          "rankGroup": "girl",
+          "sharePercent": 0.94
+        },
+        {
+          "category": "girl",
+          "name": "Hanna/Hannah",
+          "rank": 7,
+          "rankGroup": "girl",
+          "sharePercent": 0.92
+        },
+        {
+          "category": "girl",
+          "name": "Klara/Clara",
+          "rank": 8,
+          "rankGroup": "girl",
+          "sharePercent": 0.92
+        },
+        {
+          "category": "girl",
+          "name": "Mila",
+          "rank": 9,
+          "rankGroup": "girl",
+          "sharePercent": 0.89
+        },
+        {
+          "category": "girl",
+          "name": "Lia/Liah",
+          "rank": 10,
+          "rankGroup": "girl",
+          "sharePercent": 0.86
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
+        "observedAt": "2026-12-30T10:39:06Z",
+        "provider": "Gesellschaft für deutsche Sprache",
+        "territory": "DE",
+        "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "466cfa9375864ff6e5b797afce7feed5c6c135d864ae6394855f2069793ae08c",
+  "country": "DE",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:39:06Z",
+  "schemaVersion": 1
+}

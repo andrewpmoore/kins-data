@@ -13,13 +13,13 @@
           "weekendGrossEUR": 8775675.56
         },
         {
-          "admissions": 965193,
+          "admissions": 965244,
           "countryOfOrigin": "ITA",
           "distributor": "MEDUSA FILM",
           "rank": 2,
           "releaseDate": "2026-12-25",
           "title": "BENTORNATI AL SUD",
-          "weekendGrossEUR": 7812010.37
+          "weekendGrossEUR": 7812412.37
         },
         {
           "admissions": 394999,
@@ -40,31 +40,31 @@
           "weekendGrossEUR": 2846397.51
         },
         {
-          "admissions": 338453,
+          "admissions": 339099,
           "countryOfOrigin": "ITA",
           "distributor": "PIPER FILM",
           "rank": 5,
           "releaseDate": "2026-12-25",
           "title": "SALUTE!",
-          "weekendGrossEUR": 2624905.57
+          "weekendGrossEUR": 2629605.57
         },
         {
-          "admissions": 329976,
+          "admissions": 330268,
           "countryOfOrigin": "ITA",
           "distributor": "VISION DISTRIBUTION",
           "rank": 6,
           "releaseDate": "2026-12-17",
           "title": "NELLA GIOIA E NEL DOLORE",
-          "weekendGrossEUR": 2534663.73
+          "weekendGrossEUR": 2536130.73
         },
         {
-          "admissions": 47126,
+          "admissions": 47226,
           "countryOfOrigin": "USA",
           "distributor": "WALT DISNEY S.M.P. ITALIA",
           "rank": 7,
           "releaseDate": "2026-11-26",
           "title": "HEXE: IL REGNO DELLE STREGHE",
-          "weekendGrossEUR": 358331.25
+          "weekendGrossEUR": 358855.25
         },
         {
           "admissions": 38443,
@@ -190,19 +190,19 @@
           "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545172",
+          "artist": "Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/17/72/be177275-8027-1800-92bf-9b823f9c478e/1200220044351.jpg/100x100bb.jpg",
+          "id": "6807790374",
           "rank": 10,
-          "releaseDate": "2026-11-20",
-          "title": "Account",
-          "url": "https://music.apple.com/it/album/account/6835544984?i=6835545172"
+          "releaseDate": "2026-01-16",
+          "title": "PER NOI (feat. Achille Lauro)",
+          "url": "https://music.apple.com/it/album/per-noi-feat-achille-lauro/6807790372?i=6807790374"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 29 Dec 2026 10:52:00 +0000",
+        "observedAt": "Wed, 30 Dec 2026 10:39:10 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2026-12-29T10:51:57Z",
+        "observedAt": "2026-12-30T10:39:06Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "40f03f7c2eb5a277c8c3aa70621d6b7d5de8add20c1d3b438b9255c4f32f9221",
+  "contentHash": "08985b6f2b9d7ca80c70291798d111b2d1d8e4bca99056dc22130c3c6721c7ea",
   "country": "IT",
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:51:57Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:39:06Z",
   "schemaVersion": 1
 }

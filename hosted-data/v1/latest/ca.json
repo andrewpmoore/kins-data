@@ -40,22 +40,22 @@
           "url": "https://music.apple.com/ca/album/janice-stfu/6769568449?i=6769568596"
         },
         {
-          "artist": "Mariah Carey",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/100x100bb.jpg",
-          "id": "585972803",
-          "rank": 5,
-          "releaseDate": "1994-10-28",
-          "title": "All I Want for Christmas Is You",
-          "url": "https://music.apple.com/ca/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-        },
-        {
           "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
           "id": "6812477273",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-11-20",
           "title": "Flower In A Hurricane",
           "url": "https://music.apple.com/ca/album/flower-in-a-hurricane/6812476961?i=6812477273"
+        },
+        {
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
+          "id": "6792676860",
+          "rank": 6,
+          "releaseDate": "2026-07-24",
+          "title": "Been By Now",
+          "url": "https://music.apple.com/ca/album/been-by-now/6792676858?i=6792676860"
         },
         {
           "artist": "Don Toliver",
@@ -67,37 +67,37 @@
           "url": "https://music.apple.com/ca/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
         },
         {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
-          "id": "6792676860",
-          "rank": 8,
-          "releaseDate": "2026-07-24",
-          "title": "Been By Now",
-          "url": "https://music.apple.com/ca/album/been-by-now/6792676858?i=6792676860"
-        },
-        {
-          "artist": "Sia",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/100x100bb.jpg",
-          "id": "1440098017",
-          "rank": 9,
-          "releaseDate": "2017-11-09",
-          "title": "Snowman",
-          "url": "https://music.apple.com/ca/album/snowman/1440098012?i=1440098017"
-        },
-        {
           "artist": "Cameron Whitcomb",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/33/73/7e337333-0802-d7b5-8848-d20fdbdf993c/075679584731.jpg/100x100bb.jpg",
           "id": "1887606227",
-          "rank": 10,
+          "rank": 8,
           "releaseDate": "2026-03-27",
           "title": "Kingdom of Fear",
           "url": "https://music.apple.com/ca/album/kingdom-of-fear/1887606218?i=1887606227"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992115",
+          "rank": 9,
+          "releaseDate": "2026-06-12",
+          "title": "stupid song",
+          "url": "https://music.apple.com/ca/album/stupid-song/1889992111?i=1889992115"
+        },
+        {
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+          "id": "6812477290",
+          "rank": 10,
+          "releaseDate": "2026-09-17",
+          "title": "Last Thing You Need",
+          "url": "https://music.apple.com/ca/album/last-thing-you-need/6812476961?i=6812477290"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Tue, 29 Dec 2026 10:51:58 +0000",
+        "observedAt": "Wed, 30 Dec 2026 10:39:07 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-29T10:51:57Z",
+        "observedAt": "2026-12-30T10:39:06Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "e8e3b9acd835058c4a3e62b584abb055fb17cddf378e411b76bead221f829ab0",
+  "contentHash": "8f045775a31639dc577881b56be30aaa84cac26c6878b4b3a5a82c84d244cda1",
   "country": "CA",
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T10:51:57Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:39:06Z",
   "schemaVersion": 1
 }
