@@ -588,12 +588,23 @@
             }
           ],
           "startDate": "2026-12-24"
+        },
+        {
+          "endDate": "2026-12-31",
+          "items": [
+            {
+              "artist": "Wham!",
+              "rank": 1,
+              "title": "Last Christmas"
+            }
+          ],
+          "startDate": "2026-12-31"
         }
       ],
       "source": {
         "kind": "nationalSinglesChart",
         "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
-        "observedAt": "2026-12-24",
+        "observedAt": "2026-12-31",
         "provider": "Wikipedia contributors",
         "territory": "GB",
         "url": "https://en.wikipedia.org/wiki/Lists_of_UK_Singles_Chart_number_ones"
@@ -601,7 +612,7 @@
       "title": "Historical number-one single"
     }
   },
-  "contentHash": "b378de310518eb8633d964fc5a3d3b4ac1af254d790c5bff90726f86b9beaa6d",
+  "contentHash": "60b959746a4525b21e37684c4ed0e73a7c1fd432a97003a4c23f1f509053ee89",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2026

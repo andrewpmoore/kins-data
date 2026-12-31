@@ -85,19 +85,19 @@
           "url": "https://music.apple.com/ca/album/stupid-song/1889992111?i=1889992115"
         },
         {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477290",
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992123",
           "rank": 10,
-          "releaseDate": "2026-09-17",
-          "title": "Last Thing You Need",
-          "url": "https://music.apple.com/ca/album/last-thing-you-need/6812476961?i=6812477290"
+          "releaseDate": "2026-05-22",
+          "title": "the cure",
+          "url": "https://music.apple.com/ca/album/the-cure/1889992111?i=1889992123"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 30 Dec 2026 10:39:07 +0000",
+        "observedAt": "Thu, 31 Dec 2026 10:44:38 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2026-12-30T10:39:06Z",
+        "observedAt": "2026-12-31T10:44:37Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "8f045775a31639dc577881b56be30aaa84cac26c6878b4b3a5a82c84d244cda1",
+  "contentHash": "3ff882b601a2053493657ea031ec72d1055cd7c34713739f930b0f543b9aa598",
   "country": "CA",
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T10:39:06Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:44:37Z",
   "schemaVersion": 1
 }

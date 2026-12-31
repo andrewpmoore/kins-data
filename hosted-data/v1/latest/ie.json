@@ -31,22 +31,22 @@
           "url": "https://music.apple.com/ie/album/stupid-song/1889992111?i=1889992115"
         },
         {
-          "artist": "Olivia Rodrigo",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
-          "id": "1889992123",
-          "rank": 4,
-          "releaseDate": "2026-05-22",
-          "title": "the cure",
-          "url": "https://music.apple.com/ie/album/the-cure/1889992111?i=1889992123"
-        },
-        {
           "artist": "Kingfishr",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/100x100bb.jpg",
           "id": "6768830564",
-          "rank": 5,
+          "rank": 4,
           "releaseDate": "2026-05-26",
           "title": "The Sun Will Never Settle",
           "url": "https://music.apple.com/ie/album/the-sun-will-never-settle/6768830561?i=6768830564"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992123",
+          "rank": 5,
+          "releaseDate": "2026-05-22",
+          "title": "the cure",
+          "url": "https://music.apple.com/ie/album/the-cure/1889992111?i=1889992123"
         },
         {
           "artist": "Tate McRae",
@@ -67,37 +67,37 @@
           "url": "https://music.apple.com/ie/album/flower-in-a-hurricane/6812476961?i=6812477273"
         },
         {
-          "artist": "Kingfishr",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/a4/5a/cda45a15-63a6-12c7-cb2c-2a5cc366600e/075679623171.jpg/100x100bb.jpg",
-          "id": "1786262002",
-          "rank": 8,
-          "releaseDate": "2024-12-06",
-          "title": "Killeagh",
-          "url": "https://music.apple.com/ie/album/killeagh/1786262000?i=1786262002"
-        },
-        {
           "artist": "sombr",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/1d/f6/2f1df6d3-09e2-e0a2-2e2b-fd5bb05be1ab/054391214515.jpg/100x100bb.jpg",
           "id": "6781074080",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-06-25",
           "title": "My Body Isn't Ready",
           "url": "https://music.apple.com/ie/album/my-body-isnt-ready/6781074078?i=6781074080"
         },
         {
-          "artist": "Ella Langley",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
-          "id": "1844932150",
+          "artist": "Kingfishr",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/a4/5a/cda45a15-63a6-12c7-cb2c-2a5cc366600e/075679623171.jpg/100x100bb.jpg",
+          "id": "1786262002",
+          "rank": 9,
+          "releaseDate": "2024-12-06",
+          "title": "Killeagh",
+          "url": "https://music.apple.com/ie/album/killeagh/1786262000?i=1786262002"
+        },
+        {
+          "artist": "Sam Fender & Olivia Dean",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
+          "id": "1820918468",
           "rank": 10,
           "releaseDate": "2025-10-17",
-          "title": "Choosin' Texas",
-          "url": "https://music.apple.com/ie/album/choosin-texas/1844932149?i=1844932150"
+          "title": "Rein Me In",
+          "url": "https://music.apple.com/ie/album/rein-me-in/1820918466?i=1820918468"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 30 Dec 2026 10:39:08 +0000",
+        "observedAt": "Thu, 31 Dec 2026 10:44:39 +0000",
         "provider": "Apple Music",
         "territory": "IE",
         "url": "https://rss.marketingtools.apple.com/api/v2/ie/music/most-played/10/songs.json"
@@ -271,7 +271,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank and count by sex; names with fewer than three occurrences suppressed",
-        "observedAt": "2026-12-30T10:39:06Z",
+        "observedAt": "2026-12-31T10:44:37Z",
         "provider": "Central Statistics Office Ireland",
         "territory": "IE",
         "url": "https://www.cso.ie/en/statistics/birthsdeathsandmarriages/irishbabiesnames/"
@@ -280,9 +280,9 @@
       "year": 2025
     }
   },
-  "contentHash": "f80aa3238e7a625af227785544961ffd91707a08b3878f15b9693180d40a857b",
+  "contentHash": "8b4574cc92c092a8079560b12e4c83d99c13670a9b30658f6727f8db96a75915",
   "country": "IE",
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T10:39:06Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:44:37Z",
   "schemaVersion": 1
 }

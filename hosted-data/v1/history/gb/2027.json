@@ -23,9 +23,34 @@
         "url": "https://www.boxofficemojo.com/weekend/by-year/?area=GB"
       },
       "title": "Historical number-one box office film"
+    },
+    "music": {
+      "id": "legacy-national-number-one-single",
+      "periods": [
+        {
+          "endDate": "2027-01-06",
+          "items": [
+            {
+              "artist": "Wham!",
+              "rank": 1,
+              "title": "Last Christmas"
+            }
+          ],
+          "startDate": "2027-01-01"
+        }
+      ],
+      "source": {
+        "kind": "nationalSinglesChart",
+        "metric": "historical number-one singles chart; legacy rows with conflicting dates omitted",
+        "observedAt": "2026-12-31",
+        "provider": "Wikipedia contributors",
+        "territory": "GB",
+        "url": "https://en.wikipedia.org/wiki/Lists_of_UK_Singles_Chart_number_ones"
+      },
+      "title": "Historical number-one single"
     }
   },
-  "contentHash": "50c9295489f36e370ee871b7f2bd4f72fdcb18d70ca586b7668833dbe6bdc398",
+  "contentHash": "48875305e947294e3158fb9f2fd8293915c94e012b992c04bac6c3bf606940a1",
   "country": "gb",
   "schemaVersion": 1,
   "year": 2027

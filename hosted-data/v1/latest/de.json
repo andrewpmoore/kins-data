@@ -13,22 +13,22 @@
           "url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774"
         },
         {
-          "artist": "Akim4t4",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/69/c9/0469c9b2-1e5e-31aa-8696-66423a22aaa6/26UM1IM53808.rgb.jpg/100x100bb.jpg",
-          "id": "6841126240",
-          "rank": 2,
-          "releaseDate": "2026-12-17",
-          "title": "Y&Y (sag nochmal)",
-          "url": "https://music.apple.com/de/album/y-y-sag-nochmal/6841126238?i=6841126240"
-        },
-        {
           "artist": "Sampagne",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/100x100bb.jpg",
           "id": "6839980489",
-          "rank": 3,
+          "rank": 2,
           "releaseDate": "2026-11-12",
           "title": "365",
           "url": "https://music.apple.com/de/album/365/6839980487?i=6839980489"
+        },
+        {
+          "artist": "Akim4t4",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/69/c9/0469c9b2-1e5e-31aa-8696-66423a22aaa6/26UM1IM53808.rgb.jpg/100x100bb.jpg",
+          "id": "6841126240",
+          "rank": 3,
+          "releaseDate": "2026-12-17",
+          "title": "Y&Y (sag nochmal)",
+          "url": "https://music.apple.com/de/album/y-y-sag-nochmal/6841126238?i=6841126240"
         },
         {
           "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
@@ -97,7 +97,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 30 Dec 2026 10:39:09 +0000",
+        "observedAt": "Thu, 31 Dec 2026 10:44:40 +0000",
         "provider": "Apple Music",
         "territory": "DE",
         "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
-        "observedAt": "2026-12-30T10:39:06Z",
+        "observedAt": "2026-12-31T10:44:37Z",
         "provider": "Gesellschaft für deutsche Sprache",
         "territory": "DE",
         "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "466cfa9375864ff6e5b797afce7feed5c6c135d864ae6394855f2069793ae08c",
+  "contentHash": "a1b5998064e0acd0fdb34f417ad65c45798faee24b677fa17eb77ef761e89c9f",
   "country": "DE",
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T10:39:06Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:44:37Z",
   "schemaVersion": 1
 }

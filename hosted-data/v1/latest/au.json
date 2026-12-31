@@ -238,22 +238,22 @@
           "url": "https://music.apple.com/au/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
-          "id": "6812477273",
-          "rank": 8,
-          "releaseDate": "2026-11-20",
-          "title": "Flower In A Hurricane",
-          "url": "https://music.apple.com/au/album/flower-in-a-hurricane/6812476961?i=6812477273"
-        },
-        {
           "artist": "HUGEL, Imael Angel & Ultra Naté",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/100x100bb.jpg",
           "id": "6769070199",
-          "rank": 9,
+          "rank": 8,
           "releaseDate": "2026-05-22",
           "title": "Movin' To The Sun",
           "url": "https://music.apple.com/au/album/movin-to-the-sun/6769069923?i=6769070199"
+        },
+        {
+          "artist": "RAYE",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/10/8a/69108a18-55ec-d774-a653-90b2242733db/199538765458.jpg/100x100bb.jpg",
+          "id": "1838737598",
+          "rank": 9,
+          "releaseDate": "2025-09-19",
+          "title": "WHERE IS MY HUSBAND!",
+          "url": "https://music.apple.com/au/album/where-is-my-husband/1838737596?i=1838737598"
         },
         {
           "artist": "Olivia Dean",
@@ -268,7 +268,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Wed, 30 Dec 2026 10:39:08 +0000",
+        "observedAt": "Thu, 31 Dec 2026 10:44:39 +0000",
         "provider": "Apple Music",
         "territory": "AU",
         "url": "https://rss.marketingtools.apple.com/api/v2/au/music/most-played/10/songs.json"
@@ -276,9 +276,9 @@
       "title": "Top Songs"
     }
   },
-  "contentHash": "6204e3510574dae56074dc631f0f7046c2baaf3498c29049d4f862a07b236905",
+  "contentHash": "7a6559a288aea2f5db80afa0d3ae6a1cab7868576eead0e3a5a1570f22e7f6a8",
   "country": "AU",
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T10:39:06Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:44:37Z",
   "schemaVersion": 1
 }
