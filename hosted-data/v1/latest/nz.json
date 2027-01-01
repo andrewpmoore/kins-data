@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2026-12-31",
+      "id": "bookhub-nielsen-indie-2027-01-01",
       "items": [
         {
           "category": "Fiction",
@@ -68,7 +68,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2026-12-31",
+        "observedAt": "2027-01-01",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
@@ -120,102 +120,6 @@
       },
       "title": "NZ Children and Teens"
     },
-    "movies": {
-      "id": "box-office-mojo-nz-2026-12-27",
-      "items": [
-        {
-          "distributor": "Walt Disney Pictures",
-          "rank": 1,
-          "title": "Avengers: Doomsday",
-          "url": "https://www.boxofficemojo.com/release/rl3748561153/?ref_=bo_we_table_1",
-          "weekendGross": "$583,481",
-          "weeksOnRelease": "2"
-        },
-        {
-          "distributor": "Sony Pictures Releasing",
-          "rank": 2,
-          "title": "Jumanji: Open World",
-          "url": "https://www.boxofficemojo.com/release/rl3648094465/?ref_=bo_we_table_2",
-          "weekendGross": "$284,051",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "Warner Bros.",
-          "rank": 3,
-          "title": "Dune: Part Three",
-          "url": "https://www.boxofficemojo.com/release/rl191987969/?ref_=bo_we_table_3",
-          "weekendGross": "$281,424",
-          "weeksOnRelease": "2"
-        },
-        {
-          "distributor": "-",
-          "rank": 4,
-          "title": "King",
-          "url": "https://www.boxofficemojo.com/release/rl3664871681/?ref_=bo_we_table_4",
-          "weekendGross": "$150,949",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "Paramount Pictures International",
-          "rank": 5,
-          "title": "The Angry Birds Movie 3",
-          "url": "https://www.boxofficemojo.com/release/rl3225321473/?ref_=bo_we_table_5",
-          "weekendGross": "$55,969",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "-",
-          "rank": 6,
-          "title": "Athimanoharam",
-          "url": "https://www.boxofficemojo.com/release/rl3681648897/?ref_=bo_we_table_6",
-          "weekendGross": "$26,437",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "STX International",
-          "rank": 7,
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "url": "https://www.boxofficemojo.com/release/rl3043590401/?ref_=bo_we_table_7",
-          "weekendGross": "$25,835",
-          "weeksOnRelease": "6"
-        },
-        {
-          "distributor": "Madman Entertainment",
-          "rank": 8,
-          "title": "The Debut",
-          "url": "https://www.boxofficemojo.com/release/rl4268851457/?ref_=bo_we_table_8",
-          "weekendGross": "$25,602",
-          "weeksOnRelease": "1"
-        },
-        {
-          "distributor": "Walt Disney Pictures",
-          "rank": 9,
-          "title": "Hexed",
-          "url": "https://www.boxofficemojo.com/release/rl3194519809/?ref_=bo_we_table_9",
-          "weekendGross": "$15,051",
-          "weeksOnRelease": "5"
-        },
-        {
-          "distributor": "Paramount Pictures International",
-          "rank": 10,
-          "title": "Focker In-Law",
-          "url": "https://www.boxofficemojo.com/release/rl1993375745/?ref_=bo_we_table_10",
-          "weekendGross": "$9,211",
-          "weeksOnRelease": "5"
-        }
-      ],
-      "reportPeriod": "December 24-27, 2026",
-      "reportURL": "https://www.boxofficemojo.com/weekend/2026W52/?area=NZ&ref_=bo_wey_table_1",
-      "source": {
-        "kind": "theatricalBoxOffice",
-        "metric": "country weekend theatrical gross in local currency",
-        "observedAt": "2026-12-27",
-        "provider": "Box Office Mojo",
-        "territory": "NZ",
-        "url": "https://www.boxofficemojo.com/weekend/by-year/?area=NZ"
-      },
-      "title": "NZ weekend theatrical box office"
-    },
     "music": {
       "id": "apple-music-most-played",
       "items": [
@@ -256,49 +160,49 @@
           "url": "https://music.apple.com/nz/album/so-easy-to-fall-in-love/1817609404?i=1817609507"
         },
         {
-          "artist": "Alex Warren",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
-          "id": "1793663645",
-          "rank": 5,
-          "releaseDate": "2024-09-26",
-          "title": "Ordinary",
-          "url": "https://music.apple.com/nz/album/ordinary/1793663382?i=1793663645"
-        },
-        {
           "artist": "Ashe",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
           "id": "6795697687",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-08-07",
           "title": "Stop The Wedding!",
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Tate McRae",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
-          "id": "6822497774",
-          "rank": 7,
-          "releaseDate": "2026-10-15",
-          "title": "Housewife",
-          "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
-        },
-        {
-          "artist": "STELLA LEFTY",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
-          "id": "1884403093",
-          "rank": 8,
-          "releaseDate": "2026-03-27",
-          "title": "Boston",
-          "url": "https://music.apple.com/nz/album/boston/1884403092?i=1884403093"
+          "artist": "Alex Warren",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
+          "id": "1793663645",
+          "rank": 6,
+          "releaseDate": "2024-09-26",
+          "title": "Ordinary",
+          "url": "https://music.apple.com/nz/album/ordinary/1793663382?i=1793663645"
         },
         {
           "artist": "Sam Fender & Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
           "id": "1820918468",
-          "rank": 9,
+          "rank": 7,
           "releaseDate": "2025-10-17",
           "title": "Rein Me In",
           "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+          "id": "6822497774",
+          "rank": 8,
+          "releaseDate": "2026-10-15",
+          "title": "Housewife",
+          "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
+        },
+        {
+          "artist": "RAYE",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/10/8a/69108a18-55ec-d774-a653-90b2242733db/199538765458.jpg/100x100bb.jpg",
+          "id": "1838737598",
+          "rank": 9,
+          "releaseDate": "2025-09-19",
+          "title": "WHERE IS MY HUSBAND!",
+          "url": "https://music.apple.com/nz/album/where-is-my-husband/1838737596?i=1838737598"
         },
         {
           "artist": "HUGEL, Imael Angel & Ultra Naté",
@@ -313,7 +217,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Thu, 31 Dec 2026 10:44:40 +0000",
+        "observedAt": "Fri, 1 Jan 2027 10:58:06 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -476,9 +380,9 @@
       "year": 2025
     }
   },
-  "contentHash": "93d34e8e27024cc114d4a07ce972a2c270aa22e6d976f5084167f20df0107563",
+  "contentHash": "a3e6d26f916b1cef9efb0de51be6ec5767d19f5048e4d382e6681cd5657c0419",
   "country": "NZ",
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T10:44:37Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T10:58:03Z",
   "schemaVersion": 1
 }

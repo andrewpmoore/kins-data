@@ -1,0 +1,268 @@
+{
+  "charts": {
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "The Killers",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/100x100bb.jpg",
+          "id": "1526194192",
+          "rank": 1,
+          "releaseDate": "2003-09-29",
+          "title": "Mr. Brightside",
+          "url": "https://music.apple.com/de/album/mr-brightside/1526194184?i=1526194192"
+        },
+        {
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+          "id": "6822497774",
+          "rank": 2,
+          "releaseDate": "2026-10-15",
+          "title": "Housewife",
+          "url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774"
+        },
+        {
+          "artist": "HUGEL, Imael Angel & Ultra Naté",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/100x100bb.jpg",
+          "id": "6769070199",
+          "rank": 3,
+          "releaseDate": "2026-05-22",
+          "title": "Movin' To The Sun",
+          "url": "https://music.apple.com/de/album/movin-to-the-sun/6769069923?i=6769070199"
+        },
+        {
+          "artist": "ADÉLA",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg",
+          "id": "6792884101",
+          "rank": 4,
+          "releaseDate": "2026-07-23",
+          "title": "Ain't In LA",
+          "url": "https://music.apple.com/de/album/aint-in-la/6792883860?i=6792884101"
+        },
+        {
+          "artist": "Black Eyed Peas",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/100x100bb.jpg",
+          "id": "1440769310",
+          "rank": 5,
+          "releaseDate": "2009-06-03",
+          "title": "I Gotta Feeling",
+          "url": "https://music.apple.com/de/album/i-gotta-feeling/1440768902?i=1440769310"
+        },
+        {
+          "artist": "Ashe",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+          "id": "6795697687",
+          "rank": 6,
+          "releaseDate": "2026-08-07",
+          "title": "Stop The Wedding!",
+          "url": "https://music.apple.com/de/album/stop-the-wedding/6795697684?i=6795697687"
+        },
+        {
+          "artist": "Alex Warren",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
+          "id": "1793663645",
+          "rank": 7,
+          "releaseDate": "2024-09-26",
+          "title": "Ordinary",
+          "url": "https://music.apple.com/de/album/ordinary/1793663382?i=1793663645"
+        },
+        {
+          "artist": "Tate McRae",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/07/92/23079247-25be-3098-ef53-78e7d0fe7406/196871341653.jpg/100x100bb.jpg",
+          "id": "1706381103",
+          "rank": 8,
+          "releaseDate": "2023-09-15",
+          "title": "greedy",
+          "url": "https://music.apple.com/de/album/greedy/1706381100?i=1706381103"
+        },
+        {
+          "artist": "Taylor Swift",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/46/e0/2d46e0bc-8ab9-85dd-4b56-ee6951351034/25UM1IM19577.rgb.jpg/100x100bb.jpg",
+          "id": "1833328840",
+          "rank": 9,
+          "releaseDate": "2025-10-03",
+          "title": "The Fate of Ophelia",
+          "url": "https://music.apple.com/de/album/the-fate-of-ophelia/1833328839?i=1833328840"
+        },
+        {
+          "artist": "Coldplay",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/100x100bb.jpg",
+          "id": "1122773680",
+          "rank": 10,
+          "releaseDate": "2008-05-25",
+          "title": "Viva La Vida",
+          "url": "https://music.apple.com/de/album/viva-la-vida/1122773394?i=1122773680"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Fri, 1 Jan 2027 10:58:07 +0000",
+        "provider": "Apple Music",
+        "territory": "DE",
+        "url": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/10/songs.json"
+      },
+      "title": "Top-Titel"
+    },
+    "names": {
+      "id": "gfds-germany-first-names",
+      "items": [
+        {
+          "category": "boy",
+          "name": "Noah",
+          "rank": 1,
+          "rankGroup": "boy",
+          "sharePercent": 1.48
+        },
+        {
+          "category": "boy",
+          "name": "Mat(h)eo/Matt(h)eo",
+          "rank": 2,
+          "rankGroup": "boy",
+          "sharePercent": 1.32
+        },
+        {
+          "category": "boy",
+          "name": "Theo",
+          "rank": 3,
+          "rankGroup": "boy",
+          "sharePercent": 1.08
+        },
+        {
+          "category": "boy",
+          "name": "Leo",
+          "rank": 4,
+          "rankGroup": "boy",
+          "sharePercent": 1.08
+        },
+        {
+          "category": "boy",
+          "name": "Emil",
+          "rank": 5,
+          "rankGroup": "boy",
+          "sharePercent": 1.05
+        },
+        {
+          "category": "boy",
+          "name": "Leon",
+          "rank": 6,
+          "rankGroup": "boy",
+          "sharePercent": 1.03
+        },
+        {
+          "category": "boy",
+          "name": "Elias",
+          "rank": 7,
+          "rankGroup": "boy",
+          "sharePercent": 1.03
+        },
+        {
+          "category": "boy",
+          "name": "Paul",
+          "rank": 8,
+          "rankGroup": "boy",
+          "sharePercent": 1.02
+        },
+        {
+          "category": "boy",
+          "name": "Luca/Luka",
+          "rank": 9,
+          "rankGroup": "boy",
+          "sharePercent": 1.02
+        },
+        {
+          "category": "boy",
+          "name": "Henry/Henri",
+          "rank": 10,
+          "rankGroup": "boy",
+          "sharePercent": 1.0
+        },
+        {
+          "category": "girl",
+          "name": "Sophia/Sofia",
+          "rank": 1,
+          "rankGroup": "girl",
+          "sharePercent": 1.33
+        },
+        {
+          "category": "girl",
+          "name": "Emma",
+          "rank": 2,
+          "rankGroup": "girl",
+          "sharePercent": 1.25
+        },
+        {
+          "category": "girl",
+          "name": "Emilia",
+          "rank": 3,
+          "rankGroup": "girl",
+          "sharePercent": 1.25
+        },
+        {
+          "category": "girl",
+          "name": "Mia",
+          "rank": 4,
+          "rankGroup": "girl",
+          "sharePercent": 1.01
+        },
+        {
+          "category": "girl",
+          "name": "Lina",
+          "rank": 5,
+          "rankGroup": "girl",
+          "sharePercent": 1.0
+        },
+        {
+          "category": "girl",
+          "name": "Ella",
+          "rank": 6,
+          "rankGroup": "girl",
+          "sharePercent": 0.94
+        },
+        {
+          "category": "girl",
+          "name": "Hanna/Hannah",
+          "rank": 7,
+          "rankGroup": "girl",
+          "sharePercent": 0.92
+        },
+        {
+          "category": "girl",
+          "name": "Klara/Clara",
+          "rank": 8,
+          "rankGroup": "girl",
+          "sharePercent": 0.92
+        },
+        {
+          "category": "girl",
+          "name": "Mila",
+          "rank": 9,
+          "rankGroup": "girl",
+          "sharePercent": 0.89
+        },
+        {
+          "category": "girl",
+          "name": "Lia/Liah",
+          "rank": 10,
+          "rankGroup": "girl",
+          "sharePercent": 0.86
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national first-name rank by sex; same-sounding spelling variants grouped; approximately 91% coverage in 2025",
+        "observedAt": "2027-01-01T10:58:03Z",
+        "provider": "Gesellschaft für deutsche Sprache",
+        "territory": "DE",
+        "url": "https://gfds.de/vornamen/beliebteste-vornamen/"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "206b360327d70c758014b51548ad96a052bf8cf304dbfaa046b6e073f60b44b7",
+  "country": "DE",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T10:58:03Z",
+  "schemaVersion": 1
+}

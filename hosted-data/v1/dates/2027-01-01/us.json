@@ -1,0 +1,475 @@
+{
+  "charts": {
+    "adultBooks": {
+      "audience": "adult",
+      "id": "publishers-weekly-adult-2026-12-29",
+      "items": [
+        {
+          "creator": "Allen Levi",
+          "isbn13": "9781668236512",
+          "rank": 1,
+          "title": "Theo of Golden"
+        },
+        {
+          "creator": "Manuel Garand",
+          "isbn13": "9781454961796",
+          "rank": 2,
+          "title": "Murdoku: 80 Murder Mystery Logic Puzzles"
+        },
+        {
+          "creator": "Dav Pilkey, Dav Pilkey",
+          "isbn13": "9781546199359",
+          "rank": 3,
+          "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
+        },
+        {
+          "creator": "Jeff Kinney",
+          "isbn13": "9781419782701",
+          "rank": 4,
+          "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
+        },
+        {
+          "creator": "Matt Dinniman",
+          "isbn13": "9780593820254",
+          "rank": 5,
+          "title": "Dungeon Crawler Carl"
+        },
+        {
+          "creator": "Kathryn Stockett",
+          "isbn13": "9781954118812",
+          "rank": 6,
+          "title": "The Calamity Club",
+          "url": "https://www.publishersweekly.com/9781954118812"
+        },
+        {
+          "creator": "Iris Starling",
+          "isbn13": "9780316616188",
+          "rank": 7,
+          "title": "The Killer Isn't Alice: The Bestselling Murder Mystery Puzzle Book - 46,600 Suspects, 1 Killer. Can You Solve the Crime?"
+        },
+        {
+          "creator": "Suzanne Collins",
+          "isbn13": "9781546171461",
+          "rank": 8,
+          "title": "Sunrise on the Reaping (the Hunger Games)",
+          "url": "https://www.publishersweekly.com/9781546171461"
+        },
+        {
+          "creator": "Jack Haynes",
+          "isbn13": "9781957590424",
+          "rank": 9,
+          "title": "Learn A Lot While You Sit On The Pot: Fascinating Trivia and Fun Facts About Science, History, Sports, Pop Culture, Technology, Mind Puzzles, and So M"
+        },
+        {
+          "creator": "G T Karber",
+          "isbn13": "9781250892317",
+          "rank": 10,
+          "title": "Murdle: Volume 1: 100 Elementary to Impossible Mysteries to Solve Using Logic, Skill, and the Power of Deduction"
+        }
+      ],
+      "source": {
+        "kind": "publicBookChart",
+        "metric": "Circana BookScan Top 10 Overall",
+        "observedAt": "2026-12-29",
+        "provider": "Publishers Weekly / Circana BookScan",
+        "territory": "US",
+        "url": "https://www.publishersweekly.com/pw/nielsen/top100.html"
+      },
+      "title": "Circana BookScan Top 10 Overall"
+    },
+    "childrensBooks": {
+      "audience": "children",
+      "id": "publishers-weekly-children-2026-12-29",
+      "items": [
+        {
+          "creator": "Dav Pilkey, Dav Pilkey",
+          "isbn13": "9781546199359",
+          "rank": 1,
+          "title": "Dog Man: A Sprinkle in Time: A Graphic Novel (Dog Man #15): From the Creator of Captain Underpants: Volume 15"
+        },
+        {
+          "creator": "Jeff Kinney",
+          "isbn13": "9781419782701",
+          "rank": 2,
+          "title": "Fight or Flight (Diary of a Wimpy Kid #21): Volume 21"
+        },
+        {
+          "creator": "Suzanne Collins",
+          "isbn13": "9781546171461",
+          "rank": 3,
+          "title": "Sunrise on the Reaping (the Hunger Games)",
+          "url": "https://www.publishersweekly.com/9781546171461"
+        },
+        {
+          "creator": "Suzanne Collins",
+          "isbn13": "9798225044473",
+          "rank": 4,
+          "title": "Sunrise on the Reaping (a Hunger Games Novel): Movie Tie-In Edition"
+        },
+        {
+          "creator": "J. K. Rowling, Levi Pinfold",
+          "isbn13": "9780545791441",
+          "rank": 5,
+          "title": "Harry Potter and the Half-Blood Prince: The Illustrated Edition"
+        },
+        {
+          "creator": "Jasmine Warga",
+          "isbn13": "9781250387189",
+          "rank": 6,
+          "title": "The Unlikely Tale of Chase and Finnegan",
+          "url": "https://www.publishersweekly.com/9781250387189"
+        },
+        {
+          "creator": "Sammy Savos, Gibson Twist",
+          "isbn13": "9780063450882",
+          "rank": 7,
+          "title": "Warriors Graphic Novel: The New Prophecy #1"
+        },
+        {
+          "creator": "Suzanne Collins",
+          "isbn13": "9798225093815",
+          "rank": 8,
+          "title": "The Hunger Games: Collector's Edition (the Hunger Games)"
+        },
+        {
+          "creator": "Lynn Painter",
+          "isbn13": "9798347100217",
+          "rank": 9,
+          "title": "Trust Fall",
+          "url": "https://www.publishersweekly.com/9798347100217"
+        },
+        {
+          "creator": "Raina Telgemeier, Adapted by, Raina Telgemeier, Gale Galligan, Adapted by, Gale Galligan, Ann M Martin",
+          "isbn13": "9781546174363",
+          "rank": 10,
+          "title": "Baby-Sitters on Board!: A Graphic Novel (the Baby-Sitters Club Super Special #1)"
+        }
+      ],
+      "source": {
+        "kind": "publicBookChart",
+        "metric": "Circana BookScan Children's Frontlist Fiction",
+        "observedAt": "2026-12-29",
+        "provider": "Publishers Weekly / Circana BookScan",
+        "territory": "US",
+        "url": "https://www.publishersweekly.com/pw/nielsen/kidsfiction.html"
+      },
+      "title": "Circana BookScan Children's Frontlist Fiction"
+    },
+    "movies": {
+      "id": "the-numbers-us-2026-12-25",
+      "items": [
+        {
+          "rank": 1,
+          "title": "Avengers: Doomsday",
+          "totalGross": "$637,032,645",
+          "url": "https://www.the-numbers.com/movie/Avengers-Doomsday-(2026)",
+          "weekendGross": "$117,622,359"
+        },
+        {
+          "rank": 2,
+          "title": "Jumanji: Open World",
+          "totalGross": "$55,612,087",
+          "url": "https://www.the-numbers.com/movie/Jumanji-Open-World-(2026)",
+          "weekendGross": "$55,612,087"
+        },
+        {
+          "rank": 3,
+          "title": "Dune: Part Three",
+          "totalGross": "$155,773,000",
+          "url": "https://www.the-numbers.com/movie/Dune-Part-Three-(2026)",
+          "weekendGross": "$39,000,000"
+        },
+        {
+          "rank": 4,
+          "title": "Werwulf",
+          "totalGross": "$20,051,890",
+          "url": "https://www.the-numbers.com/movie/Werwulf-(2026)",
+          "weekendGross": "$20,051,890"
+        },
+        {
+          "rank": 5,
+          "title": "The Angry Birds Movie 3",
+          "totalGross": "$16,850,000",
+          "url": "https://www.the-numbers.com/movie/Angry-Birds-Movie-3-The-(2026)",
+          "weekendGross": "$9,650,000"
+        },
+        {
+          "rank": 6,
+          "title": "Mr. Irrelevant",
+          "totalGross": "$9,500,000",
+          "url": "https://www.the-numbers.com/movie/Mr-Irrelevant-(2026)",
+          "weekendGross": "$9,500,000"
+        },
+        {
+          "rank": 7,
+          "title": "The Debut",
+          "totalGross": "$9,203,857",
+          "url": "https://www.the-numbers.com/movie/Debut-The-(2026)",
+          "weekendGross": "$8,038,296"
+        },
+        {
+          "rank": 8,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "totalGross": "$312,829,000",
+          "url": "https://www.the-numbers.com/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
+          "weekendGross": "$4,760,000"
+        }
+      ],
+      "reportPeriod": "2026-12-25/2026-12-27",
+      "reportURL": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/25",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "US theatrical weekend gross",
+        "observedAt": "2026-12-27",
+        "provider": "The Numbers",
+        "territory": "US",
+        "url": "https://www.the-numbers.com/box-office"
+      },
+      "title": "US weekend theatrical box office"
+    },
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Ella Langley",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/100x100bb.jpg",
+          "id": "1844932150",
+          "rank": 1,
+          "releaseDate": "2025-10-17",
+          "title": "Choosin' Texas",
+          "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+        },
+        {
+          "artist": "Drake",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/100x100bb.jpg",
+          "id": "6769568596",
+          "rank": 2,
+          "releaseDate": "2026-05-15",
+          "title": "Janice STFU",
+          "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+        },
+        {
+          "artist": "KAROL G, Judeline & rusowsky",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+          "id": "6796864754",
+          "rank": 3,
+          "releaseDate": "2026-08-05",
+          "title": "BbY WOW",
+          "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
+        },
+        {
+          "artist": "Don Toliver",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+          "id": "6842594052",
+          "rank": 4,
+          "releaseDate": "2026-12-03",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+        },
+        {
+          "artist": "Lil Baby",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/100x100bb.jpg",
+          "id": "1440929293",
+          "rank": 5,
+          "releaseDate": "2017-12-01",
+          "title": "Freestyle",
+          "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+        },
+        {
+          "artist": "Lil Baby",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/100x100bb.jpg",
+          "id": "1648587330",
+          "rank": 6,
+          "releaseDate": "2022-04-08",
+          "title": "In A Minute",
+          "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+        },
+        {
+          "artist": "Drake",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/100x100bb.jpg",
+          "id": "1452017954",
+          "rank": 7,
+          "releaseDate": "2009-02-13",
+          "title": "Best I Ever Had",
+          "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954"
+        },
+        {
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
+          "id": "6792676860",
+          "rank": 8,
+          "releaseDate": "2026-07-24",
+          "title": "Been By Now",
+          "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
+        },
+        {
+          "artist": "Future",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/100x100bb.jpg",
+          "id": "1621803969",
+          "rank": 9,
+          "releaseDate": "2022-05-02",
+          "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+          "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969"
+        },
+        {
+          "artist": "Future",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/100x100bb.jpg",
+          "id": "1621119447",
+          "rank": 10,
+          "releaseDate": "2022-04-29",
+          "title": "WAIT FOR U (feat. Drake & Tems)",
+          "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Fri, 1 Jan 2027 10:58:04 +0000",
+        "provider": "Apple Music",
+        "territory": "US",
+        "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
+      },
+      "title": "Top Songs"
+    },
+    "names": {
+      "id": "ssa-national-baby-names",
+      "items": [
+        {
+          "category": "girl",
+          "name": "Olivia",
+          "rank": 1,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Charlotte",
+          "rank": 2,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Emma",
+          "rank": 3,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Amelia",
+          "rank": 4,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Sophia",
+          "rank": 5,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Mia",
+          "rank": 6,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Isabella",
+          "rank": 7,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Evelyn",
+          "rank": 8,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Sofia",
+          "rank": 9,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "girl",
+          "name": "Eliana",
+          "rank": 10,
+          "rankGroup": "girl"
+        },
+        {
+          "category": "boy",
+          "name": "Liam",
+          "rank": 1,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Noah",
+          "rank": 2,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Oliver",
+          "rank": 3,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Theodore",
+          "rank": 4,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Henry",
+          "rank": 5,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "James",
+          "rank": 6,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Elijah",
+          "rank": 7,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Mateo",
+          "rank": 8,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "William",
+          "rank": 9,
+          "rankGroup": "boy"
+        },
+        {
+          "category": "boy",
+          "name": "Lucas",
+          "rank": 10,
+          "rankGroup": "boy"
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
+        "observedAt": "2027-01-01T10:58:03Z",
+        "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
+        "territory": "US",
+        "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "84cd4e5383922562a64107c464214fb059817ee382efc5b8b1b28428c7b5b2b6",
+  "country": "US",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T10:58:03Z",
+  "schemaVersion": 1
+}

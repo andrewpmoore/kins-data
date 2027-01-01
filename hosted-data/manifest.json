@@ -20,8 +20,8 @@
     "nameMeaningShard": "v1/editorial/name-meanings/{initial}.json",
     "nameMeanings": "v1/editorial/name-meanings.json"
   },
-  "generatedAt": "2026-12-31T10:44:37Z",
-  "latestDate": "2026-12-31",
+  "generatedAt": "2027-01-01T10:58:03Z",
+  "latestDate": "2027-01-01",
   "runStatus": [
     {
       "source": "appleMusic/GB",
@@ -64,7 +64,7 @@
       "status": "ok"
     },
     {
-      "detail": "Unable to fetch https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=65: HTTP Error 403: Forbidden; Unable to fetch https://www.interactive.org/awards/award_category_details.asp?idAward=2025&idGameAwardType=65: HTTP Error 403: Forbidden",
+      "detail": "Unable to fetch https://www.interactive.org/awards/award_category_details.asp?idAward=2027&idGameAwardType=65: HTTP Error 403: Forbidden; Unable to fetch https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=65: HTTP Error 403: Forbidden",
       "source": "gameOfYear/WORLD",
       "status": "error"
     },
@@ -77,12 +77,14 @@
       "status": "ok"
     },
     {
+      "detail": "Box Office Mojo has no populated weekend on or before the requested date",
       "source": "theatricalBoxOffice/AU",
-      "status": "ok"
+      "status": "error"
     },
     {
+      "detail": "Box Office Mojo has no populated weekend on or before the requested date",
       "source": "theatricalBoxOffice/NZ",
-      "status": "ok"
+      "status": "error"
     },
     {
       "detail": "Unable to fetch https://mc-charts-de-stage.azurewebsites.net/kino-charts/: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://mc-charts-de-stage.azurewebsites.net/kino-charts/']' returned non-zero exit status 6.",
@@ -148,9 +150,8 @@
       "status": "ok"
     },
     {
-      "detail": "Unable to fetch https://www.istat.it/wp-content/themes/EGPbs5-child/contanomi/nati/index2022.php?type=years&callback=callbackY: Command '['/usr/bin/curl', '--fail', '--location', '--silent', '--show-error', '--retry', '2', '--max-time', '120', '--user-agent', 'KinsDataHarvester/1.0 (+https://github.com/andrewpmoore/kins-data)', 'https://www.istat.it/wp-content/themes/EGPbs5-child/contanomi/nati/index2022.php?type=years&callback=callbackY']' returned non-zero exit status 22.",
       "source": "governmentNames/IT",
-      "status": "error"
+      "status": "ok"
     },
     {
       "detail": "latest published annual chart retained until its official replacement",
@@ -158,27 +159,14 @@
       "status": "carried"
     },
     {
-      "detail": "latest published annual chart retained until its official replacement",
-      "source": "namesFallback/IT",
-      "status": "carried"
-    },
-    {
-      "detail": "NIQ BookData annual snapshot · source observed 2026-05-30",
-      "source": "books/GB/adultBooks",
-      "status": "ok"
-    },
-    {
-      "detail": "NIQ BookData annual snapshot · source observed 2026-05-30",
-      "source": "books/GB/childrensBooks",
-      "status": "ok"
-    },
-    {
+      "detail": "BARB returned another year or an invalid audience",
       "source": "mediaTelevision/GB",
-      "status": "ok"
+      "status": "error"
     },
     {
+      "detail": "RTVE has no configured annual report for 2026",
       "source": "mediaTelevision/ES",
-      "status": "ok"
+      "status": "error"
     }
   ],
   "schemaVersion": 1
