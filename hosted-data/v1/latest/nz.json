@@ -2,7 +2,7 @@
   "charts": {
     "adultBooks": {
       "audience": "adult",
-      "id": "bookhub-nielsen-indie-2027-01-01",
+      "id": "bookhub-nielsen-indie-2027-01-02",
       "items": [
         {
           "category": "Fiction",
@@ -68,7 +68,7 @@
       "source": {
         "kind": "publicBookChart",
         "metric": "weekly sales through participating independent booksellers",
-        "observedAt": "2027-01-01",
+        "observedAt": "2027-01-02",
         "provider": "Booksellers Aotearoa / Nielsen BookScan",
         "territory": "NZ",
         "url": "https://bookhub.co.nz/c/this-week-s-official-nielsen-indie-top-10"
@@ -169,22 +169,22 @@
           "url": "https://music.apple.com/nz/album/stop-the-wedding/6795697684?i=6795697687"
         },
         {
-          "artist": "Alex Warren",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
-          "id": "1793663645",
-          "rank": 6,
-          "releaseDate": "2024-09-26",
-          "title": "Ordinary",
-          "url": "https://music.apple.com/nz/album/ordinary/1793663382?i=1793663645"
-        },
-        {
           "artist": "Sam Fender & Olivia Dean",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/0f/9f/8f0f9f3d-b26b-779d-d1f1-2db2154a68b7/25UMGIM75096.rgb.jpg/100x100bb.jpg",
           "id": "1820918468",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2025-10-17",
           "title": "Rein Me In",
           "url": "https://music.apple.com/nz/album/rein-me-in/1820918466?i=1820918468"
+        },
+        {
+          "artist": "Alex Warren",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
+          "id": "1793663645",
+          "rank": 7,
+          "releaseDate": "2024-09-26",
+          "title": "Ordinary",
+          "url": "https://music.apple.com/nz/album/ordinary/1793663382?i=1793663645"
         },
         {
           "artist": "Tate McRae",
@@ -196,13 +196,13 @@
           "url": "https://music.apple.com/nz/album/housewife/6822497770?i=6822497774"
         },
         {
-          "artist": "RAYE",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/10/8a/69108a18-55ec-d774-a653-90b2242733db/199538765458.jpg/100x100bb.jpg",
-          "id": "1838737598",
+          "artist": "Olivia Rodrigo",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+          "id": "1889992115",
           "rank": 9,
-          "releaseDate": "2025-09-19",
-          "title": "WHERE IS MY HUSBAND!",
-          "url": "https://music.apple.com/nz/album/where-is-my-husband/1838737596?i=1838737598"
+          "releaseDate": "2026-06-12",
+          "title": "stupid song",
+          "url": "https://music.apple.com/nz/album/stupid-song/1889992111?i=1889992115"
         },
         {
           "artist": "HUGEL, Imael Angel & Ultra Naté",
@@ -217,7 +217,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 1 Jan 2027 10:58:06 +0000",
+        "observedAt": "Sat, 2 Jan 2027 10:15:20 +0000",
         "provider": "Apple Music",
         "territory": "NZ",
         "url": "https://rss.marketingtools.apple.com/api/v2/nz/music/most-played/10/songs.json"
@@ -380,9 +380,9 @@
       "year": 2025
     }
   },
-  "contentHash": "a3e6d26f916b1cef9efb0de51be6ec5767d19f5048e4d382e6681cd5657c0419",
+  "contentHash": "be6548db134ffd81522b4d8781538993db3baf3ef1cc3513564dbaa8e544ee6a",
   "country": "NZ",
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:58:03Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:15:17Z",
   "schemaVersion": 1
 }

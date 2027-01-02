@@ -145,19 +145,10 @@
           "url": "https://music.apple.com/it/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "ANNA",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/71/24/1e712472-21d6-1ff0-e3cf-3b723b7969e9/26UMGIM74291.rgb.jpg/100x100bb.jpg",
-          "id": "6787217385",
-          "rank": 5,
-          "releaseDate": "2026-07-09",
-          "title": "DON'T TELL NOBODY",
-          "url": "https://music.apple.com/it/album/dont-tell-nobody/6787217382?i=6787217385"
-        },
-        {
           "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
           "id": "6813811430",
-          "rank": 6,
+          "rank": 5,
           "releaseDate": "2026-09-20",
           "title": "Lontano",
           "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
@@ -166,28 +157,37 @@
           "artist": "Sfera Ebbasta",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
           "id": "6835545167",
-          "rank": 7,
+          "rank": 6,
           "releaseDate": "2026-11-20",
           "title": "Non guardarmi così",
           "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
         },
         {
-          "artist": "Night Skinny, Achille Lauro, Tony Boy, Simba La Rue & F.T. Kings",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/a6/bc/fda6bc66-a97d-af35-3f0d-2f97c09ee8fa/26UM1IM56287.rgb.jpg/100x100bb.jpg",
-          "id": "6843130659",
-          "rank": 8,
-          "releaseDate": "2026-12-11",
-          "title": "BENNY BLANCO",
-          "url": "https://music.apple.com/it/album/benny-blanco/6843130214?i=6843130659"
+          "artist": "ANNA",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/71/24/1e712472-21d6-1ff0-e3cf-3b723b7969e9/26UMGIM74291.rgb.jpg/100x100bb.jpg",
+          "id": "6787217385",
+          "rank": 7,
+          "releaseDate": "2026-07-09",
+          "title": "DON'T TELL NOBODY",
+          "url": "https://music.apple.com/it/album/dont-tell-nobody/6787217382?i=6787217385"
         },
         {
-          "artist": "Sfera Ebbasta",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
-          "id": "6835545002",
+          "artist": "Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/2e/d6/072ed60d-2f1c-8ddf-2cf4-ea6a600c5b60/5026854336220.jpg/100x100bb.jpg",
+          "id": "1861451990",
+          "rank": 8,
+          "releaseDate": "2026-01-16",
+          "title": "CANZONE D'AMORE",
+          "url": "https://music.apple.com/it/album/canzone-damore/1861451633?i=1861451990"
+        },
+        {
+          "artist": "Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/17/72/be177275-8027-1800-92bf-9b823f9c478e/1200220044351.jpg/100x100bb.jpg",
+          "id": "6807790374",
           "rank": 9,
-          "releaseDate": "2026-11-20",
-          "title": "Purosangue",
-          "url": "https://music.apple.com/it/album/purosangue/6835544984?i=6835545002"
+          "releaseDate": "2026-01-16",
+          "title": "PER NOI (feat. Achille Lauro)",
+          "url": "https://music.apple.com/it/album/per-noi-feat-achille-lauro/6807790372?i=6807790374"
         },
         {
           "artist": "Shiva & Geolier",
@@ -202,7 +202,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 1 Jan 2027 10:58:08 +0000",
+        "observedAt": "Sat, 2 Jan 2027 10:15:22 +0000",
         "provider": "Apple Music",
         "territory": "IT",
         "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
@@ -376,7 +376,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national registered baby-name rank, count and sex share",
-        "observedAt": "2027-01-01T10:58:03Z",
+        "observedAt": "2027-01-02T10:15:17Z",
         "provider": "Istat",
         "territory": "IT",
         "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
@@ -385,9 +385,9 @@
       "year": 2025
     }
   },
-  "contentHash": "37df3c32635c715f970a65929b666731cb25b0bd57cbf5e16cb58e6a4bc5dfe8",
+  "contentHash": "4df7c930fbd36e727045be4ccb9113566681c006934f11c105c8f62f0186ca03",
   "country": "IT",
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:58:03Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:15:17Z",
   "schemaVersion": 1
 }

@@ -258,13 +258,13 @@
           "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
         },
         {
-          "artist": "Don Toliver",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-          "id": "6842594052",
+          "artist": "Lil Baby",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/100x100bb.jpg",
+          "id": "1648587330",
           "rank": 4,
-          "releaseDate": "2026-12-03",
-          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+          "releaseDate": "2022-04-08",
+          "title": "In A Minute",
+          "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
         },
         {
           "artist": "Lil Baby",
@@ -276,13 +276,13 @@
           "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293"
         },
         {
-          "artist": "Lil Baby",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/100x100bb.jpg",
-          "id": "1648587330",
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
+          "id": "6792676860",
           "rank": 6,
-          "releaseDate": "2022-04-08",
-          "title": "In A Minute",
-          "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+          "releaseDate": "2026-07-24",
+          "title": "Been By Now",
+          "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
         },
         {
           "artist": "Drake",
@@ -294,13 +294,13 @@
           "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954"
         },
         {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
-          "id": "6792676860",
+          "artist": "Don Toliver",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+          "id": "6842594052",
           "rank": 8,
-          "releaseDate": "2026-07-24",
-          "title": "Been By Now",
-          "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
+          "releaseDate": "2026-12-03",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
         },
         {
           "artist": "Future",
@@ -324,7 +324,7 @@
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 1 Jan 2027 10:58:04 +0000",
+        "observedAt": "Sat, 2 Jan 2027 10:15:17 +0000",
         "provider": "Apple Music",
         "territory": "US",
         "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/10/songs.json"
@@ -458,7 +458,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national birth-name rank by sex; exact spellings; counts omitted by mirror",
-        "observedAt": "2027-01-01T10:58:03Z",
+        "observedAt": "2027-01-02T10:15:17Z",
         "provider": "U.S. Social Security Administration (via aruljohn/popular-baby-names mirror)",
         "territory": "US",
         "url": "https://raw.githubusercontent.com/aruljohn/popular-baby-names/master/2025/girl_boy_names_2025.json"
@@ -467,9 +467,9 @@
       "year": 2025
     }
   },
-  "contentHash": "84cd4e5383922562a64107c464214fb059817ee382efc5b8b1b28428c7b5b2b6",
+  "contentHash": "28147f1e7841c83798ad0ad1a0b7bef44bd5ca81d9412a229cd3e7e977ef90dd",
   "country": "US",
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:58:03Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:15:17Z",
   "schemaVersion": 1
 }

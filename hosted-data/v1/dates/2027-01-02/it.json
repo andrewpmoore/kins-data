@@ -1,0 +1,393 @@
+{
+  "charts": {
+    "movies": {
+      "id": "cinetel-national-week-2026-12-27",
+      "items": [
+        {
+          "admissions": 974117,
+          "countryOfOrigin": "GBR",
+          "distributor": "WALT DISNEY S.M.P. ITALIA",
+          "rank": 1,
+          "releaseDate": "2026-12-16",
+          "title": "AVENGERS: DOOMSDAY",
+          "weekendGrossEUR": 8776084.56
+        },
+        {
+          "admissions": 965314,
+          "countryOfOrigin": "ITA",
+          "distributor": "MEDUSA FILM",
+          "rank": 2,
+          "releaseDate": "2026-12-25",
+          "title": "BENTORNATI AL SUD",
+          "weekendGrossEUR": 7812966.37
+        },
+        {
+          "admissions": 395058,
+          "countryOfOrigin": "USA",
+          "distributor": "EAGLE PICTURES",
+          "rank": 3,
+          "releaseDate": "2026-12-25",
+          "title": "JUMANJI: OPEN WORLD",
+          "weekendGrossEUR": 3355524.93
+        },
+        {
+          "admissions": 316403,
+          "countryOfOrigin": "USA",
+          "distributor": "WARNER BROS. ITALIA",
+          "rank": 4,
+          "releaseDate": "2026-12-16",
+          "title": "DUNE - PARTE TRE",
+          "weekendGrossEUR": 2846654.51
+        },
+        {
+          "admissions": 339769,
+          "countryOfOrigin": "ITA",
+          "distributor": "PIPER FILM",
+          "rank": 5,
+          "releaseDate": "2026-12-25",
+          "title": "SALUTE!",
+          "weekendGrossEUR": 2633888.07
+        },
+        {
+          "admissions": 330285,
+          "countryOfOrigin": "ITA",
+          "distributor": "VISION DISTRIBUTION",
+          "rank": 6,
+          "releaseDate": "2026-12-17",
+          "title": "NELLA GIOIA E NEL DOLORE",
+          "weekendGrossEUR": 2536232.73
+        },
+        {
+          "admissions": 47345,
+          "countryOfOrigin": "USA",
+          "distributor": "WALT DISNEY S.M.P. ITALIA",
+          "rank": 7,
+          "releaseDate": "2026-11-26",
+          "title": "HEXE: IL REGNO DELLE STREGHE",
+          "weekendGrossEUR": 359612.25
+        },
+        {
+          "admissions": 38449,
+          "countryOfOrigin": "COP",
+          "distributor": "01 DISTRIBUTION",
+          "rank": 8,
+          "releaseDate": "2026-12-03",
+          "title": "SUCCEDERA' QUESTA NOTTE",
+          "weekendGrossEUR": 291552.8
+        },
+        {
+          "admissions": 32262,
+          "countryOfOrigin": "USA",
+          "distributor": "EAGLE PICTURES",
+          "rank": 9,
+          "releaseDate": "2026-11-12",
+          "title": "SCROOGE E GLI SPIRITI DEL NATALE (EBENEZER)",
+          "weekendGrossEUR": 228983.66
+        },
+        {
+          "admissions": 22813,
+          "countryOfOrigin": "ITA",
+          "distributor": "MEDUSA FILM",
+          "rank": 10,
+          "releaseDate": "2026-11-26",
+          "title": "LA NOTTE DELLE FRAGOLE",
+          "weekendGrossEUR": 165017.15
+        }
+      ],
+      "reportPeriod": "2026-12-21/2026-12-27",
+      "source": {
+        "kind": "theatricalBoxOffice",
+        "metric": "national weekly theatrical gross in euros",
+        "observedAt": "2026-12-27",
+        "provider": "Cinetel",
+        "territory": "IT",
+        "url": "https://tamburino.cinetel.it/pages/boxoffice.php?edperiodo=c2NvcnNhc2V0dGltYW5hbGU%3D"
+      },
+      "title": "Italy national weekly theatrical box office"
+    },
+    "music": {
+      "id": "apple-music-most-played",
+      "items": [
+        {
+          "artist": "Sfera Ebbasta, Shiva & Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545188",
+          "rank": 1,
+          "releaseDate": "2026-11-20",
+          "title": "Victory Lap",
+          "url": "https://music.apple.com/it/album/victory-lap/6835544984?i=6835545188"
+        },
+        {
+          "artist": "Shiva",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/09/74/920974b9-f5ad-fe6a-60c3-b7c98df695fd/196875054818.jpg/100x100bb.jpg",
+          "id": "6841934829",
+          "rank": 2,
+          "releaseDate": "2026-12-03",
+          "title": "Acqua Santa",
+          "url": "https://music.apple.com/it/album/acqua-santa/6841934820?i=6841934829"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545164",
+          "rank": 3,
+          "releaseDate": "2026-11-20",
+          "title": "800 cv",
+          "url": "https://music.apple.com/it/album/800-cv/6835544984?i=6835545164"
+        },
+        {
+          "artist": "KAROL G, Judeline & rusowsky",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+          "id": "6796864754",
+          "rank": 4,
+          "releaseDate": "2026-08-05",
+          "title": "BbY WOW",
+          "url": "https://music.apple.com/it/album/bby-wow/6796864741?i=6796864754"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c0/d3/94c0d342-d77e-7cb4-d03d-a1ef144f660c/26UM1IM21073.rgb.jpg/100x100bb.jpg",
+          "id": "6813811430",
+          "rank": 5,
+          "releaseDate": "2026-09-20",
+          "title": "Lontano",
+          "url": "https://music.apple.com/it/album/lontano/6813811429?i=6813811430"
+        },
+        {
+          "artist": "Sfera Ebbasta",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/73/40/d5734058-f3c4-1cfb-3cc9-c7cc3271ac48/26UM1IM46734.rgb.jpg/100x100bb.jpg",
+          "id": "6835545167",
+          "rank": 6,
+          "releaseDate": "2026-11-20",
+          "title": "Non guardarmi così",
+          "url": "https://music.apple.com/it/album/non-guardarmi-cos%C3%AC/6835544984?i=6835545167"
+        },
+        {
+          "artist": "ANNA",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/71/24/1e712472-21d6-1ff0-e3cf-3b723b7969e9/26UMGIM74291.rgb.jpg/100x100bb.jpg",
+          "id": "6787217385",
+          "rank": 7,
+          "releaseDate": "2026-07-09",
+          "title": "DON'T TELL NOBODY",
+          "url": "https://music.apple.com/it/album/dont-tell-nobody/6787217382?i=6787217385"
+        },
+        {
+          "artist": "Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/2e/d6/072ed60d-2f1c-8ddf-2cf4-ea6a600c5b60/5026854336220.jpg/100x100bb.jpg",
+          "id": "1861451990",
+          "rank": 8,
+          "releaseDate": "2026-01-16",
+          "title": "CANZONE D'AMORE",
+          "url": "https://music.apple.com/it/album/canzone-damore/1861451633?i=1861451990"
+        },
+        {
+          "artist": "Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/17/72/be177275-8027-1800-92bf-9b823f9c478e/1200220044351.jpg/100x100bb.jpg",
+          "id": "6807790374",
+          "rank": 9,
+          "releaseDate": "2026-01-16",
+          "title": "PER NOI (feat. Achille Lauro)",
+          "url": "https://music.apple.com/it/album/per-noi-feat-achille-lauro/6807790372?i=6807790374"
+        },
+        {
+          "artist": "Shiva & Geolier",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/ea/96/98ea96e6-0491-53e6-d04a-91159127bd2f/196874139097.jpg/100x100bb.jpg",
+          "id": "1891320360",
+          "rank": 10,
+          "releaseDate": "2026-04-09",
+          "title": "Bad Bad Bad",
+          "url": "https://music.apple.com/it/album/bad-bad-bad/1891320348?i=1891320360"
+        }
+      ],
+      "source": {
+        "kind": "streamingChart",
+        "metric": "most-played",
+        "observedAt": "Sat, 2 Jan 2027 10:15:22 +0000",
+        "provider": "Apple Music",
+        "territory": "IT",
+        "url": "https://rss.marketingtools.apple.com/api/v2/it/music/most-played/10/songs.json"
+      },
+      "title": "Top brani"
+    },
+    "names": {
+      "id": "istat-italy-baby-names",
+      "items": [
+        {
+          "category": "boy",
+          "count": 5895,
+          "name": "Leonardo",
+          "rank": 1,
+          "rankGroup": "boy",
+          "sharePercent": 3.231
+        },
+        {
+          "category": "boy",
+          "count": 5485,
+          "name": "Edoardo",
+          "rank": 2,
+          "rankGroup": "boy",
+          "sharePercent": 3.0063
+        },
+        {
+          "category": "boy",
+          "count": 4237,
+          "name": "Tommaso",
+          "rank": 3,
+          "rankGroup": "boy",
+          "sharePercent": 2.3223
+        },
+        {
+          "category": "boy",
+          "count": 4082,
+          "name": "Alessandro",
+          "rank": 4,
+          "rankGroup": "boy",
+          "sharePercent": 2.2373
+        },
+        {
+          "category": "boy",
+          "count": 4010,
+          "name": "Francesco",
+          "rank": 5,
+          "rankGroup": "boy",
+          "sharePercent": 2.1979
+        },
+        {
+          "category": "boy",
+          "count": 3798,
+          "name": "Lorenzo",
+          "rank": 6,
+          "rankGroup": "boy",
+          "sharePercent": 2.0817
+        },
+        {
+          "category": "boy",
+          "count": 3719,
+          "name": "Mattia",
+          "rank": 7,
+          "rankGroup": "boy",
+          "sharePercent": 2.0384
+        },
+        {
+          "category": "boy",
+          "count": 3671,
+          "name": "Gabriele",
+          "rank": 8,
+          "rankGroup": "boy",
+          "sharePercent": 2.012
+        },
+        {
+          "category": "boy",
+          "count": 3497,
+          "name": "Riccardo",
+          "rank": 9,
+          "rankGroup": "boy",
+          "sharePercent": 1.9167
+        },
+        {
+          "category": "boy",
+          "count": 2735,
+          "name": "Andrea",
+          "rank": 10,
+          "rankGroup": "boy",
+          "sharePercent": 1.499
+        },
+        {
+          "category": "girl",
+          "count": 4389,
+          "name": "Sofia",
+          "rank": 1,
+          "rankGroup": "girl",
+          "sharePercent": 2.541
+        },
+        {
+          "category": "girl",
+          "count": 3956,
+          "name": "Aurora",
+          "rank": 2,
+          "rankGroup": "girl",
+          "sharePercent": 2.2903
+        },
+        {
+          "category": "girl",
+          "count": 3686,
+          "name": "Ginevra",
+          "rank": 3,
+          "rankGroup": "girl",
+          "sharePercent": 2.134
+        },
+        {
+          "category": "girl",
+          "count": 3626,
+          "name": "Vittoria",
+          "rank": 4,
+          "rankGroup": "girl",
+          "sharePercent": 2.0993
+        },
+        {
+          "category": "girl",
+          "count": 3325,
+          "name": "Beatrice",
+          "rank": 5,
+          "rankGroup": "girl",
+          "sharePercent": 1.925
+        },
+        {
+          "category": "girl",
+          "count": 3074,
+          "name": "Giulia",
+          "rank": 6,
+          "rankGroup": "girl",
+          "sharePercent": 1.7797
+        },
+        {
+          "category": "girl",
+          "count": 3006,
+          "name": "Matilde",
+          "rank": 7,
+          "rankGroup": "girl",
+          "sharePercent": 1.7403
+        },
+        {
+          "category": "girl",
+          "count": 3001,
+          "name": "Ludovica",
+          "rank": 8,
+          "rankGroup": "girl",
+          "sharePercent": 1.7374
+        },
+        {
+          "category": "girl",
+          "count": 2745,
+          "name": "Alice",
+          "rank": 9,
+          "rankGroup": "girl",
+          "sharePercent": 1.5892
+        },
+        {
+          "category": "girl",
+          "count": 2407,
+          "name": "Camilla",
+          "rank": 10,
+          "rankGroup": "girl",
+          "sharePercent": 1.3935
+        }
+      ],
+      "source": {
+        "kind": "nameRanking",
+        "metric": "national registered baby-name rank, count and sex share",
+        "observedAt": "2027-01-02T10:15:17Z",
+        "provider": "Istat",
+        "territory": "IT",
+        "url": "https://www.istat.it/en/data/interactive-contents/baby-names/"
+      },
+      "title": "Popular baby names for 2025 births",
+      "year": 2025
+    }
+  },
+  "contentHash": "4df7c930fbd36e727045be4ccb9113566681c006934f11c105c8f62f0186ca03",
+  "country": "IT",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:15:17Z",
+  "schemaVersion": 1
+}

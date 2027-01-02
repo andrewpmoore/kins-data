@@ -49,13 +49,13 @@
           "url": "https://music.apple.com/ca/album/flower-in-a-hurricane/6812476961?i=6812477273"
         },
         {
-          "artist": "The Killers",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/100x100bb.jpg",
-          "id": "1526194192",
+          "artist": "Morgan Wallen",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
+          "id": "6792676860",
           "rank": 6,
-          "releaseDate": "2003-09-29",
-          "title": "Mr. Brightside",
-          "url": "https://music.apple.com/ca/album/mr-brightside/1526194184?i=1526194192"
+          "releaseDate": "2026-07-24",
+          "title": "Been By Now",
+          "url": "https://music.apple.com/ca/album/been-by-now/6792676858?i=6792676860"
         },
         {
           "artist": "Cameron Whitcomb",
@@ -67,37 +67,37 @@
           "url": "https://music.apple.com/ca/album/kingdom-of-fear/1887606218?i=1887606227"
         },
         {
-          "artist": "Morgan Wallen",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/100x100bb.jpg",
-          "id": "6792676860",
+          "artist": "STELLA LEFTY",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
+          "id": "1884403093",
           "rank": 8,
-          "releaseDate": "2026-07-24",
-          "title": "Been By Now",
-          "url": "https://music.apple.com/ca/album/been-by-now/6792676858?i=6792676860"
+          "releaseDate": "2026-03-27",
+          "title": "Boston",
+          "url": "https://music.apple.com/ca/album/boston/1884403092?i=1884403093"
+        },
+        {
+          "artist": "The Killers",
+          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/100x100bb.jpg",
+          "id": "1526194192",
+          "rank": 9,
+          "releaseDate": "2003-09-29",
+          "title": "Mr. Brightside",
+          "url": "https://music.apple.com/ca/album/mr-brightside/1526194184?i=1526194192"
         },
         {
           "artist": "Don Toliver",
           "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
           "id": "6842594052",
-          "rank": 9,
+          "rank": 10,
           "releaseDate": "2026-12-03",
           "title": "VOGUE (feat. Tame Impala & FKA twigs)",
           "url": "https://music.apple.com/ca/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
-        },
-        {
-          "artist": "STELLA LEFTY",
-          "artworkURL": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/100x100bb.jpg",
-          "id": "1884403093",
-          "rank": 10,
-          "releaseDate": "2026-03-27",
-          "title": "Boston",
-          "url": "https://music.apple.com/ca/album/boston/1884403092?i=1884403093"
         }
       ],
       "source": {
         "kind": "streamingChart",
         "metric": "most-played",
-        "observedAt": "Fri, 1 Jan 2027 10:58:05 +0000",
+        "observedAt": "Sat, 2 Jan 2027 10:15:18 +0000",
         "provider": "Apple Music",
         "territory": "CA",
         "url": "https://rss.marketingtools.apple.com/api/v2/ca/music/most-played/10/songs.json"
@@ -251,7 +251,7 @@
       "source": {
         "kind": "nameRanking",
         "metric": "national first names at birth; exact source ranks; frequencies below five excluded",
-        "observedAt": "2027-01-01T10:58:03Z",
+        "observedAt": "2027-01-02T10:15:17Z",
         "provider": "Statistics Canada",
         "territory": "CA",
         "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014701"
@@ -260,9 +260,9 @@
       "year": 2025
     }
   },
-  "contentHash": "f5e62902315fd39bece4e1d963a0ae567ed8d1872402015daa74436b7a59ca94",
+  "contentHash": "c10476972207bc24b67a17bdbab7a31cbdded0ec4fb975a9e9fbdd728ff1da24",
   "country": "CA",
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T10:58:03Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:15:17Z",
   "schemaVersion": 1
 }
